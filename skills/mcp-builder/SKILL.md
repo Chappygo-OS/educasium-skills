@@ -3,7 +3,7 @@ name: mcp-builder
 description: >-
   Builds a working MCP server for any software with an API — gets Claude connected to tools that
   don't have a native integration yet. Use when building MCP servers to integrate external APIs
-  or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK). Guides the full
+  or services, whether in Python (MCP Python SDK) or Node/TypeScript (MCP SDK). Guides the full
   workflow: research, implementation, testing, and evaluation.
 ---
 
@@ -13,7 +13,7 @@ MCP (Model Context Protocol) is how Claude connects to external software to read
 
 Output: a working MCP server file + config JSON + step-by-step install guide + evaluation questions.
 
-**Note**: this is a native Anthropic skill available in Claude Code by default. It's included here for visibility — many users don't know it exists.
+**Note**: adapted from Anthropic's open-source `mcp-builder` skill (github.com/anthropics/skills).
 
 ---
 
@@ -47,7 +47,7 @@ Fetch specific pages with `.md` suffix for markdown format (e.g., `https://model
 
 - [📋 MCP Best Practices](./references/mcp_best_practices.md) — universal naming, response formats, pagination, transport, security
 
-**For TypeScript**: fetch `https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/main/README.md`
+**For TypeScript**: fetch `https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/v1.x/README.md` (the `v1.x` branch documents `@modelcontextprotocol/sdk`, the package the templates below use; `main` documents the v2 packages)
 
 **For Python**: fetch `https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md`
 
@@ -121,17 +121,23 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
 
 server.setRequestHandler(CallToolRequestSchema, async (request) => {
   const { name, arguments: args } = request.params;
-  if (name === "[tool_name]") {
-    const response = await fetch(`${BASE_URL}/[endpoint]`, {
-      headers: { Authorization: `Bearer ${API_KEY}` },
-    });
-    if (!response.ok) {
-      throw new Error(`API error: ${response.status} ${await response.text()}`);
+  try {
+    if (name === "[tool_name]") {
+      const response = await fetch(`${BASE_URL}/[endpoint]`, {
+        headers: { Authorization: `Bearer ${API_KEY}` },
+      });
+      if (!response.ok) {
+        throw new Error(`API error: ${response.status} ${await response.text()}`);
+      }
+      const data = await response.json();
+      return { content: [{ type: "text", text: JSON.stringify(data, null, 2) }] };
     }
-    const data = await response.json();
-    return { content: [{ type: "text", text: JSON.stringify(data, null, 2) }] };
+    throw new Error(`Unknown tool: ${name}`);
+  } catch (error) {
+    // Tool errors are reported inside the result, not as protocol-level errors
+    const msg = error instanceof Error ? error.message : String(error);
+    return { isError: true, content: [{ type: "text", text: `Error: ${msg}` }] };
   }
-  throw new Error(`Unknown tool: ${name}`);
 });
 
 const transport = new StdioServerTransport();
@@ -170,8 +176,8 @@ annotations: {
 {
   "mcpServers": {
     "[service-name]": {
-      "command": "node",
-      "args": ["/absolute/path/to/mcp-[service].js"],
+      "command": "npx",
+      "args": ["-y", "tsx", "/absolute/path/to/mcp-[service].ts"],
       "env": {
         "[SERVICE]_API_KEY": "your_api_key_here"
       }
@@ -180,7 +186,7 @@ annotations: {
 }
 ```
 
-For Python servers: replace `"command": "node"` with `"command": "python"`.
+For Python servers: use `"command": "python", "args": ["/absolute/path/to/mcp_[service].py"]`.
 
 ### 3.2 Installation instructions
 
@@ -192,14 +198,14 @@ For Python servers: replace `"command": "node"` with `"command": "python"`.
    - macOS/Linux: `export [SERVICE]_API_KEY=your_key` (add to `~/.zshrc`)
    - Windows: `setx [SERVICE]_API_KEY your_key`
 4. **Add config to Claude**:
-   - Claude Code: open `~/.claude/settings.json`, add to `mcpServers` object
-   - Claude.ai: Settings → Developer → Edit Config → paste the JSON block
+   - Claude Code: run `claude mcp add --scope user [service-name] --env [SERVICE]_API_KEY=your_key -- npx -y tsx /absolute/path/to/mcp-[service].ts` (stored in `~/.claude.json`), or put the JSON block in `.mcp.json` at the project root
+   - Claude Desktop: Settings → Developer → Edit Config → paste the JSON block
 5. **Restart Claude** and verify the service appears in your integrations
 6. **Test with MCP Inspector**: `npx @modelcontextprotocol/inspector`
 
 ### 3.3 Offer to add the config directly
 
-If the user has Claude Code and the config file is accessible, offer to add the JSON block automatically to `~/.claude/settings.json`.
+If the user has Claude Code and the config file is accessible, offer to register the server with `claude mcp add`, or to add the JSON block to the project's `.mcp.json`.
 
 ---
 
@@ -233,9 +239,8 @@ Questions must be:
 
 ## Claude config file locations
 
-- **Claude Code**: `~/.claude/settings.json`
-- **Claude.ai**: Settings → Developer → Edit Config
-- **Claude Desktop**: `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS)
+- **Claude Code**: `~/.claude.json` (user scope, written by `claude mcp add`) or `.mcp.json` at the project root (project scope)
+- **Claude Desktop**: Settings → Developer → Edit Config (`~/Library/Application Support/Claude/claude_desktop_config.json` on macOS)
 
 ---
 

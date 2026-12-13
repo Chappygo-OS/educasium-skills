@@ -42,7 +42,7 @@ Exemples :
 | Information | Statut | Si absente |
 |---|---|---|
 | Image de base (rendu ou photo) | Indispensable | Demander |
-| Finalité (client, concours, permis, réseaux, interne) | Indispensable | Demander ; « permis » change les règles (voir Conformité) |
+| Finalité (client, concours, réseaux, interne) | Indispensable | Demander ; pour un permis (PC6/DP6), renvoyer vers `insertion-paysagere-permis` |
 | Repère de hauteur connu dans l'image (porte, allège, hauteur d'étage) | Indispensable | Demander la cote sur le plan ; sinon « à relever » et contrôle qualitatif seulement |
 | Palette végétale (essences, taille à la plantation) | Indispensable si végétation | Demander au paysagiste ou à l'utilisateur ; ne jamais inventer une liste « locale » |
 | Région, climat, saison voulue | Utile | Demander ; à défaut, végétation neutre et saison déclarée |
@@ -57,16 +57,18 @@ Poser au maximum 3 à 5 questions bloquantes, en une fois.
 Détail et sources : `references/cadre.md`.
 1. **Guides officiels** OpenAI et Google : préciser cadrage et échelle relative des personnes (« en pied, entièrement visible »), un changement par tour, « change uniquement… garde tout le reste ».
 2. **Perspective élémentaire** : à hauteur d'œil sur sol plat, les têtes des personnages debout se placent à peu près sur la ligne d'horizon, quelle que soit leur distance. C'est le contrôle d'échelle le plus rapide.
-3. **Constat de terrain** : aucun test publié ne mesure l'échelle des personnages ou des arbres générés (benchmark du 29/11/2026) ; des listes de plantations proposées par l'IA ne conviennent pas toujours au climat local (desktoparchitect.com, 13/06/2026). D'où le contrôle systématique et la palette fournie par l'utilisateur.
+3. **Constat de terrain** : aucun test publié ne mesure l'échelle des personnages ou des arbres générés (recherche du 29/11/2026) ; des listes de plantations proposées par l'IA ne conviennent pas toujours au climat local (desktoparchitect.com, 13/06/2026). D'où le contrôle systématique et la palette fournie par l'utilisateur.
 
 Prompts complets : `references/prompts.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions pour Claude
 
 ### Étape 1 — Cadrer
 - **Objectif** : savoir pour qui est l'image et ce qui ne doit pas bouger.
 - **Actions** : noter finalité, base, zones figées (bâtiment entier, contexte existant, caméra, lumière), zones habillables (sol, terrasse, rue, jardin).
-- **Règle** : finalité « permis » (PC6/DP6) → habillage minimal et réaliste à la plantation, aucun écran végétal qui masque le projet ou le voisinage ; photos PC7/PC8 jamais habillées.
+- **Règle** : finalité « permis » (PC6/DP6) → ne pas habiller ici : renvoyer vers `insertion-paysagere-permis` (seule la végétation prévue au plan de masse ou à la notice, à sa taille de plantation, recomposée sur la vraie photo ; aucun personnage ni véhicule ajouté). Photos PC7/PC8 jamais habillées.
 - **Terminé quand** : la fiche de cadrage est remplie.
 
 ### Étape 2 — Fixer le repère d'échelle
@@ -85,7 +87,7 @@ Prompts complets : `references/prompts.md`.
 
 ### Étape 4 — Générer élément par élément
 - **Actions** : une passe par catégorie (végétation, puis personnes, puis véhicules, puis mobilier). À chaque tour, recopier le bloc « à conserver strictement » (bâtiment, ouvertures, matériaux, caméra, lumière, ciel). Indiquer l'échelle en mots, liée au repère (« adulte debout, nettement plus petit que la porte d'entrée de [2,15 m — cote du plan] »). Prompts : `references/prompts.md`.
-- **Règles de choix d'outil** : plusieurs références d'objets (mobilier, essences) → Nano Banana 2.1 (jusqu'à 10 objets, 14 images au total, docs Google consultées le 29/11/2026). Placement précis dans une zone → ChatGPT avec l'outil de sélection. Les deux sont viables (benchmark marché, cas 9).
+- **Règles de choix d'outil** : plusieurs références d'objets (mobilier, essences) → Nano Banana 2.1 (jusqu'à 10 objets, 14 images au total, docs Google consultées le 29/11/2026). Placement précis dans une zone → ChatGPT avec l'outil de sélection. Les deux sont viables (constat de terrain, sans source publiée).
 - **Terminé quand** : chaque passe a passé l'étape 5.
 
 ### Étape 5 — Contrôler chaque image

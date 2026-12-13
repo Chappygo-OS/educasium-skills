@@ -56,9 +56,11 @@ Poser au maximum 3 à 5 questions bloquantes, en une fois.
 Détail et sources : `references/cadre.md`.
 1. **Hiérarchie de lecture** d'une planche : une image dominante, un titre, peu de texte, pièces graphiques exactes.
 2. **Répartition des rôles** : l'IA produit l'image principale et, au besoin, une maquette de composition ; le logiciel de mise en page (InDesign, Affinity, Illustrator, PowerPoint…) produit le fichier final, avec les textes saisis à la main et les pièces graphiques issues du dessin.
-3. **Choix d'outil** (benchmark du 29/11/2026) : ChatGPT est jugé plus fort sur la mise en page et le texte (desktoparchitect.com, 13/06/2026 ; comparatif Decrypt, 12/09/2026) ; Nano Banana 2.1 pour une série cohérente et l'atmosphère, Nano Banana Pro pour un texte dense. Dans tous les cas, « le texte peut rester imprécis » (OpenAI) : chaque libellé est vérifié.
+3. **Choix d'outil** (recherche du 29/11/2026) : ChatGPT est jugé plus fort sur la mise en page et le texte (desktoparchitect.com, 13/06/2026 ; comparatif Decrypt, 12/09/2026) ; Nano Banana 2.1 pour une série cohérente et l'atmosphère, Nano Banana Pro pour un texte dense. Dans tous les cas, « le texte peut rester imprécis » (OpenAI) : chaque libellé est vérifié.
 
 Prompts complets : `references/prompts.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions pour Claude
 
@@ -117,7 +119,7 @@ Prompts complets : `references/prompts.md`.
 
 ## Conformité
 
-- **Règlement du concours** d'abord. En concours public de maîtrise d'œuvre, le jury examine les plans et projets de manière anonyme (Code de la commande publique, art. R2162-18 ; texte lu sur code-commande-publique.com le 29/11/2026, **à vérifier sur Légifrance**). Aucun règlement français interdisant ou autorisant explicitement l'IA n'a été trouvé (benchmark marché, 29/11/2026) ; un concours canadien exclut les images retouchées par IA générative (CAPA, 10/12/2025).
+- **Règlement du concours** d'abord. En concours public de maîtrise d'œuvre, le jury examine les plans et projets de manière anonyme (Code de la commande publique, art. R2162-18 ; texte lu sur code-commande-publique.com le 29/11/2026, **à vérifier sur Légifrance**). Aucun règlement français interdisant ou autorisant explicitement l'IA n'a été trouvé (recherche du 29/11/2026) ; un concours canadien exclut les images retouchées par IA générative (CAPA, 10/12/2025).
 - **Pastiche** : la contrefaçon d'une œuvre architecturale est interdite (Code de déontologie, art. 24) ; le CSPLA (rapport du 09/07/2026) juge risqués les prompts « à la manière de » qui reprennent des éléments expressifs identifiables.
 - **Transparence** : informer le client de l'usage de l'IA (rapport CNOA, mai 2026) ; « image d'intention, non contractuelle » ; mention IA pour une image réaliste diffusée (AI Act art. 50, interprétation prudente), selon ce que permet le règlement.
 - **Droits** : photos de site et références utilisées avec autorisation ; pas de plans confidentiels dans un outil grand public sans vérifier ses conditions.

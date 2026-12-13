@@ -116,4 +116,4 @@ The schedule is a living document. When the user reports a delay ("le gros œuvr
 
 - `references/sequencement-chantier.md` — technical sequencing for new build and renovation, typical dependencies, order-of-magnitude durations (only as stated hypotheses), and calendar constraints to always ask about (closures, weather, public holidays, procurement lead times, occupied site).
 - `references/schema-config.md` — full field-by-field spec for the `config.json` the script consumes.
-- `scripts/generer_planning.py` — the generator script (Python, openpyxl). Takes a config JSON and an output path, no other setup required.
+- `scripts/generer_planning.py` — the generator script (Python, openpyxl). Takes a config JSON and an output path. Requires Python 3 with `openpyxl` (`pip install openpyxl`).

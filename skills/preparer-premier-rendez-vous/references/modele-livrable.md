@@ -78,6 +78,7 @@ Répartition : S 3–5 / P 4–6 / I 3–5 / N 2–4 ; total 12–20. Questions 
 | Implications reconnues par le client | |
 | Ce que le client veut réussir (need-payoff, mots exacts) | |
 | Budget : montant, périmètre, financement | |
+| Ordre de grandeur d'honoraires évoqué (oui / non, lequel) | |
 | Décision : qui, comment, quand | |
 | Calendrier et événement déclencheur | |
 | Objections entendues (prix, mission, concurrence) | |

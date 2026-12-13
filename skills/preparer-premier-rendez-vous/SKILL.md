@@ -66,7 +66,7 @@ Résumé ; détail et sources : `references/cadre.md`. Banque de questions : `re
 - **Terminé quand** : chaque question a une raison et une place dans le déroulé.
 
 ### Étape 5 — Préparer le déroulé et ce qu'il faut apporter
-- **Déroulé type (60 à 90 min)** : accueil et cadre (5 min : objectif du rendez-vous, durée, « je vais surtout vous poser des questions ») → écoute guidée (60 % du temps) → visite du lieu si sur site → présentation brève de la méthode et de références comparables (10 min) → la mission et la façon dont les honoraires sont établis → conclusion et avancée (10 min).
+- **Déroulé type (60 à 90 min)** : accueil et cadre (5 min : objectif du rendez-vous, durée, « je vais surtout vous poser des questions ») → écoute guidée (environ 60 % du temps en agence ou en visio ; 35 à 45 % sur site, la visite prenant le reste) → visite du lieu si sur site → présentation brève de la méthode et de références comparables (10 min) → la mission et la façon dont les honoraires sont établis → conclusion et avancée (10 min).
 - **À apporter** : `references/cadre.md` § 5 (check-list matérielle, documents d'information, attestation d'assurance).
 - **Terminé quand** : le déroulé minuté et la liste sont dans le brief.
 
@@ -101,7 +101,7 @@ Résumé ; détail et sources : `references/cadre.md`. Banque de questions : `re
 | Lieu | Points d'attention |
 |---|---|
 | Agence | Préparer références et documents à montrer ; le client vient avec ses plans et photos (le demander à l'avance) |
-| Site ou bien existant | Prévoir 30 à 50 % du temps pour la visite ; observations datées ; accord pour les photos |
+| Site ou bien existant | Prévoir 25 à 35 % du temps pour la visite ; observations datées ; accord pour les photos |
 | Domicile d'un particulier | Aucun contrat ni acompte signé sur place (contrat hors établissement : rétractation de 14 jours, art. L221-18 C. conso) ; envoyer le contrat ensuite |
 | Visio | Demander l'envoi préalable de plans et photos ; partager l'écran pour les références ; prévoir une visite comme avancée possible |
 | Acheteur public | Hors procédure : rendez-vous d'information seulement ; pendant une consultation, aucun échange individuel qui romprait l'égalité entre candidats (`repondre-marche-public`) |
@@ -122,7 +122,7 @@ Résumé ; détail et sources : `references/cadre.md`. Banque de questions : `re
 | Arriver sans avoir lu le document d'urbanisme | Recherche préalable, ou « à relever » assumé et annoncé |
 | Parler de l'agence pendant les vingt premières minutes | Cadre en 5 minutes, puis écoute |
 | Dessiner une implantation pour montrer sa compétence | Montrer une référence comparable |
-| Répondre « environ 10 % » à la question des honoraires | Logique + date de la proposition écrite |
+| Répondre « environ 10 % » de tête à la question des honoraires | Logique + date de la proposition écrite ; ordre de grandeur seulement s'il s'agit d'une grille ou d'une fourchette validée par l'agence, alors consigné dans la note post-rendez-vous |
 | Partir sur « je vous envoie un devis » | Rendez-vous de présentation fixé avant de partir |
 | Rendez-vous avec un seul des deux décideurs, sans suite prévue | Avancée = rendez-vous avec tous les décideurs |
 

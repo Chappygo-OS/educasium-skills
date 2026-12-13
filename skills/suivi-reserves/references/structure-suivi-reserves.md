@@ -24,7 +24,7 @@ Informations projet communes plus :
   - Description précise et vérifiable
   - Gravité : Mineur / Majeur / Critique (classement interne, sans portée juridique)
   - Date limite de levée (si un délai en jours est donné, la calculer et le signaler)
-  - Statut : En attente / En cours / Levée
+  - Statut : En attente / En cours / Levée (pour une observation reprise d'un CR ou d'un rapport de visite : Nouvelle → En attente, Soldée → Levée)
   - Date de levée effective et document de constat (si applicable)
   - Observations
 
@@ -90,8 +90,8 @@ Formules réelles (noms de feuille entre apostrophes ; syntaxe anglaise pour ope
 | Hors délai | `=COUNTIF('Suivi des réserves'!M2:M1000,"Hors délai")` |
 | Taux de levée | `=IF(B2=0,0,B3/B2)` (format pourcentage) |
 | Date de réception | [saisie manuelle — à préciser] |
-| Fin de la garantie de parfait achèvement | `=IF(B8="","",EDATE(B8,12))` |
-| Jours restants avant fin GPA | `=IF(B9="","",B9-TODAY())` |
+| Fin de la garantie de parfait achèvement | `=IF(ISNUMBER(B8),EDATE(B8,12),"")` |
+| Jours restants avant fin GPA | `=IF(ISNUMBER(B9),B9-TODAY(),"")` |
 | Retenue de garantie | [Oui / Non / à préciser] + rappel du régime applicable (privé : loi 71-584 ; public : art. R2191-35 CCP) |
 
 (Adapter les références B2…B9 aux lignes réelles du tableau.)

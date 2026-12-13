@@ -32,7 +32,7 @@ Sources :
 | Rappeler une personne qui a demandé à être rappelée pour son projet | Oui : ce n'est pas du démarchage | Oui |
 | Transmettre le contact à un partenaire (entreprise, bureau d'études) | Seulement avec l'accord de la personne, pour le projet | Idem |
 
-Chaque message ultérieur doit identifier l'agence et offrir un moyen simple de ne plus être sollicité. Pour toute séquence de relance au-delà de la demande elle-même : `relancer-devis` (relances de proposition) ou le skill marketing `creer-sequences-email-marketing`.
+Chaque message ultérieur doit identifier l'agence et offrir un moyen simple de ne plus être sollicité. Pour toute séquence de relance au-delà de la demande elle-même : `relancer-devis` (relances de proposition) ; les séquences marketing sont hors périmètre (skill `market-emails`).
 
 ## 4. Mention d'information type (à adapter, à faire relire)
 

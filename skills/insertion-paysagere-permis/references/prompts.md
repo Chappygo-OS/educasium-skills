@@ -29,7 +29,7 @@ Ne rien ajouter ni retirer d'autre.
 
 ## 2. Variante ChatGPT (Images 2.6)
 
-- Importer la photo de base. Pour une zone précise, utiliser l'outil **Sélection** de l'éditeur ou annoter la zone ; vérifier ensuite le débordement, car OpenAI indique que la sélection « n'est pas toujours précise ».
+- Importer la photo de base. Pour une zone précise, utiliser l'outil **Sélection** de l'éditeur ou annoter la zone ; vérifier ensuite le débordement, car OpenAI indique que les modifications « peuvent dépasser la zone sélectionnée ».
 - Formulation recommandée par OpenAI : « change only X … do not change anything else », puis la liste des invariants. **Répéter la liste de conservation à chaque tour** : elle dérive sinon.
 - Une image de référence (échantillon de matériau) se numérote et reçoit un rôle : « Image 1 : photo du site (base, à conserver). Image 2 : échantillon d'enduit, utiliser seulement la teinte et le grain. »
 - Ne pas monter la qualité en espérant plus de fidélité : OpenAI indique qu'une qualité plus haute ne garantit pas un meilleur résultat.

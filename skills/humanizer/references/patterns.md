@@ -126,7 +126,7 @@ Passive is fine when the actor is unknown or irrelevant. It's a problem when use
 
 **Fix**: "I generated the report, completed the analysis, and summarized the results."
 
-**Rule**: flip passive to active for > 80% of sentences. Keep passive only when active voice would be awkward or when the actor genuinely doesn't matter.
+**Rule**: keep passive voice under 20% of sentences. Keep passive only when active voice would be awkward or when the actor genuinely doesn't matter.
 
 ---
 

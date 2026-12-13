@@ -94,7 +94,7 @@ Steps:
 1. Search the exact number in quotes: "73% of X do Y"
 2. Find the original study if cited anywhere
 3. Verify the study exists, the methodology is sound, and the number is accurately reported
-4. If no original study can be found: ❌ Unverifiable or ❌ Fabricated — do not use
+4. If no original study can be found: ❓ Unverifiable (note "likely fabricated" in the Issue line) — do not use
 
 ### Technical assertions about APIs, software, protocols
 

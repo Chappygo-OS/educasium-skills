@@ -148,7 +148,7 @@ Passer `references/checklist.md`. Contrôles bloquants :
 
 ## Limites
 
-- Pas d'automatisation ni de séquence marketing (`creer-sequences-email-marketing`).
+- Pas d'automatisation ni de séquence marketing (skill `market-emails`).
 - Factures impayées, mise en demeure, recouvrement : `mise-en-demeure`.
 - Préparer la remise du devis : `presenter-proposition-honoraires` ; objections : `traiter-objections-honoraires` ; document : `devis-architecte`.
 - Analyse des devis perdus sur une période : `analyser-ventes-agence`. Marchés publics : `repondre-marche-public`.

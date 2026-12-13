@@ -15,7 +15,7 @@
 | Langue | — | Français parmi les langues les mieux prises en charge | aistudio docs |
 | Marquage | C2PA + SynthID, pas de filigrane visible | SynthID + C2PA ; filigrane visible désactivable depuis 08/2026 sauf obligation légale | help.openai.com/en/articles/8912793 ; techrepublic.com (08/2026) |
 
-**Choix par défaut** (synthèse du bench, confiance moyenne) : Nano Banana 2.1 d'abord pour l'esquisse → rendu ; ChatGPT si les perspectives fuyantes posent problème ou si l'utilisateur n'a que ChatGPT. Demander 2 à 3 variantes au premier passage. Les tests cités portent sur des versions antérieures (NB2, NB Pro, GPT Image 2).
+**Choix par défaut** (synthèse des tests cités, confiance moyenne) : Nano Banana 2.1 d'abord pour l'esquisse → rendu ; ChatGPT si les perspectives fuyantes posent problème ou si l'utilisateur n'a que ChatGPT. Demander 2 à 3 variantes au premier passage. Les tests cités portent sur des versions antérieures (NB2, NB Pro, GPT Image 2).
 
 Quotas gratuits : ni OpenAI ni Google ne publient de nombre d'images par jour ; ils peuvent changer sans préavis (*à vérifier* au moment de l'usage).
 
@@ -36,7 +36,7 @@ Quotas gratuits : ni OpenAI ni Google ne publient de nombre d'images par jour ; 
 - Utiliser le vocabulaire de prise de vue (grand-angle, contre-plongée).
 - Gabarit croquis → photo (paraphrase) : « Transforme ce croquis [technique] de [sujet] en photo [style]. Garde [éléments] du croquis, ajoute [matériaux, détails]. »
 
-**Pratiques convergentes des bibliothèques de prompts** (bench 2, à titre d'idées) : liste de ce qui reste + changement nommé précisément + lumière et saison ; « ne change rien d'autre » en fin d'édition ; références numérotées avec un rôle ; recadrer cartouches et logos des références ; nommer la teinte de façade à garder lors d'un changement de saison ; préciser « intact, neuf » pour les matériaux sombres (meltflexai.com, 21/10/2026, source éditeur). Un guide recommande une vue à hauteur d'œil et une focale équivalente 24–28 mm pour l'architecture (redraw.pro, 04/05/2026, source éditeur).
+**Pratiques convergentes des bibliothèques de prompts** (à titre d'idées) : liste de ce qui reste + changement nommé précisément + lumière et saison ; « ne change rien d'autre » en fin d'édition ; références numérotées avec un rôle ; recadrer cartouches et logos des références ; nommer la teinte de façade à garder lors d'un changement de saison ; préciser « intact, neuf » pour les matériaux sombres (meltflexai.com, 21/10/2026, source éditeur). Un guide recommande une vue à hauteur d'œil et une focale équivalente 24–28 mm pour l'architecture (redraw.pro, 04/05/2026, source éditeur).
 
 ## 3. Préparer la base
 

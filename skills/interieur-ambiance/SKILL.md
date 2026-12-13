@@ -51,9 +51,11 @@ Poser au maximum 3 à 5 questions bloquantes, en un seul message.
 ## Cadre
 
 - **Guides officiels** : nommer ce qui change **et** ce qui reste, répéter les invariants à chaque tour, numéroter les images de référence et leur donner un **rôle** (palette, texture, objet), une modification par tour (guide de prompt OpenAI GPT Image 2.5/2.6 ; guide Gemini image-generation, consultés le 29/11/2026).
-- **Faiblesses connues** : dimensions et hauteurs modifiées, fenêtres et portes déplacées ou redimensionnées, murs retirés, mobilier qui ne tient pas (forum Chief Architect) ; produits de marque qui apparaissent (bench marché, cas d'usage intérieur) ; erreurs de comptage d'éléments répétés (fal.ai, 06/05/2026).
+- **Faiblesses connues** : dimensions et hauteurs modifiées, fenêtres et portes déplacées ou redimensionnées, murs retirés, mobilier qui ne tient pas (forum Chief Architect) ; produits de marque qui apparaissent (constat de terrain, sans source publiée) ; erreurs de comptage d'éléments répétés (fal.ai, 06/05/2026).
 - **Choix d'outil** : Nano Banana 2.1 recommandé pour le restylage multi-références (confiance moyenne) ; ChatGPT à égalité sur le remplacement de matériaux (desktoparchitect.com, 13/06/2026).
 Détails, sources et grilles : `references/cadre.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions pour Claude
 

@@ -67,7 +67,7 @@ Réintégration dans l'original nécessaire : oui / non — [zone].
 
 ## 7. Méthode de remplacement (seulement si « abandonner »)
 - Méthode recommandée : photo réelle / photomontage manuel / rendu depuis la maquette / document technique.
-- Ce qui peut encore être fait avec l'IA (ex. ambiance du ciel seulement) : …
+- Ce qui peut encore être fait avec l'IA (ex. raccord de lumière et de matière sur la zone modifiée, jamais le ciel ni le contexte) : …
 
 ## 8. Entrée d'archive
 | ID | Date | Projet / finalité | Outil et modèle | Compte | Images d'entrée (rôle, droits) | Liste de conservation | Prompt (passe) | Fichier | Contrôle | Décision | Mentions | Validé par |

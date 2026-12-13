@@ -47,7 +47,7 @@ Use the mode-specific table structures in `references/structure-devis.md`. Modes
 ### Step 4 — Apply numbering, TVA and legal mentions
 
 - Number: the agency's own devis format if it has one; otherwise propose `D-AAAA-NNN`.
-- TVA per `references/mentions-legales.md` § 4: 20 % by default for architect fees; no TVA + mention art. 293 B if the architect is under franchise en base; territoriality if the building is outside metropolitan France.
+- TVA per `references/mentions-legales.md` § 4: ask the rate — 20 % by default for architect fees, 10 % possible when the architect runs the maîtrise d'œuvre of eligible housing-renovation works; no TVA + mention art. 293 B if the architect is under franchise en base; territoriality if the building is outside metropolitan France.
 - Include every mention from `references/mentions-legales.md` §§ 1–2 that applies to this issuer/client profile, and attach/mention the attestation d'assurance.
 
 ### Step 5 — Generate the file

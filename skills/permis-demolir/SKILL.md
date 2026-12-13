@@ -1,6 +1,6 @@
 ---
 name: permis-demolir
-description: Generates the support documents for a French "Permis de Démolir" (PD) application — a personalized checklist of required pieces (PD1–PD3 plus conditional pieces) and a notice de démolition (.docx, serving as PD4/PD6/PD8/PD9 where the code requires one). Checks first that a PD is actually required. Does not fill CERFA forms, produce photos or perform diagnostics. Use when the user mentions permis de démolir, démolition, or PD for a French building project.
+description: Generates the support documents for a French "Permis de Démolir" (PD) application — a personalized checklist of required pieces (PD1–PD3 plus conditional pieces) and a notice de démolition (.docx, serving as PD4/PD8/PD9 where the code requires one). Checks first that a PD is actually required. Does not fill CERFA forms, produce photos or perform diagnostics. Use when the user mentions permis de démolir, démolition, or PD for a French building project.
 ---
 
 # Permis de Démolir (PD)
@@ -33,7 +33,7 @@ Read `references/structure-pd.md` ("Quand est-il obligatoire ?" + the Aiguillage
 
 ### Step 3 — Build the requested documents
 
-Read `references/structure-pd.md` for the pièces table (PD1–PD3 always; PD4–PD9 only for MH-inscrit buildings and SPR/abords; environmental pieces) and the notice structure. The notice is mandatory only as PD4/PD6 (MH inscrit) or PD8/PD9 (parties conservées, SPR/abords); otherwise present it as an optional note. Diagnostics (amiante, PEMD, plomb) are site obligations, not dossier pieces — list them separately. Any value not supplied stays as a visible `[à préciser]`.
+Read `references/structure-pd.md` for the pièces table (PD1–PD3 always; PD4, PD5, PD8, PD9 only for MH-inscrit buildings and SPR/abords/site classé; environmental pieces) and the notice structure. The notice is mandatory only as PD4 (MH inscrit) or PD8/PD9 (parties conservées, SPR/abords/site classé); otherwise present it as an optional note. Diagnostics (amiante, PEMD, plomb) are site obligations, not dossier pieces — list them separately. Any value not supplied stays as a visible `[à préciser]`.
 
 ### Step 4 — Generate the files
 

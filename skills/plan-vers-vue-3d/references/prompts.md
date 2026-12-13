@@ -70,7 +70,7 @@ SORTIE : fond blanc, format [ratio du plan, ex. 3:2], aucun texte, aucune cote, 
 ```
 Change uniquement la zone sélectionnée : [description de la correction]. Ne change rien d'autre : murs, ouvertures, point de vue, lumière.
 ```
-La sélection « n'est pas toujours précise » (aide OpenAI, consultée le 29/11/2026) : recontrôler toute l'image ensuite.
+Les modifications « peuvent dépasser la zone sélectionnée » (aide OpenAI, consultée le 29/11/2026) : recontrôler toute l'image ensuite.
 
 ## Pièges connus
 

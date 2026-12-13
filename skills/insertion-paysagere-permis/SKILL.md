@@ -57,6 +57,8 @@ Poser au maximum 3 à 5 questions bloquantes, en un seul message.
 - **Outils** : les deux modèles dérivent sur la géométrie et comptent mal les éléments répétés ; OpenAI recommande de **recomposer** l'édition validée sur l'original quand des pixels doivent rester identiques.
 Détails, sources et grille d'aiguillage : `references/cadre.md`. Bloc conformité : `references/conformite.md`.
 
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
+
 ## Instructions pour Claude
 
 ### Étape 1 — Cadrer et aiguiller
@@ -132,7 +134,7 @@ Passer `references/checklist.md`. Contrôles bloquants :
 
 ## Conformité
 
-Résumé (détails dans `references/conformite.md`) : fidélité aux plans ; aucune modification du contexte existant ; végétation seulement si la notice dit quand et à quelle hauteur elle est plantée ; mention de méthode recommandée (« photomontage réalisé à partir de la photographie PC7 ; zones modifiées assistées par IA ») ; « non contractuel » ne protège pas une image trompeuse (critère CE 452955) ; information du client ; archivage ; droits sur les photos d'entrée.
+Résumé (détails dans `references/conformite.md`) : fidélité aux plans ; aucune modification du contexte existant ; végétation seulement si la notice dit quand et à quelle hauteur elle est plantée ; mention de méthode recommandée (« Photomontage réalisé à partir de la photographie PC7 (prise le [date], point de vue reporté au plan de masse). Zones modifiées : [liste]. Retouche de ces zones assistée par IA ([outil]), recomposée sur la photographie d'origine. Matériaux et teintes conformes à la notice PC4. » ; pour une DP : DP7 et notice DP) ; « non contractuel » ne protège pas une image trompeuse (critère CE 452955) ; information du client ; archivage ; droits sur les photos d'entrée.
 
 ## Quand ne pas utiliser l'IA
 

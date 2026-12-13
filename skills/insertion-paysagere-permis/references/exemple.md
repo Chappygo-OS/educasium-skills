@@ -34,9 +34,9 @@ DP7 elle-même, prise le [date] à 10 h depuis la place, point de vue n° 1 sur 
 | Repère | Hauteur | Statut |
 |---|---|---|
 | Porte d'entrée | 2,15 m (mesurée par l'architecte) | Observé |
-| Appui de fenêtre R+1 | [à relever] | — |
+| Appui de fenêtre R+1 | 3,95 m (mesuré par l'architecte) | Observé |
 
-**Hypothèse** : la tolérance de contrôle n'est pas utile ici (aucune hauteur ne change) ; les repères servent à vérifier que l'IA n'a pas déformé le bâtiment.
+**Tolérance retenue** : ± 5 cm sur les deux repères (choix de l'agence) ; aucune hauteur ne change, les repères servent à vérifier que l'IA n'a pas déformé le bâtiment.
 
 **À conserver strictement** : point de vue, cadrage, horizon ; l'église et les deux maisons voisines, le lampadaire, le platane, le ciel tels qu'ils sont ; R+1, six fenêtres en façade (3 + 3) et la porte, toiture en tuiles canal, pente et génoise ; lumière et ombres.
 
@@ -86,7 +86,7 @@ Titre « DP6 — Document graphique d'insertion » ; adresse [fictive] ; demande
 > « Photomontage réalisé à partir de la photographie DP7 (prise le [date], point de vue reporté au plan de masse). Zones modifiées : enduit de la façade sur place, volets. Retouche de ces zones assistée par IA (ChatGPT Images 2.6), recomposée sur la photographie d'origine. Matériaux et teintes conformes à la notice. »
 
 ### 9. À relever / à vérifier
-- Hauteur de l'appui de fenêtre R+1 ; référence de la teinte vert sauge.
+- Référence de la teinte vert sauge.
 - Hauteur de l'abri de jardin au regard du PLU (hors IA, à vérifier par l'architecte).
 
 ### 10. Suite

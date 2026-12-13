@@ -185,7 +185,7 @@ export SERVICE_API_KEY="your_key_here"
 setx SERVICE_API_KEY "your_key_here"
 ```
 
-### Claude Code settings.json (per-server env)
+### Claude Code `.mcp.json` (per-server env)
 ```json
 {
   "mcpServers": {
@@ -200,7 +200,7 @@ setx SERVICE_API_KEY "your_key_here"
 }
 ```
 
-The `env` block in settings.json injects variables only for that MCP server process, without exposing them globally.
+The `env` block in `.mcp.json` injects variables only for that MCP server process, without exposing them globally.
 
 ---
 

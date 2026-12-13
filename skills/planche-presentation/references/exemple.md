@@ -33,7 +33,7 @@ Choix : hero généré sous Nano Banana 2.1 en 4K, ratio 3:2 (sortie suffisante,
 | Prompts | Un membre avait écrit « style [architecte japonais connu] » dans un brouillon | Supprimé ; remplacé par « toiture en sheds fins, bois clair, lumière zénithale diffuse » |
 | Anonymat | Photo du site en vignette déjà publiée sur le compte Instagram de l'agence | Remplacée par une photo inédite |
 | Métadonnées | Champ « Auteur » du PDF = nom de l'agence | Vidé à l'export |
-| Résolution | Hero 4K = 4 096 px de large (à vérifier : chiffre lu sur le fichier) ≥ 3 272 px | OK |
+| Résolution | Hero 4K en 3:2 = 5 056 × 3 392 px (docs Google ; à confirmer sur le fichier) ≥ 3 272 px | OK |
 
 À relever : surface de plancher exacte pour le cartouche anonyme (la notice indique « environ 1 200 m² », chiffre à confirmer par l'économiste).
 

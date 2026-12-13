@@ -33,8 +33,8 @@ Réponses : baie coulissante 2,40 m au sud, fenêtre 1,20 m à l'ouest, porte d'
 | N° | Rôle unique | Garde | Exclut | Droits |
 |---|---|---|---|---|
 | 1 | Base (capture SketchUp) | Tout le structurel | — | Propre |
-| 2 | Palette | Tons ocre, lin, chêne | Mobilier, composition | Tiers : usage interne seulement, à vérifier avant toute publication |
-| 3 | Forme du canapé | Silhouette basse | Marque, détails reconnaissables | Tiers : à vérifier |
+| 2 | Palette | Tons ocre, lin, chêne | — | Image de tiers **non téléversée** : palette décrite en mots dans le prompt |
+| 3 | Forme du canapé | Silhouette basse | — | Image de tiers **non téléversée** : « canapé trois places bas, accoudoirs fins » décrit en mots |
 | 4 | Texture du sol | Chêne huilé, lames larges | — | Remplacée par une photo d'échantillon prise par l'agence |
 | 5 | Suspension design connue | — | **Retirée** : pièce reconnaissable | — |
 
@@ -46,7 +46,7 @@ Réponses : baie coulissante 2,40 m au sud, fenêtre 1,20 m à l'ouest, porte d'
 ### 5. Prompt passe 2 (Nano Banana)
 ```
 En utilisant l'image 1 (séjour, base à conserver, sol et murs déjà validés), place un canapé trois places
-en lin écru à la silhouette basse de l'image 3, contre le mur plein face à la baie, et une table en chêne
+en lin écru à silhouette basse et accoudoirs fins, contre le mur plein face à la baie, et une table en chêne
 de 1,60 m avec six chaises près de la fenêtre ouest. Le canapé mesure 2,20 m : un peu moins que la baie
 coulissante de 2,40 m. La pièce, la hauteur sous plafond de 2,50 m, la baie, la fenêtre, la porte d'entrée,
 le poêle et le parquet restent exactement identiques ; même cadrage, même lumière. Aucun texte ni logo,

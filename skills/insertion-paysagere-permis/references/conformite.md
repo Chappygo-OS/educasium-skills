@@ -1,6 +1,6 @@
 # Conformité — insertion paysagère assistée par IA
 
-Synthèse au 29/11/2026, sources dans le benchmark juridique de la série. Ce n'est pas un avis juridique ; les points marqués « à vérifier » doivent l'être avant d'être présentés comme certains.
+Synthèse au 29/11/2026, sources dans `cadre.md`. Ce n'est pas un avis juridique ; les points marqués « à vérifier » doivent l'être avant d'être présentés comme certains.
 
 ## 1. Fidélité (le point décisif)
 
@@ -11,7 +11,7 @@ Synthèse au 29/11/2026, sources dans le benchmark juridique de la série. Ce n'
 
 ## 2. Mention de méthode (recommandation, pas obligation écrite)
 
-Le benchmark recommande, par prudence, d'indiquer la méthode sur la pièce. Formulation proposée, en pied de planche :
+Par prudence, indiquer la méthode sur la pièce. Formulation proposée, en pied de planche :
 
 > « Photomontage réalisé à partir de la photographie PC7 (prise le [date], point de vue reporté au plan de masse). Zones modifiées : [liste]. Retouche de ces zones assistée par IA ([outil]), recomposée sur la photographie d'origine. Matériaux et teintes conformes à la notice PC4. »
 

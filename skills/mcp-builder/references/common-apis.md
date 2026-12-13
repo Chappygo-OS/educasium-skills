@@ -24,7 +24,7 @@ Used by `/mcp-builder`. Pre-researched patterns for popular APIs frequently requ
 
 ## HubSpot
 
-**Auth**: Bearer token (private app access token) or API key (legacy)
+**Auth**: Bearer token (private app access token)
 **Base URL**: `https://api.hubapi.com`
 
 **Common tools to build**:
@@ -56,7 +56,7 @@ Used by `/mcp-builder`. Pre-researched patterns for popular APIs frequently requ
 
 ## Airtable
 
-**Auth**: Bearer token (`AIRTABLE_API_KEY` or personal access token)
+**Auth**: Bearer token (personal access token, `AIRTABLE_TOKEN`)
 **Base URL**: `https://api.airtable.com/v0`
 **Path pattern**: `/v0/{baseId}/{tableIdOrName}`
 
@@ -79,7 +79,7 @@ Used by `/mcp-builder`. Pre-researched patterns for popular APIs frequently requ
 **Common tools to build**:
 - `slack_post_message` — post a message to a channel
 - `slack_get_channel_history` — get recent messages from a channel
-- `slack_search_messages` — search messages across the workspace
+- `slack_search_messages` — search messages across the workspace (needs a user token `xoxp-`, not the bot token)
 - `slack_get_user` — get user info by ID or email
 
 **Key note**: All Slack API endpoints return `{ ok: true/false, error?: string }`. Always check `ok` before processing the response.
@@ -138,7 +138,7 @@ async function linearQuery(query: string, variables?: object) {
 
 **Auth**: Personal access token (classic or fine-grained)
 **Base URL**: `https://api.github.com`
-**Required header**: `Accept: application/vnd.github.v3+json`
+**Recommended headers**: `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`
 
 **Common tools to build**:
 - `github_search_repos` — search repositories

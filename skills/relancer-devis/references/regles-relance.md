@@ -1,6 +1,6 @@
 # Règles applicables aux relances de devis — repères vérifiés
 
-**Pas un avis juridique.** Sources consultées le 2026-11-29 ; revérifier avant usage. Cohérent avec `creer-sequences-email-marketing/references/regles-cnil.md` et les skills `devis-architecte`, `contrat-moe`, `mise-en-demeure`.
+**Pas un avis juridique.** Sources consultées le 2026-11-29 ; revérifier avant usage. Cohérent avec `repondre-demande-entrante/references/regles-cnil.md` et les skills `devis-architecte`, `contrat-moe`, `mise-en-demeure`.
 
 ## 1. Relance commerciale, relance d'impayé, mise en demeure
 

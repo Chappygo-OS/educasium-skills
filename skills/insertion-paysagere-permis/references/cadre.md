@@ -27,7 +27,7 @@
 | Annulation sur recours d'un tiers | Un dossier incomplet ou inexact n'entraîne l'illégalité que si l'erreur a été « de nature à fausser l'appréciation portée par l'autorité administrative » | CE, 10 oct. 2022, n° 452955, pt 12 |
 | Fraude | Une simple imprécision du document d'insertion n'est pas une fraude ; la fraude suppose une manœuvre destinée à tromper ; elle permet le retrait du permis à tout moment | CE, 5 févr. 2018, n° 407149 |
 | Disciplinaire | Intégrité et transparence (art. 12), appréciation erronée de ses moyens (art. 35) — Code de déontologie, version consolidée CNOA du 21/07/2026 | architectes.org |
-| Pénal | Fausse déclaration pour obtenir une autorisation (C. pén. art. 441-6) | **À vérifier** (non vérifié dans le benchmark) |
+| Pénal | Fausse déclaration pour obtenir une autorisation (C. pén. art. 441-6) | **À vérifier** (non vérifié sur texte) |
 
 Conséquence pratique : une image **délibérément flatteuse** (voisin effacé, hauteur réduite, écran d'arbres inventé) pour contourner une règle du PLU ou un avis ABF glisse de l'imprécision vers la fraude.
 
@@ -47,11 +47,11 @@ Règles de décision :
 - « Suppression » ne vise jamais le contexte : un voisin, un poteau, un arbre existant que le projet ne supprime pas restent sur l'image.
 - construires.fr (mis à jour le 31/10/2026) juge l'IA utile pour les petites modifications et peu fiable pour les nouveaux volumes ou extensions (proportions, angles de toit, perspective) ; il signale des erreurs de hauteur de 15 à 30 % et indique qu'une erreur d'environ 20 % peut conduire à un refus ou à une demande de pièces (source unique, à prendre comme ordre de grandeur rapporté, pas comme norme).
 
-## 5. Faits outils utiles (benchmark du 29/11/2026)
+## 5. Faits outils utiles (recherche du 29/11/2026)
 
 | Fait | Source |
 |---|---|
-| ChatGPT Images 2.6 (04/11/2026), disponible sur toutes les formules ; outil **Sélection** dans l'éditeur, dont les zones « ne sont pas toujours précises » et dont l'édition peut déborder | openai.com/index/introducing-images-2-6 ; help.openai.com/en/articles/11084440 |
+| ChatGPT Images 2.6 (04/11/2026), disponible sur toutes les formules ; outil **Sélection** dans l'éditeur, dont les modifications « peuvent dépasser la zone sélectionnée » | openai.com/index/introducing-images-2-6 ; help.openai.com/en/articles/11084440 |
 | ChatGPT : annotations (markup) sur zones avec 2.6, commentaires sur image et Sketch depuis 2.5, images de référence réutilisables | openai.com (2.5 et 2.6) ; testingcatalog.com (05/11/2026) |
 | Guide OpenAI : dire ce qui change **et** ce qui reste ; répéter les invariants à chaque tour ; pour des pixels identiques, **recomposer** l'édition validée sur l'original | developers.openai.com, guide image-prompting (consulté le 29/11/2026) |
 | Nano Banana 2.1 (06/10/2026) : édition plus proche de l'original, édition par masque améliorée, jusqu'à 14 images d'entrée ; la sortie garde par défaut la taille et le ratio de l'entrée | aistudio.google.com (docs, oct. 2026) ; workspaceupdates.googleblog.com (nov. 2026) |
@@ -70,7 +70,7 @@ Aucun test indépendant d'insertion de permis avec NB 2.1 ou GPT-Image-2.6 n'exi
 | Photo à garder intacte avec plusieurs références (échantillon d'enduit, tuile) | Nano Banana 2.1 | Références numérotées, ratio conservé |
 | Dans tous les cas | Recomposition sur la photo d'origine | Aucun des deux ne garantit des pixels identiques |
 
-## 7. Bonnes pratiques de fond (synthèse bench-3 et construires.fr)
+## 7. Bonnes pratiques de fond (synthèse, dont construires.fr)
 
 1. Partir des **vraies photos PC7/PC8**, même point de vue, même focale, points reportés sur les plans.
 2. Projet **géométriquement fidèle** aux plans PC2 à PC5 et aux matériaux de la notice PC4.

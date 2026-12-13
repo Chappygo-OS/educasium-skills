@@ -42,7 +42,7 @@ Rules:
 - Use the lots, companies and names **exactly as the user gives them**. Never add lots, percentages, dates or companies that were not stated.
 - If information for a section is missing, write the visible placeholder `[à préciser]` rather than inventing it, and list what is outstanding after generating.
 - Before reception, defects noted in a CR are **observations / non-conformités**, not "réserves" in the legal sense (réserves are formulated at reception, art. 1792-6 Code civil). Number them `OBS-[n° CR]-[n°]` so `/suivi-reserves` can track them.
-- Carry forward open items from the previous CR if the user provides it (status: soldé / en cours / non traité).
+- Carry forward open items from the previous CR if the user provides it (status: Nouvelle / En cours / Soldée, as in the reference file).
 
 ### Step 3 — Generate the file
 

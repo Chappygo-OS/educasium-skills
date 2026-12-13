@@ -1,6 +1,6 @@
 ---
 name: find-skills
-description: Searches the skills ecosystem for existing Claude skills — use before building anything new. Helps discover and install agent skills when the user asks "how do I do X", "find a skill for X", "is there a skill that can...", or expresses interest in extending capabilities.
+description: Searches skills.sh for existing agent skills before building a new one. Use when the user asks to find, compare or install a skill ("find a skill for X", "is there a skill that can..."), or wants to extend the agent's capabilities.
 ---
 
 # Find Skills
@@ -74,6 +74,8 @@ Run 2–3 searches with different keyword combinations to maximize coverage (e.g
 
 Show at least 5 results. Sort by install count descending.
 
+skills.sh does not show dates: get "Last updated" from the source repo (`gh api "repos/<owner>/<repo>/commits?path=<skill-path>&per_page=1"`), or write "unknown".
+
 ---
 
 ## STEP 5 — APPLY QUALITY GATES
@@ -101,7 +103,7 @@ Example response:
 ```
 I found a skill that might help! The "react-best-practices" skill provides
 React and Next.js performance optimization guidelines from Vercel Engineering.
-(185K installs)
+([install count from the search results])
 
 To install it:
 npx skills add vercel-labs/agent-skills@react-best-practices
@@ -121,14 +123,9 @@ npx skills add <owner/repo@skill> -g -y
 
 The `-g` flag installs globally (user-level) and `-y` skips confirmation prompts.
 
-**For Claude Code (terminal)**:
-```bash
-claude skill install [skill-name]
-```
+**For Claude Code**: the `npx skills add ... -g` command above installs into `~/.claude/skills/`; restart Claude Code afterwards so the skill is picked up.
 
-**For Claude.ai / Projects**:
-- Go to the skill page at skills.sh/[skill-name]
-- Click "Install" and follow the import instructions
+**For Claude.ai**: download the skill folder from its GitHub repo and upload it as a zip in Claude.ai's skills settings.
 
 **Check for updates later:**
 ```bash

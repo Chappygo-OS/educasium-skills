@@ -35,4 +35,4 @@ Les éléments ci-dessous sont des **points à traiter**, pas des valeurs par d�
 
 ## Maître d'ouvrage public
 
-- Le contrat de ce skill est un contrat **privé**. Pour un acheteur public, le cadre est un marché public (Code de la commande publique, L2431-1 et s., R2431-1 et s. ; CCAG-MOE le cas échéant). Mission de base pour un bâtiment : ESQ (neuf) ou DIAG (réhabilitation), AVP (APS + APD), PRO, ACT, VISA, DET, AOR ; EXE et OPC en complément. Signaler à l'utilisateur que le document doit suivre les pièces du marché de l'acheteur.
+- Le contrat de ce skill est un contrat **privé**. Pour un acheteur public, le cadre est un marché public (Code de la commande publique, L2431-1 et s., R2431-1 et s. ; CCAG-MOE le cas échéant). Mission de base pour un bâtiment : ESQ (neuf uniquement), AVP (APS + APD), PRO, ACT, VISA, DET, AOR ; en réhabilitation, la mission de base commence à l'AVP, le DIAG étant une étude préalable distincte ; EXE et OPC en complément (art. R2431-4 et R2431-5 CCP — à vérifier sur le texte en vigueur). Signaler à l'utilisateur que le document doit suivre les pièces du marché de l'acheteur.

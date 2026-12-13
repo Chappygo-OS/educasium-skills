@@ -6,7 +6,7 @@ Cocher chaque case avant de livrer. Une case bloquante (**B**) non cochée empê
 - [ ] **B** Le rôle exact de l'agence est écrit sur chaque fiche (mission, forme d'intervention, coauteurs).
 - [ ] **B** Aucun chiffre, résultat, nom ou citation inventé ; chaque donnée a une source ou est « à relever ».
 - [ ] La nature du coût est précisée (estimé, marché, décompte final) et la surface est qualifiée (SDP, SHAB…).
-- [ ] Les projets réalisés chez un ancien employeur sont présentés comme expérience personnelle, agence auteur nommée.
+- [ ] Les projets réalisés chez un ancien employeur sont présentés comme expérience personnelle, agence auteur nommée, certificat de l'employeur obtenu (Code de déontologie, art. 45) ou noté « à obtenir ».
 - [ ] Les dates permettent de vérifier la période exigée dans un marché public (trois dernières années, sauf autre période prévue).
 
 ## Autorisations

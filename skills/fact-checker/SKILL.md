@@ -97,7 +97,7 @@ See `references/domain-guides.md` for domain-specific verification guidance (AI/
 
 **Content checked**: [title or first line of content]
 **Date checked**: [today's date]
-**Summary**: X true, Y mostly true, Z unverifiable, W outdated, V false.
+**Summary**: X true, Y mostly true, M mixed, Z unverifiable, W outdated, V false.
 **Overall verdict**: [Clean / Needs minor fixes / Significant issues / Do not publish]
 
 ---
@@ -178,7 +178,7 @@ After the full report, add:
 ## Skill integrations
 
 - **`/humanizer`** — run after fact-checking to clean AI markers from the corrected draft
-- **`/deep-research`** — when a claim requires deep investigation beyond quick search
+- **A deep-research skill, if one is installed** — when a claim requires deep investigation beyond quick search
 - **`/prompt-master`** — when the text to check is itself a prompt that needs structural improvement
 
 ## Notes

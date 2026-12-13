@@ -32,7 +32,7 @@ Used by `/fact-checker`. Common patterns of AI-generated false or misleading con
 
 **How to detect**: Search for the study by institution + year + topic. If the specific study doesn't appear on the institution's website or in academic databases, it doesn't exist.
 
-**Note**: There IS a real Stanford/MIT study on remote work productivity — but the specific numbers, framing, and conclusions are frequently mangled in AI output. Always verify.
+**Note**: There IS real academic research on remote work productivity (e.g. Bloom et al., Stanford) — but the specific numbers, framing, and conclusions are frequently mangled in AI output. Always verify.
 
 ---
 
@@ -94,7 +94,7 @@ Used by `/fact-checker`. Common patterns of AI-generated false or misleading con
 **What it looks like**:
 > "Anthropic was founded in 2021." (True)
 > "Anthropic has raised over $7 billion in total funding." (May need verification — funding rounds change)
-> "Claude 3 Opus has a 200k token context window." (Outdated — newer versions have different specs)
+> "Claude's context window is 200k tokens." (Outdated — current models differ)
 
 **Why it happens**: AI has partial information and fills in the rest with plausible values.
 

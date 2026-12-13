@@ -28,7 +28,7 @@ Hors de ces cas, aucune autorisation de démolir n'est requise (mais les autres 
 
 **Démolition + reconstruction** : la demande de permis de construire ou d'aménager peut porter sur la démolition (pièces PCMI19 / PC27 du permis, R431-21) → `/permis-construire`. Une démolition partielle liée à des travaux soumis à DP peut aussi figurer dans la DP (vérifier le formulaire 16702).
 
-## Aiguillage — PD, PC, DP ou PA ? (identique dans les 4 skills urbanisme)
+## Aiguillage — PD, PC, DP ou PA ?
 
 | Situation | Formalité |
 |-----------|-----------|
@@ -39,7 +39,7 @@ Hors de ces cas, aucune autorisation de démolir n'est requise (mais les autres 
 | Extension en **zone urbaine (U)** d'un PLU créant > 20 m² et ≤ 40 m² | DP, **sauf** si le total après travaux dépasse 150 m² → PC + architecte |
 | Extension > 20 m² hors zone U, ou > 40 m² en zone U | PC (R421-14 a) |
 | Changement de destination avec modification des structures porteuses ou de la façade | PC (R421-14 c) ; sans → DP (R421-17 b) |
-| Lotissement avec voies, espaces ou équipements communs, ou en site classé, SPR ou abords MH | PA (R421-19 a) |
+| Lotissement prévoyant la création ou l'aménagement de voies, d'espaces ou d'équipements communs à plusieurs lots | PA (R421-19 a) ; sans équipements communs, DP même en secteur protégé (décret n° 2026-674, demandes déposées depuis le 28 septembre 2026) |
 | Démolition dans les cas R421-27 / R421-28 ci-dessus | PD (Cerfa 13405), ou intégrée au PC / PA |
 | Démolition hors de ces cas, ou cas R421-29 | Aucune autorisation d'urbanisme |
 
@@ -58,8 +58,8 @@ Hors de ces cas, aucune autorisation de démolir n'est requise (mais les autres 
 | Code | Quand ? | Intitulé |
 |------|---------|----------|
 | PD4 + PD5 | Démolition **totale** d'un bâtiment inscrit au titre des monuments historiques | Notice expliquant les raisons pour lesquelles la conservation du bâtiment ne peut plus être assurée (R451-3 a) ; photographies des façades, toitures et dispositions intérieures (R451-3 b) |
-| PD6 + PD7 + PD8 | Démolition **partielle** d'un bâtiment inscrit MH | Même notice et photographies ; descriptif des moyens mis en œuvre pour éviter toute atteinte aux parties conservées (R451-3 c) |
-| PD9 | Démolition en **SPR** ou en **abords de monument historique** | Descriptif des moyens mis en œuvre pour éviter toute atteinte au patrimoine protégé (R451-4) |
+| PD4 + PD5 + PD8 | Démolition **partielle** d'un bâtiment inscrit MH | Même notice et photographies (codées PD6 / PD7 dans la notice 51434, absentes du bordereau du Cerfa 13405*15) ; descriptif des moyens mis en œuvre pour éviter toute atteinte aux parties conservées (R451-3 c) |
+| PD9 | Démolition en **SPR**, en **abords de monument historique** ou en **site classé / en instance de classement** (ce dernier cas depuis le 1er juillet 2026, décret n° 2026-291 — à vérifier sur le texte en vigueur ; le bordereau du Cerfa peut ne pas encore le mentionner) | Descriptif des moyens mis en œuvre pour éviter toute atteinte au patrimoine protégé (R451-4) |
 | PD10, PD11 | Cœur de parc national ; site Natura 2000 | Dossiers environnementaux (voir bordereau) |
 | PD13 | Projet soumis à étude d'impact ou à examen au cas par cas | Étude d'impact ou décision de dispense |
 
@@ -76,8 +76,8 @@ Ces diagnostics ne sont **pas** des pièces du permis de démolir, mais conditio
 ## Structure de la notice de démolition
 
 Le code n'impose pas de notice générale pour un PD ordinaire. Le document produit par ce skill sert :
-- de **notice PD4 / PD6** si le bâtiment est inscrit MH (raisons pour lesquelles sa conservation ne peut plus être assurée) ;
-- de **descriptif PD8 / PD9** en démolition partielle d'un MH ou en SPR / abords MH (moyens pour éviter toute atteinte au patrimoine) ;
+- de **notice PD4** si le bâtiment est inscrit MH (raisons pour lesquelles sa conservation ne peut plus être assurée) ;
+- de **descriptif PD8 / PD9** en démolition partielle d'un MH ou en SPR / abords MH / site classé (moyens pour éviter toute atteinte au patrimoine) ;
 - de **note de présentation facultative** dans les autres cas, utile pour l'instructeur.
 
 Tout ce que l'utilisateur n'a pas fourni reste en `[à préciser]`.
@@ -86,7 +86,7 @@ Tout ce que l'utilisateur n'a pas fourni reste en `[à préciser]`.
 Adresse et références cadastrales `[à préciser]`, date de construction (approximative si inconnue), nature (habitation, annexe, commerce, mur…), emprise au sol, surface de plancher et hauteur, matériaux, état général, intérêt patrimonial éventuel, protection applicable (R421-27 / R421-28).
 
 ### 2. Motifs de la démolition
-Justification (reconstruction, vétusté, projet d'aménagement…). Si reconstruction : description sommaire du projet futur et procédure associée (PC/PA). Pour un MH inscrit : raisons pour lesquelles la conservation ne peut plus être assurée (PD4/PD6).
+Justification (reconstruction, vétusté, projet d'aménagement…). Si reconstruction : description sommaire du projet futur et procédure associée (PC/PA). Pour un MH inscrit : raisons pour lesquelles la conservation ne peut plus être assurée (PD4).
 
 ### 3. Conditions de réalisation
 Démolition totale ou partielle, méthode envisagée, parties conservées et moyens de les protéger (PD8), protection du patrimoine protégé voisin (PD9), gestion et valorisation des déchets, précautions vis-à-vis du voisinage (mitoyenneté, réseaux, voirie), calendrier prévisionnel, entreprise si connue.

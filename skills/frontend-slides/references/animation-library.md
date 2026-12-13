@@ -2,6 +2,10 @@
 
 Used by `/frontend-slides`. Ready-to-use CSS animation blocks for slide transitions and content reveals.
 
+These slide transitions use the `.active` paging model. Use them INSTEAD of the scroll-snap rules in the base CSS (drop `scroll-snap-type` / `scroll-snap-align`), never together: mixing the two stacks the slides and hides them.
+
+Your navigation function must call `document.dispatchEvent(new Event('slidechange'))` after it changes the active slide; the counter snippet below listens for it.
+
 ---
 
 ## Slide Transitions
@@ -93,10 +97,11 @@ Apply to bullet items to reveal them one-by-one on each click:
 ```
 
 ```javascript
-// Add class on click
+// Add class on click. This is the deck's only click listener: do not also bind click to nextSlide().
 let revealed = 0;
-const bullets = document.querySelectorAll('.slide.active .bullet-item');
 document.addEventListener('click', () => {
+  // Query inside the handler so it follows the current slide
+  const bullets = document.querySelectorAll('.slide.active .bullet-item');
   if (revealed < bullets.length) {
     bullets[revealed].classList.add('visible');
     revealed++;
@@ -155,7 +160,7 @@ document.addEventListener('slidechange', () => {
 
 ---
 
-## Neon Glow Effect (neon-cyber preset)
+## Neon Glow Effect (neon-terminal preset)
 
 ```css
 .glow-text {

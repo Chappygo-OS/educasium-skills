@@ -95,7 +95,7 @@ Règles :
 ## 7. Débriefing
 
 Après tout résultat (gagné ou perdu) :
-- obtenir les notes et le classement (notification ou demande au titre de R2181-2) ;
+- obtenir les motifs du rejet et les caractéristiques et avantages de l'offre retenue (notification, ou demande au titre de R2181-2 en procédure adaptée / R2181-4 en procédure formalisée) ; demander aussi les notes et le classement, que l'acheteur n'est pas tenu de communiquer à ce titre ;
 - comparer critère par critère avec l'attributaire quand l'information est donnée ;
 - classer chaque écart : **méthode** (réponse mal ciblée), **preuve** (référence faible), **prix**, **conformité** ;
 - mettre à jour la bibliothèque de réponses et la grille go/no-go.

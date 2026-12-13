@@ -126,10 +126,12 @@ Conditions à arrêter avec l'utilisateur ; trame :
 
 Rédaction selon le type de client :
 
-- *Client professionnel ou personne morale* :
+- *Client professionnel (contractant pour son activité)* :
 > « En cas de différend, les parties recherchent une solution amiable et conviennent, avant toute action contentieuse, de saisir pour conciliation le conseil régional de l'Ordre des architectes dont relève l'Architecte. À défaut d'accord, le litige sera porté devant la juridiction compétente. »
 - *Client particulier (consommateur)* :
 > « En cas de différend, les parties recherchent une solution amiable. Conformément aux articles L612-1 et suivants du Code de la consommation, le Maître d'ouvrage peut recourir gratuitement au médiateur de la consommation suivant : [nom, adresse, site — à préciser]. Il peut aussi solliciter une conciliation auprès du conseil régional de l'Ordre des architectes. Ces démarches sont facultatives et ne privent pas les parties de leur droit de saisir le tribunal territorialement compétent. »
+
+Personne morale non professionnelle (syndicat de copropriétaires, association, SCI familiale…) : utiliser la rédaction « particulier » pour la conciliation, qui reste facultative.
 
 Ne pas désigner nommément le tribunal d'une ville avec un client non commerçant.
 

@@ -90,7 +90,7 @@ Jalons d'études et de chantier, alignés sur le calendrier du DCE (tableau ou l
 ### F1. Demande de motifs (si nécessaire, 8 à 12 lignes, vouvoiement)
 Objet : [Consultation, référence] — demande des motifs de rejet
 - rappel de la consultation et de la date de notification ;
-- demande des motifs du rejet et, le cas échéant, des caractéristiques et avantages de l'offre retenue et du nom de l'attributaire (article R2181-2 du Code de la commande publique) ;
+- demande des motifs du rejet et, le cas échéant, des caractéristiques et avantages de l'offre retenue et du nom de l'attributaire (article R2181-2 du Code de la commande publique en procédure adaptée ; article R2181-4 en procédure formalisée) ;
 - demande des notes obtenues par critère, si l'acheteur accepte de les communiquer ;
 - formule de politesse ; aucune contestation.
 

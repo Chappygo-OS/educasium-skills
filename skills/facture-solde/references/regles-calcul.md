@@ -5,7 +5,7 @@
 1. **Montant total définitif HT** = Montant contractuel initial HT (au prorata réalisé si la mission s'arrête avant son terme) + ajustement contractuel éventuel + Σ avenants signés HT.
 2. **Total déjà facturé HT** = Σ HT de toutes les factures précédentes de la mission (acompte + situations) − Σ avoirs HT.
 3. **Solde HT** = Montant total définitif HT − Total déjà facturé HT.
-4. **TVA** = arrondi(Solde HT × taux, 2) — taux normal 20 % pour des honoraires d'architecte ; aucune TVA si l'architecte est en franchise en base.
+4. **TVA** = arrondi(Solde HT × taux, 2) — taux de la mission (20 % par défaut ; 10 % possible pour la maîtrise d'œuvre de travaux de rénovation de logement éligibles, voir `mentions-legales.md` § 4) ; aucune TVA si l'architecte est en franchise en base.
 5. **TTC** = Solde HT + TVA (exactement).
 6. Si le solde HT est **négatif** : trop-facturé → émettre un **avoir** du montant correspondant (pas une facture de solde). S'il est **nul** : pas de facture ; confirmer la clôture par courrier si l'utilisateur le souhaite.
 

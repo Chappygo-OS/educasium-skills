@@ -38,15 +38,15 @@
 - **Art. 50(4)** (déployeur = l'agence) : signaler une image générée ou manipulée qui constitue un hypertrucage ; **art. 50(5)** : clairement, au plus tard à la première exposition. Applicable depuis le 02/08/2026 (règlement (UE) 2024/1689 ; Digital Omnibus 2026/1744 n'a pas reporté l'art. 50 pour les déployeurs).
 - **Lignes directrices** C(2026) 5054 du 20/07/2026 : §113 les bâtiments sont des « objets », ce qui existe « ou peut plausiblement exister » suffit ; §116 retouches mineures non visées, image publicitaire « plus attirante que la réalité » visée ; §122 pas de régime « artistique » allégé pour un contenu purement informatif ou commercial ; §128-129 une étiquette ne corrige pas une atteinte au droit d'auteur ou à l'image ; §152 sanctions ; §154 pas d'étiquetage rétroactif avant le 02/08/2026.
 - **Lecture prudente** (pas un avis juridique) : un rendu photoréaliste d'un projet publié par une agence sur ses réseaux appelle une mention IA ; une image visiblement stylisée (aquarelle, collage) probablement pas.
-- **Plateformes** (benchmark juridique, sources secondaires sauf mention) : Meta applique une étiquette « AI info » via C2PA/IPTC ou déclaration ; LinkedIn affiche une icône « CR » sur les images portant des Content Credentials (page d'aide officielle) ; toutes les images IA ne sont pas détectées.
-- **Marquage des fichiers** : ChatGPT : C2PA + SynthID, pas de filigrane visible ; Google : SynthID + C2PA, filigrane visible désactivable depuis août 2026 sauf là où la loi l'exige (benchmark modèles). Captures d'écran, exports et recompressions peuvent supprimer C2PA : la mention de l'agence reste nécessaire.
+- **Plateformes** (sources secondaires sauf mention) : Meta applique une étiquette « AI info » via C2PA/IPTC ou déclaration ; LinkedIn affiche une icône « CR » sur les images portant des Content Credentials (page d'aide officielle) ; toutes les images IA ne sont pas détectées.
+- **Marquage des fichiers** : ChatGPT : C2PA + SynthID, pas de filigrane visible ; Google : SynthID + C2PA, filigrane visible désactivable depuis août 2026 sauf là où la loi l'exige (docs des outils). Captures d'écran, exports et recompressions peuvent supprimer C2PA : la mention de l'agence reste nécessaire.
 - **Code de bonnes pratiques** sur la transparence (version finale du 10/06/2026, volontaire) : propose des icônes européennes communes utilisables par les déployeurs.
 
 ## 5. Droits sur les photos
 
 | Situation | Règle | Statut de la source |
 |---|---|---|
-| Photo d'un photographe | Œuvre du photographe ; l'utiliser, la recadrer fortement ou la transformer par IA suppose son autorisation ; le créditer | Règle générale (benchmark juridique §4, non vérifiée sur texte) |
+| Photo d'un photographe | Œuvre du photographe ; l'utiliser, la recadrer fortement ou la transformer par IA suppose son autorisation ; le créditer | Règle générale (non vérifiée sur texte) |
 | Téléverser une photo de tiers dans un outil IA | Reproduction ; publication du résultat = adaptation | Idem |
 | Bâtiment d'un autre architecte en sujet principal | Œuvre protégée ; l'exception de panorama (CPI L122-5 11°) ne vise que les personnes physiques, hors usage commercial | Légifrance, vérifié (version au 01/01/2023) |
 | Maison ou intérieur d'un client | Pas de droit exclusif du propriétaire sur l'image de son bien, mais opposition possible en cas de « trouble anormal » ; obtenir son accord par prudence (adresse, intérieur, occupants) | Cass. ass. plén. 07/05/2004, n° 02-10.450 (source secondaire) |
@@ -55,5 +55,5 @@
 ## 6. Cohérence de série
 
 - Une charte courte : cadrage dominant, heure et saison, saturation, gabarit de légende, position des mentions.
-- Outils : Nano Banana 2.1 maintient sujets et objets sur plusieurs tours (jusqu'à 14 références) ; ChatGPT Images 2.6 permet d'enregistrer des images de référence réutilisables, avec une cohérence « variable » selon OpenAI (benchmark modèles).
+- Outils : Nano Banana 2.1 maintient sujets et objets sur plusieurs tours (jusqu'à 14 références) ; ChatGPT Images 2.6 permet d'enregistrer des images de référence réutilisables, avec une cohérence « variable » selon OpenAI (docs des outils).
 - Risque d'uniformisation et de « démonstration » plutôt que de projet (témoignage cité par Batiweb, 27/04/2026) : privilégier les vraies photos de réalisations, les images IA restant identifiées comme intentions.

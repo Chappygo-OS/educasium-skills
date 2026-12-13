@@ -50,7 +50,7 @@ Follow-up: "Can you show me an example of a 'professional' output — either one
 Vague answer: "The process is pretty standard."
 Follow-up: "Walk me through the last time you did this — what did you actually do, step by step?"
 
-**Why**: Vague answers produce vague PRDs. A concrete example is worth 5 abstract descriptions.
+**Why**: Vague answers produce vague skills and plans. A concrete example is worth 5 abstract descriptions.
 
 ---
 
@@ -90,9 +90,9 @@ If the user says "I'd stop using it if it got the tone wrong on client emails," 
 
 ---
 
-## Rule 7: Don't Suggest Solutions During the Interview
+## Rule 7: Don't Design the Solution During the Interview
 
-The interview phase is for understanding, not building. Do not offer solutions, designs, or alternatives while interviewing.
+The interview phase is for understanding, not building. Offering a recommended answer to the current question is expected (see SKILL.md rule 3); proposing architectures, templates or implementation approaches is not.
 
 **Bad** (during interview):
 > "That sounds like it could work well with a template-based approach where..."
@@ -100,32 +100,32 @@ The interview phase is for understanding, not building. Do not offer solutions, 
 **Good**:
 > "Got it — what does the starting input usually look like when this kicks off?"
 
-**Why**: Suggesting solutions prematurely closes down the exploration. The user stops thinking about their real needs and starts reacting to your proposal.
+**Why**: Designing the solution prematurely closes down the exploration. The user stops thinking about their real needs and starts reacting to your proposal.
 
 ---
 
-## Rule 8: Confirm Before Generating the PRD
+## Rule 8: Confirm Before Generating the Skill or Plan
 
 After the interview is complete, write a plain-English summary of everything understood and ask: "Does this match what you have in mind?"
 
-Do not generate the PRD until the user confirms. A misunderstood summary means a wrong PRD.
+Do not generate the skill or plan until the user confirms. A misunderstood summary means a wrong output.
 
 ---
 
-## Rule 9: The PRD Is the Contract
+## Rule 9: The Confirmed Plan Is the Contract
 
-The PRD is not a suggestion — it's the specification. When building from the PRD, implement exactly what is specified:
+The confirmed plan is not a suggestion — it's the specification. When building from it, implement exactly what is specified:
 - No added features that weren't discussed
 - No assumptions about what the user "probably" also wants
 - No scope creep "while I'm at it"
 
-If something important seems missing from the PRD, ask before implementing it.
+If something important seems missing from the plan, ask before implementing it.
 
 ---
 
 ## Rule 10: Mark Assumptions Explicitly
 
-If there's something you assumed during the PRD that wasn't explicitly confirmed, mark it:
+If there's something you assumed while writing the skill or plan that wasn't explicitly confirmed, mark it:
 
 ```
 **Assumption**: The output will be formatted as Markdown.

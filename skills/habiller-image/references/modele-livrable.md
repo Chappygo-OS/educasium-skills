@@ -7,7 +7,7 @@ Statut : Observé / Déclaré / Hypothèse / Recommandation.
 # Habillage — [Projet / image] — [Date]
 
 **Outil** : Nano Banana [version] / ChatGPT Images [version] / aucun (prompts seuls).
-**Finalité** : client / concours / réseaux / permis / interne.
+**Finalité** : client / concours / réseaux / interne.
 
 ## 1. Fiche de cadrage
 | Élément | Contenu | Statut |

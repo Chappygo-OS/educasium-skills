@@ -125,7 +125,7 @@ If two of three return strong results → pick the best from the overlap.
 When you have many results, apply these filters in order:
 
 1. **Install count** ≥ 100 (community-validated)
-2. **Last updated** ≤ 18 months (relevant to current tools)
+2. **Last updated** ≤ 12 months (relevant to current tools)
 3. **Scope fit**: description matches the task specifically
 4. **Author history**: check if the author has other well-regarded skills
 

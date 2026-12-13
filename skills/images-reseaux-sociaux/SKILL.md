@@ -1,6 +1,6 @@
 ---
 name: images-reseaux-sociaux
-description: "Préparer les images d'une agence d'architecture pour LinkedIn, Instagram ou Facebook avec ChatGPT Images 2.6 ou Google Nano Banana : formats par plateforme, série visuelle cohérente, statut honnête de chaque projet (réalisé, en chantier, projet, concours), mention IA (AI Act art. 50, étiquettes des plateformes), droits des photos d'ouvrages livrés. Utiliser avant une publication, une série de posts ou un portfolio en ligne. Produit le tableau des visuels, les prompts (deux variantes), les légendes de statut et les mentions. Ne présente jamais un projet non réalisé comme réalisé, ne publie rien, ne rédige pas le calendrier éditorial complet."
+description: "Préparer les images d'une agence d'architecture pour LinkedIn et Instagram (Facebook : formats à relever dans l'aide Meta) avec ChatGPT Images 2.6 ou Google Nano Banana : formats par plateforme, série visuelle cohérente, statut honnête de chaque projet (réalisé, en chantier, projet, concours), mention IA (AI Act art. 50, étiquettes des plateformes), droits des photos d'ouvrages livrés. Utiliser avant une publication, une série de posts ou un portfolio en ligne. Produit le tableau des visuels, les prompts (deux variantes), les légendes de statut et les mentions. Ne présente jamais un projet non réalisé comme réalisé, ne publie rien, ne rédige pas le calendrier éditorial complet."
 ---
 
 # Images pour les réseaux sociaux
@@ -46,7 +46,7 @@ Exemples :
 | Droits : contrat ou accord du photographe, accord du client (intérieurs, maison), co-auteurs | Indispensable pour les photos | Lister comme « à obtenir » ; bloquer la publication |
 | Personnes identifiables sur les photos | À vérifier | Accord ou floutage |
 | Charte graphique de l'agence | Utile | Proposer une charte de série sobre |
-| Objectif (recrutement, notoriété, prospects) | Utile | Hypothèse ; calendrier : skill marketing `planifier-contenus-sociaux` |
+| Objectif (recrutement, notoriété, prospects) | Utile | Hypothèse ; calendrier : skill `market-social` |
 
 Poser au maximum 3 à 5 questions bloquantes, en une fois.
 
@@ -59,6 +59,8 @@ Détail et sources : `references/cadre.md`.
 4. **Formats** : tableau dans `references/formats.md` (à revérifier dans l'aide officielle avant publication).
 
 Prompts complets : `references/prompts.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions pour Claude
 
@@ -152,6 +154,6 @@ Prompts complets : `references/prompts.md`.
 
 ## Limites et liens
 
-- Ne rédige pas le calendrier éditorial ni les textes complets des posts : skill marketing `planifier-contenus-sociaux` (série marketing-skills, s'il est installé).
+- Ne rédige pas le calendrier éditorial ni les textes complets des posts : skill `market-social` (s'il est installé).
 - Production d'images : `rendu-esquisse`, `avant-apres-renovation`, `variantes-materiaux-lumiere`, `habiller-image`, `planche-presentation`.
 - Contrôle final : `controler-image-ia`.

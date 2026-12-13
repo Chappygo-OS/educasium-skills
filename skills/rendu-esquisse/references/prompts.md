@@ -55,7 +55,7 @@ Reprendre les gabarits de `../controler-image-ia/references/cadre.md` (section �
 
 ## 4. Sans outil de génération (Claude)
 
-Livrer : la fiche de cadrage, les prompts des passes 1 et 2 dans les deux variantes, et la consigne « après chaque image, appliquez la grille `controler-image-ia` avant de passer à la suite ». Indiquer : « Je ne peux pas générer d'image ici ; collez ces prompts dans ChatGPT ou Gemini avec votre base jointe. »
+Livrer : la fiche de cadrage, les prompts de toutes les passes planifiées dans les deux variantes, et la consigne « après chaque image, appliquez la grille `controler-image-ia` avant de passer à la suite ». Indiquer : « Je ne peux pas générer d'image ici ; collez ces prompts dans ChatGPT ou Gemini avec votre base jointe. »
 
 ## 5. À éviter dans un prompt
 - « Imagine », « crée librement », « améliore le projet » : invitations à réinterpréter.

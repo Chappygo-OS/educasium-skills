@@ -48,7 +48,7 @@ If the user already knows the desired preset, skip previews and use it directly.
 
 Otherwise:
 1. Ask what feeling the deck should create: impressed, energized, focused, inspired.
-2. Generate **3 single-slide preview files** in `.ecc-design/slide-previews/`.
+2. Generate **3 single-slide preview files** in `.slide-previews/`.
 3. Each preview must be self-contained, show typography/color/motion clearly.
 4. Ask the user which preview to keep or what elements to mix.
 
@@ -118,7 +118,7 @@ Required features:
 - Progress indicator or slide index
 - Intersection Observer for reveal animations
 - Reduced-motion support (`prefers-reduced-motion`)
-- All resources inline — zero external dependencies
+- All CSS and JS inline. Web fonts are the one allowed external resource: load them via a single `<link>` and always declare a system-font fallback stack so the deck still works offline
 
 Optional enhancements (add when appropriate):
 - Code syntax highlighting (inline CSS, no external lib)

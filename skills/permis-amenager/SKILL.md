@@ -5,7 +5,7 @@ description: Generates the support documents for a French "Permis d'Aménager" (
 
 # Permis d'Aménager (PA)
 
-Support documents for land development permits — lotissements with voies/espaces communs, campings, parkings ouverts au public, and similar projects. Less common for a freelance architect but occasionally needed (small lotissement, division in a protected sector, landscape-scale earthworks).
+Support documents for land development permits — lotissements with voies/espaces communs, campings, parkings ouverts au public, and similar projects. Less common for a freelance architect but occasionally needed (small lotissement with a shared access road, landscape-scale earthworks).
 
 ## Usage
 
@@ -29,7 +29,7 @@ Collect in one message (only what is missing): nature of the aménagement (lotis
 
 ### Step 2 — Confirm a PA is required
 
-Read `references/structure-pa.md` ("Quand est-il nécessaire ?" + the Aiguillage table shared with the other urbanisme skills). Typical traps: a lotissement **without** voies/espaces communs and outside protected sectors is a DP (Cerfa 16703); parking of 10–49 spaces is a DP; affouillements/exhaussements > 2 m need a PA only from 2 ha (from 100 m² in protected sectors). If another procedure applies, say so and point to the right skill. For a lotissement on more than 2 500 m² of terrain, state that an architect or paysagiste concepteur is mandatory (R441-4-2).
+Read `references/structure-pa.md` ("Quand est-il nécessaire ?" + the Aiguillage table shared with the other urbanisme skills). Typical traps: a lotissement **without** voies/espaces/équipements communs is a DP (Cerfa 16703), including in protected sectors for applications filed since 28 Sept 2026 (décret n° 2026-674); parking of 10–49 spaces is a DP; affouillements/exhaussements > 2 m need a PA only from 2 ha (from 100 m² in protected sectors). If another procedure applies, say so and point to the right skill. For a lotissement on more than 2 500 m² of terrain, state that an architect or paysagiste concepteur is mandatory (R441-4-2).
 
 ### Step 3 — Build the requested documents
 

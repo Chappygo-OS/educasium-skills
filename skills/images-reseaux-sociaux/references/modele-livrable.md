@@ -32,7 +32,7 @@ Statut d'une information : Observé / Déclaré / Hypothèse / Recommandation.
 ## 5. Textes d'accompagnement (première ligne de chaque post)
 - #1 : « [Statut] — [crédit] — [mention IA si applicable] »
 - …
-Le texte complet et le calendrier : skill marketing `planifier-contenus-sociaux`.
+Le texte complet et le calendrier : skill `market-social`.
 
 ## 6. Droits à obtenir avant publication
 | Visuel | Auprès de qui | Objet (cession, accord, attestation) | Statut |

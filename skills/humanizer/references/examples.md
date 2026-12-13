@@ -2,6 +2,8 @@
 
 Used by `/humanizer`. Reference examples showing how AI writing transforms into human writing.
 
+The specifics in the "After" versions stand in for facts the author supplied. Never invent numbers, names or features: if the source has none, ask the user or cut the claim.
+
 ---
 
 ## Example 1: LinkedIn Post (Business Topic)
@@ -19,14 +21,14 @@ Used by `/humanizer`. Reference examples showing how AI writing transforms into 
 **After (humanized)**:
 > We cut our proposal writing time from 4 hours to 45 minutes last quarter.
 >
-> Not because we hired faster writers. Because we stopped writing proposals from scratch.
+> We got there by no longer writing proposals from scratch.
 >
 > Here's the actual workflow now: a call ends, I dump my notes into Claude, and a structured first draft is ready before I've closed the Zoom window. I spend 20 minutes editing, not 4 hours staring at a blank doc.
 >
 > Three things made this work:
-> — A prompt template built from our 50 best-performing proposals
-> — A review checklist so nothing important gets missed
-> — A hard rule: the AI draft is a starting point, never the final version
+> - A prompt template built from our 50 best-performing proposals
+> - A review checklist so nothing important gets missed
+> - A hard rule: the AI draft is a starting point, never the final version
 >
 > The proposals are better. Response rates went up 18%. And I get Friday afternoons back.
 
@@ -73,16 +75,16 @@ Used by `/humanizer`. Reference examples showing how AI writing transforms into 
 **After (humanized)**:
 > Six months ago, the best open-source model couldn't write production code. Now it can.
 >
-> Llama 3.1 70B passed a benchmark I care about: it completed a real refactor task in our codebase without breaking tests. GPT-4 couldn't do that reliably 12 months ago.
+> The open-source model we tested passed a benchmark I care about: it completed a real refactor task in our codebase without breaking tests. The leading closed model couldn't do that reliably 12 months ago.
 >
-> What changed wasn't the model size — it was how the model was trained to reason about code. The 2025 open-source models aren't just bigger. They think differently about structured tasks.
+> The gain comes from how the model was trained to reason about code, more than from its size. It shows on structured tasks.
 >
 > That matters if you're an engineering team that dismissed open-source as "good enough for demos." It's not anymore.
 
 **What changed**:
 - Deleted "Furthermore", "Moreover", "As we know", "To summarize" entirely
 - Removed: rapidly evolving landscape, incredible, increasingly sophisticated, leverage, seamlessly, meaningful results
-- Replaced vague "AI is improving" with a specific concrete example (Llama 3.1 70B, a specific benchmark, a real test)
+- Replaced vague "AI is improving" with a specific concrete example (one tested model, a specific benchmark, a real task)
 - Added a specific time reference (6 months ago, 12 months ago)
 - Ended with a direct, specific implication for the reader instead of a generic "AI is here" conclusion
 

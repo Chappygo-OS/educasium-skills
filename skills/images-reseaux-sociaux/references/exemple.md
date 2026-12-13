@@ -30,7 +30,7 @@ Cadrage frontal centré ; lumière de fin de journée douce ; saturation modér�
 ## 4. Textes d'accompagnement (premières lignes)
 - #2 : « En chantier — livraison prévue 2027. Perspective : image d'intention générée par IA à partir de notre maquette. »
 - #3 : « Étude en cours — image d'intention générée par IA, non contractuelle. »
-Rédaction complète et calendrier : `planifier-contenus-sociaux`.
+Rédaction complète et calendrier : skill `market-social`.
 
 ## 5. Archivage
 Prompts, versions, accord des clients, échange avec la photographe : dossier « Communication / 2026-12 ». La publication reste faite par l'agence.

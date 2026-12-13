@@ -15,7 +15,7 @@
 
 ## Quand le permis d'aménager est-il nécessaire ? (R421-19 à R421-22)
 
-- **Lotissements** qui prévoient la création ou l'aménagement de **voies, d'espaces ou d'équipements communs** à plusieurs lots et propres au lotissement, **ou** qui sont situés dans un **site classé** (ou en instance), un **SPR** ou les **abords d'un monument historique** (R421-19 a). Les autres lotissements et divisions relèvent de la **DP** (R421-23 a, Cerfa 16703) → `/declaration-prealable`.
+- **Lotissements** qui prévoient la création ou l'aménagement de **voies, d'espaces ou d'équipements communs** à plusieurs lots et propres au lotissement (R421-19 a). Les autres lotissements et divisions relèvent de la **DP** (R421-23 a, Cerfa 16703) → `/declaration-prealable`, y compris en site classé, SPR ou abords d'un monument historique : le décret n° 2026-674 du 27 juillet 2026 a supprimé ce cas de PA pour les demandes déposées depuis le 28 septembre 2026.
 - Remembrements par une AFU libre prévoyant des voies ou espaces communs (R421-19 b).
 - Création ou agrandissement d'un **terrain de camping** permettant l'accueil de **plus de 20 personnes ou de plus de 6 tentes, caravanes, résidences mobiles ou HLL** (R421-19 c) ; parcs résidentiels de loisirs et villages de vacances classés en hébergement léger (R421-19 d) ; réaménagement augmentant de plus de 10 % le nombre d'emplacements (R421-19 e).
 - Terrain pour au moins deux **résidences démontables** créant plus de 40 m² de surface de plancher au total (R421-19 m).
@@ -24,9 +24,9 @@
 - **Affouillements ou exhaussements** de plus de 2 m de hauteur/profondeur **sur au moins 2 hectares** (R421-19 k) ; sur 100 m² à moins de 2 ha → DP (R421-23 f). En SPR, abords MH, site classé ou réserve naturelle, le PA est requis dès 100 m² (R421-20).
 - En secteur protégé, d'autres aménagements sont soumis à PA quelle que soit leur importance (R421-20 à R421-22 — à vérifier).
 
-Situations fréquentes pour un architecte : petit lotissement avec voie de desserte commune, division en vue de construire en secteur protégé, aire de stationnement d'un projet ouvert au public.
+Situations fréquentes pour un architecte : petit lotissement avec voie de desserte commune, aire de stationnement d'un projet ouvert au public.
 
-## Aiguillage — PA, DP, PC ou PD ? (identique dans les 4 skills urbanisme)
+## Aiguillage — PA, DP, PC ou PD ?
 
 | Situation | Formalité |
 |-----------|-----------|
@@ -34,8 +34,8 @@ Situations fréquentes pour un architecte : petit lotissement avec voie de desse
 | Construction nouvelle, emprise au sol **ou** surface de plancher > 5 m² et les deux ≤ 20 m² | DP (R421-9) — PC si hauteur > 12 m |
 | Construction nouvelle > 20 m² | PC (R421-1) → `/permis-construire` |
 | Extension : ≤ 20 m² → DP ; ≤ 40 m² en zone U d'un PLU → DP sauf total > 150 m² ; au-delà → PC | DP / PC |
-| Lotissement ou division sans voies, espaces ou équipements communs, hors secteur protégé | DP (R421-23 a) → `/declaration-prealable` |
-| Lotissement avec voies, espaces ou équipements communs, ou en site classé, SPR ou abords MH | PA (R421-19 a) |
+| Lotissement ou division sans voies, espaces ou équipements communs, y compris en SPR, abords MH ou site classé (décret n° 2026-674, demandes déposées depuis le 28 septembre 2026) | DP (R421-23 a) → `/declaration-prealable` |
+| Lotissement prévoyant la création ou l'aménagement de voies, d'espaces ou d'équipements communs à plusieurs lots | PA (R421-19 a) |
 | Stationnement ouvert au public : < 10 / 10 à 49 / ≥ 50 unités | Aucune / DP / PA |
 | Affouillement ou exhaussement > 2 m : < 100 m² / 100 m² à < 2 ha / ≥ 2 ha | Aucune / DP / PA (PA dès 100 m² en secteur protégé) |
 | Démolition dans une commune ayant institué le PD ou en secteur protégé | PD → `/permis-demolir`, ou intégrée au PA |
@@ -76,7 +76,7 @@ Situations fréquentes pour un architecte : petit lotissement avec voie de desse
 | PA16 | Défrichement nécessaire | Copie de la lettre du préfet relative à l'autorisation de défrichement |
 | Voir bordereau | Cœur de parc national, ERP, autres cas | Pièces spécifiques du Cerfa |
 
-En secteur protégé (SPR, abords MH), la notice PA2 doit en outre préciser les matériaux utilisés et les modalités d'exécution des travaux (R441-8).
+En secteur protégé (SPR, abords MH, site classé ou en instance de classement (depuis le 1er juillet 2026, décret n° 2026-291 — à vérifier sur le texte en vigueur ; le bordereau du Cerfa peut ne pas encore mentionner ce cas)), la notice PA2 doit en outre préciser les matériaux utilisés et les modalités d'exécution des travaux (R441-8).
 
 **Ne sont pas des pièces exigées du dossier** (à signaler éventuellement, pas à porter comme obligatoires) : le cahier des charges du lotissement (document contractuel de droit privé), une « attestation de desserte » des réseaux, l'étude hydraulique ou la note « loi sur l'eau » (procédure distincte au titre du code de l'environnement si les seuils sont atteints).
 
@@ -96,7 +96,7 @@ Situation et références cadastrales `[à préciser]`, superficie totale, topog
 - **f) Équipements à usage collectif** (locaux à déchets, stationnement vélos, aires de jeux…).
 - **Complément recommandé — gestion des eaux pluviales et raccordement aux réseaux** (eau, assainissement EU/EP, électricité, télécommunications), gestion future des espaces communs (association syndicale ou transfert à la commune), phasage éventuel des travaux.
 
-Compléments : camping / hébergement touristique (impact visuel, trame paysagère, circulations — R441-6) ; constructions édifiées par l'aménageur (implantation, volumes, matériaux) ; secteur protégé (matériaux et modalités d'exécution — R441-8).
+Compléments : camping / hébergement touristique (impact visuel, trame paysagère, équipements collectifs, circulations, HLL envisagées — R443-2) ; constructions édifiées par l'aménageur (implantation, volumes, traitement des limites, matériaux et couleurs — R441-6) ; secteur protégé (matériaux et modalités d'exécution — R441-8).
 
 ### 3. Insertion environnementale et compatibilité avec le PLU
 Impact paysager et mesures d'insertion, préservation des éléments naturels remarquables, compatibilité avec les règles du PLU applicables à la parcelle et avec les OAP éventuelles (à vérifier sur le Géoportail de l'urbanisme).

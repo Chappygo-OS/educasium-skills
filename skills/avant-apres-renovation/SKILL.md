@@ -47,10 +47,12 @@ Poser au maximum 3 à 5 questions bloquantes, en une seule fois. Questions types
 
 Résumé dans `references/cadre.md` :
 - **Guides officiels** : nommer ce qui change et ce qui reste ; reprendre les invariants à chaque tour ; un changement par tour ; **réintégrer la zone validée dans l'original** quand des pixels doivent rester identiques (OpenAI, guide image-prompting) ; gabarit d'édition « modifie uniquement… garde tout le reste exactement identique » (Google, guide Gemini). Consultés le 29/11/2026.
-- **Choix d'outil** (bench du 29/11/2026) : Nano Banana 2.1 (édition par zone, références multiples, taille et ratio de l'entrée conservés par défaut) ou ChatGPT Images 2.5/2.6 (« change only X », outil de sélection) ; les deux sont viables, sans test d'architecture comparant les dernières versions.
+- **Choix d'outil** (recherche du 29/11/2026) : Nano Banana 2.1 (édition par zone, références multiples, taille et ratio de l'entrée conservés par défaut) ou ChatGPT Images 2.5/2.6 (« change only X », outil de sélection) ; les deux sont viables, sans test d'architecture comparant les dernières versions.
 - **Règle d'équité** de l'avant/après : seule la liste des travaux change ; le reste est identique à la photo, y compris les défauts hors travaux.
 - **Cadre légal** : pratiques commerciales trompeuses (L121-2 C. consom.), AI Act art. 50 (photo d'un lieu réel modifiée), R*431-10 C. urb. pour les pièces de DP/PC, image des biens (Cass. ass. plén., 07/05/2004).
 - **Contrôle** : grille commune `../controler-image-ia/references/controle.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions
 

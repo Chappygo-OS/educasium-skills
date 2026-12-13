@@ -2,6 +2,8 @@
 
 Used by `/frontend-slides`. Apply these presets when no brand guide is provided.
 
+Pixel sizes below are the desktop target only: express them as the `max` of the base `clamp()` variables, and do not override `--slide-padding` with a fixed value.
+
 ---
 
 ## minimal
@@ -33,7 +35,7 @@ Used by `/frontend-slides`. Apply these presets when no brand guide is provided.
 
 ---
 
-## neon-cyber
+## neon-terminal
 
 **Best for**: AI/ML topics, developer audiences, tech conferences, YouTube thumbnails
 

@@ -20,7 +20,7 @@ Réponses : BET structure et économiste habituels d'accord ; BET fluides non co
 
 ## Livrable (extraits)
 
-### Réponse — MOE réhabilitation-extension école élémentaire — Commune de Valbrune — 2 décembre
+### Réponse — MOE réhabilitation-extension école élémentaire — Commune de Valbrune — 3 décembre
 **Date et heure limites** : 15 janvier à 12:00 — **Profil d'acheteur** : [URL relevée dans l'avis]
 **Décision** : Go conditionnel — décidé par la gérante le 3 décembre.
 
