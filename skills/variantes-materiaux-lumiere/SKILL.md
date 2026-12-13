@@ -51,9 +51,11 @@ Poser au maximum 3 à 5 questions bloquantes, en un seul message.
 ## Cadre
 
 - **Principe** : une variable par grille, une modification par passe, chaque variante générée **depuis l'image mère** et non depuis la variante précédente, pour éviter l'accumulation de dérives. Les deux guides officiels demandent de dire ce qui change **et** ce qui reste, et de répéter les invariants à chaque tour (OpenAI, guide GPT Image 2.5/2.6 ; Google, guide image-generation, consultés le 29/11/2026).
-- **Dérives documentées** : un changement de saison a repeint une façade beige en vert sauge ; les matériaux sombres peuvent être lus comme brûlés sans la mention « intact et neuf » (meltflexai.com, 21/10/2026) ; recoloration de façade et changement des reflets des vitrages dans les séries de conditions (bench marché, cas d'usage 7) ; changements de couleur et de lumière collatéraux dans les variantes de matériaux (cas d'usage 6).
+- **Dérives documentées** : un changement de saison a repeint une façade beige en vert sauge ; les matériaux sombres peuvent être lus comme brûlés sans la mention « intact et neuf » (meltflexai.com, 21/10/2026) ; recoloration de façade et changement des reflets des vitrages dans les séries de conditions (constat de terrain, sans source publiée) ; changements de couleur et de lumière collatéraux dans les variantes de matériaux (cas d'usage 6).
 - **Choix d'outil** : égalité sur le remplacement de matériaux (desktoparchitect.com, 13/06/2026) ; Nano Banana 2.1 conseillé pour les conditions (confiance moyenne-faible, pas de test direct).
 Détails, grilles et sources : `references/cadre.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions pour Claude
 

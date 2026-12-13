@@ -44,7 +44,7 @@ Demander (ou déduire du contexte) — ces réponses changent les mentions :
 - Un devis n'est pas un contrat de maîtrise d'œuvre complet. Le Code de déontologie (art. 11) impose une **convention écrite préalable** définissant missions et rémunération : pour une mission de MOE complète, recommander `/contrat-moe` (ou `/lettre-mission` pour une mission courte) et y annexer le devis.
 - **Client particulier** :
   - Coordonnées du **médiateur de la consommation** dont relève l'architecte (art. L616-1 C. conso ; l'Ordre a désigné un médiateur pour la profession — coordonnées à vérifier sur architectes.org).
-  - Si le contrat est conclu **hors établissement** (au domicile du client, par ex.) : information sur le droit de rétractation de 14 jours et formulaire type (art. L221-5 et L221-18 C. conso) — à vérifier selon les circonstances de signature.
+  - Si le contrat est conclu **hors établissement** (au domicile du client, par ex.) : information sur le droit de rétractation de 14 jours et formulaire type (art. L221-5 et L221-18 C. conso) — à vérifier selon les circonstances de signature. Dans ce cas, aucun paiement (acompte compris) ne peut être reçu avant l'expiration d'un délai de 7 jours à compter de la conclusion du contrat (art. L221-10 C. conso) : ne pas prévoir d'acompte encaissé à la signature.
 
 ## 3. Mentions spécifiques aux factures
 
@@ -71,7 +71,7 @@ Obligatoires selon le calendrier de la réforme (service-public.gouv.fr, à vér
 
 ## 4. TVA
 
-- **Taux normal 20 %** pour les honoraires d'architecte, y compris en rénovation de logement : les taux réduits de 10 % / 5,5 % visent les travaux facturés par les entreprises, pas une mission de maîtrise d'œuvre facturée séparément par l'architecte. Cas particuliers (contrat global, opérations spécifiques) : faire valider par l'expert-comptable (BOFiP BOI-TVA-LIQ-30-20-90).
+- **Taux** : 20 % par défaut (construction neuve, locaux autres que d'habitation, études réalisées isolément ou sans suite de travaux). **En rénovation de logement, poser la question** : lorsque l'architecte assure la maîtrise d'œuvre de travaux eux-mêmes éligibles au taux de 10 % (logement achevé depuis plus de deux ans, art. 279-0 bis du CGI), ses honoraires, études préalables comprises, peuvent être soumis à 10 % (BOFiP BOI-TVA-LIQ-30-20-90-30, § 190 à 210) ; conserver l'attestation ou les mentions certifiées par le client ainsi que les marchés des entreprises. Taux de 5,5 % (rénovation énergétique) et autres cas particuliers (contrat global, opérations spécifiques) : faire valider par l'expert-comptable. Ne jamais retenir un taux réduit sans l'avoir confirmé avec l'utilisateur.
 - **Territorialité** : les prestations d'architecte se rattachent à un immeuble et sont imposables au lieu de situation de l'immeuble (art. 259 A 2° CGI). Immeuble en France → TVA française, même si le client est étranger. Immeuble hors de France → pas de TVA française ; régime du pays concerné (autoliquidation éventuelle) à vérifier avec l'expert-comptable.
 - **DOM** : taux spécifiques (8,5 % en Guadeloupe, Martinique, La Réunion ; TVA non applicable en Guyane et à Mayotte) — à vérifier.
 - **Autoliquidation sous-traitance BTP** (art. 283-2 nonies CGI) : vise les travaux de construction ; en principe pas les prestations intellectuelles d'architecte. Ne pas l'appliquer sans validation de l'expert-comptable.

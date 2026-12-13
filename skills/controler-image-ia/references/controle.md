@@ -51,10 +51,10 @@ Les points marqués *[à vérifier]* reposent sur une lecture prudente, pas sur 
 
 ### C-PC6 — Insertion PC6 / PCMI6 / DP6
 - C-PC6-1 La géométrie du projet est fidèle aux plans du dossier (PC2 à PC5) : hauteurs, retraits, matériaux et teintes de la notice. Base légale de la pièce : art. R*431-10 c) C. urb. (Légifrance, consulté le 29/11/2026).
-- C-PC6-2 L'insertion part des vraies photos PC7/PC8, même point de vue et même focale. L'IA ne sert qu'à l'ambiance (ciel, lumière, texture), jamais à modifier le contexte existant (voisins, réseaux, arbres) ni les volumes du projet.
+- C-PC6-2 L'insertion part des vraies photos PC7/PC8, même point de vue et même focale. L'IA n'intervient que sur les zones du projet autorisées (teinte, matière, raccord de lumière et d'ombre sur la zone modifiée), puis l'image est recomposée sur la photo d'origine. Elle ne modifie jamais le ciel, la lumière générale, la saison, le contexte existant (voisins, réseaux, arbres) ni les volumes du projet.
 - C-PC6-3 Pas de végétation à maturité, sauf si la notice indique quand elle sera plantée et à quelle taille.
 - C-PC6-4 Aucun filigrane ni logo d'outil ; tirage A4 lisible ; point de vue accessible au public ; pas d'image Google Street View (construires.fr, 31/10/2026).
-- C-PC6-5 Mention de méthode recommandée (prudence, pas une obligation écrite) : « Insertion réalisée par photomontage assisté par IA à partir des photos PC7/PC8 ».
+- C-PC6-5 Mention de méthode recommandée (prudence, pas une obligation écrite) : « Photomontage réalisé à partir de la photographie PC7 (prise le [date], point de vue reporté au plan de masse). Zones modifiées : [liste]. Retouche de ces zones assistée par IA ([outil]), recomposée sur la photographie d'origine. Matériaux et teintes conformes à la notice PC4. » (pour une DP : DP7 et notice DP).
 - C-PC6-6 Fichiers de travail conservés (maquette, prompts, versions) pour démontrer la fidélité en cas de recours.
 - Risque : un dossier inexact rend le permis illégal s'il a pu « fausser l'appréciation » de l'administration (CE, 10/10/2022, n° 452955) ; une image délibérément flatteuse pour contourner une règle peut glisser vers la fraude, qui permet le retrait à tout moment (CE, 05/02/2018, n° 407149).
 
@@ -63,14 +63,14 @@ Les points marqués *[à vérifier]* reposent sur une lecture prudente, pas sur 
 - Toute image IA destinée à servir de PC7/PC8 → verdict **abandonner l'IA pour ce besoin**.
 
 ### C-CON — Concours
-- C-CON-1 Le règlement du concours a été lu sur ce point ; aucune règle française générale autorisant ou interdisant l'IA n'a été trouvée (bench du 29/11/2026). Un concours canadien (CAPA, 10/12/2025) exclut les images retouchées par IA générative : la vérification est indispensable.
+- C-CON-1 Le règlement du concours a été lu sur ce point ; aucune règle française générale autorisant ou interdisant l'IA n'a été trouvée (recherche du 29/11/2026). Un concours canadien (CAPA, 10/12/2025) exclut les images retouchées par IA générative : la vérification est indispensable.
 - C-CON-2 Anonymat : aucun texte, logo, cartouche ou signature dans l'image.
 - C-CON-3 Pas de pastiche reconnaissable d'un architecte nommé (contrefaçon interdite, Code de déontologie art. 24 ; « style-empreinte » protégeable selon le rapport CSPLA présenté le 09/07/2026).
 
 ### C-RES — Réseaux sociaux, site, plaquette, presse
 - C-RES-1 Image photoréaliste d'un projet ou d'un lieu existant modifié, montrée au public : ajouter une mention visible « Image générée par IA » ou « Image retouchée par IA », au plus tard à la première exposition. Base : AI Act art. 50(4) et 50(5), applicable depuis le 02/08/2026 ; les lignes directrices de la Commission (C(2026) 5054, 20/07/2026, §113) rangent les bâtiments parmi les « objets » et visent ce qui existe « ou peut plausiblement exister ». *[Application à un projet non construit : lecture prudente, à vérifier.]* Une image clairement stylisée (aquarelle, collage) ou une retouche mineure (couleur, ciel, passants) relève probablement d'un régime plus léger ou d'aucune obligation (§116, §122).
 - C-RES-2 Jamais présenter un projet non réalisé comme réalisé (rapport CNOA mai 2026 ; Code de déontologie art. 35). Formuler « projet », « étude », « image d'intention ».
-- C-RES-3 Les métadonnées C2PA/SynthID ajoutées par les outils se perdent souvent à la capture d'écran ou à la conversion, et l'étiquette d'une plateforme ne remplace pas la mention de l'agence (bench juridique, §3).
+- C-RES-3 Les métadonnées C2PA/SynthID ajoutées par les outils se perdent souvent à la capture d'écran ou à la conversion, et l'étiquette d'une plateforme ne remplace pas la mention de l'agence.
 - C-RES-4 Public de consommateurs (particuliers, acquéreurs) : mêmes exigences que C-CLI-3 ; sanctions des pratiques trompeuses à l'art. L132-2 C. consom.
 
 ### C-INT — Usage interne

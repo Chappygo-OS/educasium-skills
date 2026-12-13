@@ -52,10 +52,10 @@ For copywriting and content prompts include fillable placeholders where relevant
 
 Route to the correct template and syntax. If unclear, ask once.
 
-### Claude (claude.ai, Claude API, Claude 4.x)
+### Claude (claude.ai, Claude API, current Claude models)
 - Be explicit and specific — Claude follows instructions literally, not by inference
 - XML tags help for complex multi-section prompts: `<context>`, `<task>`, `<constraints>`, `<output_format>`
-- Claude Opus 4.x over-engineers by default — add "Only make changes directly requested. Do not add features or refactor beyond what was asked."
+- Claude Opus over-engineers by default — add "Only make changes directly requested. Do not add features or refactor beyond what was asked."
 - Provide context and reasoning WHY, not just WHAT — Claude generalizes better from explanations
 - Always specify output format and length explicitly
 
@@ -100,7 +100,7 @@ Route to the correct template and syntax. If unclear, ask once.
 ### Claude Code (agentic)
 - Starting state + target state + allowed actions + forbidden actions + stop conditions + checkpoints
 - Stop conditions are MANDATORY — runaway loops are the biggest credit killer
-- Claude Opus 4.x over-engineers — add "Only make changes directly requested. Do not add extra files, abstractions, or features."
+- Claude Opus over-engineers — add "Only make changes directly requested. Do not add extra files, abstractions, or features."
 - Always scope to specific files and directories — never give a global instruction without a path anchor
 - Human review triggers required: "Stop and ask before deleting any file, adding any dependency, or affecting the database schema"
 
@@ -126,9 +126,9 @@ Route to the correct template and syntax. If unclear, ask once.
 - Fully autonomous — forbidden actions list is critical
 - Scope the filesystem: "Only work within /src. Do not touch infrastructure, config, or CI files."
 
-### Image AI — Generation (Midjourney, DALL-E 3, Stable Diffusion)
-- **Midjourney**: Comma-separated descriptors, not prose. Subject first, then style, mood, lighting. Parameters at end: `--ar 16:9 --v 6`
-- **DALL-E 3**: Prose description works. Add "do not include text in the image unless specified."
+### Image AI — Generation (Midjourney, OpenAI image models, Stable Diffusion)
+- **Midjourney**: Comma-separated descriptors, not prose. Subject first, then style, mood, lighting. Parameters at end: `--ar 16:9` (add a version flag only if the user asks for a specific model version)
+- **OpenAI image models (ChatGPT images, GPT Image, DALL·E)**: Prose description works. Add "do not include text in the image unless specified."
 - **Stable Diffusion**: `(word:weight)` syntax. CFG 7-12. Negative prompt is MANDATORY.
 - When user has an existing image to modify: read Template J in `references/templates.md`
 
@@ -188,7 +188,7 @@ Classify to apply the right optimization strategy:
 - **Communication** — needs audience, relationship context, tone, desired action
 - **Ideation / brainstorming** — needs quantity target, constraints, evaluation criteria
 
-See `references/templates.md` for optimized prompt templates per task type (Templates A–L).
+See `references/templates.md` for optimized prompt templates per task type (Templates A–Q).
 
 ---
 
@@ -240,7 +240,7 @@ See `references/patterns.md` for all 35 credit-killing patterns.
 **Grounding anchors** — for any factual or citation task:
 "Use only information you are highly confident is accurate. If uncertain, write [uncertain] next to the claim. Do not fabricate citations or statistics."
 
-**Chain of Thought** — for logic, math, debugging on standard models ONLY (Claude, GPT, Gemini, Qwen2.5, Llama). NEVER on o3/o4-mini/R1/Qwen3-thinking.
+**Chain of Thought** — for logic, math, debugging on standard models ONLY (Claude, GPT, Gemini, Qwen2.5, Llama) — and not when the model's own thinking mode is on. NEVER on o3/o4-mini/R1/Qwen3-thinking.
 
 **Memory block** — when the user's request references prior work, prepend context in the first 30% of the prompt:
 ```
@@ -266,7 +266,7 @@ For tasks that require multiple steps, produce a prompt chain:
 [Prompt 2]
 ```
 
-See `references/templates.md` for common chain patterns (Templates C, H).
+See `references/chain-patterns.md` for the common chain patterns.
 
 ---
 
@@ -289,7 +289,7 @@ Skip optimization for:
 
 | File | Read When |
 |------|-----------|
-| `references/templates.md` | You need the full template structure for any tool category (Templates A–L) |
+| `references/templates.md` | You need the full template structure for any tool category (Templates A–Q) |
 | `references/patterns.md` | User pastes a bad prompt to fix, or you need the complete 35-pattern reference |
 | `references/tool-routes.md` | Haiku/Sonnet/Opus model routing guidance |
 | `references/chain-patterns.md` | Multi-step prompt chain patterns |

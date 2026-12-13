@@ -59,7 +59,7 @@ Prompt : gabarit § 3 de `prompts.md`, avec « enduit blanc cassé validé en pa
 **Contrôle passe 2** :
 | ID | Attendu | Constaté | Statut |
 |---|---|---|---|
-| F2 | 3 fenêtres + 1 petite fenêtre au RDC | 4 fenêtres | OK (nombre) |
+| F2 | 2 fenêtres deux vantaux + 1 petite fenêtre au RDC (3 baies, plus la porte) | 3 fenêtres | OK (nombre) |
 | F4 | Petite fenêtre de salle d'eau, moitié de largeur | **Agrandie à la taille des autres** | **Écart (B)** |
 | F11 | Aucun texte | Aucun | OK |
 

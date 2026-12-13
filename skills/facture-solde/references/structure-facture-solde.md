@@ -1,6 +1,6 @@
 # Facture de solde — structure complète
 
-> Les chiffres ci-dessous prolongent l'**exemple fictif** de `/facture-acompte` et `/facture-situation` (honoraires initiaux 15 000,00 € HT ; acompte F-2026-001 ; situations F-2026-004 et F-2026-007). Ils montrent la mécanique de calcul ; ils ne constituent ni un taux ni une répartition de référence.
+> Les chiffres ci-dessous prolongent l'**exemple fictif** de `/facture-situation` (honoraires initiaux 15 000,00 € HT ; acompte F-2026-001 ; situations F-2026-004 et F-2026-007). Ils montrent la mécanique de calcul ; ils ne constituent ni un taux ni une répartition de référence.
 
 ## En-tête
 

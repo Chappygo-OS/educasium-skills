@@ -9,7 +9,7 @@
   - PCMI — maison individuelle et/ou ses annexes, avec ou sans démolition : **Cerfa 13406** (13406*17).
   - PC — autres constructions, avec ou sans démolition : **Cerfa 13409** (13409*17).
   - Permis d'aménager : formulaire distinct (Cerfa 16297) → `/permis-amenager`.
-- **Recours obligatoire à l'architecte** (R431-2) : une personne physique (ou une exploitation agricole) qui construit pour elle-même n'en est dispensée que si ni la surface de plancher ni l'emprise au sol de la partie constitutive de surface de plancher ne dépassent **150 m²** (800 m² pour une construction agricole, 2 000 m² pour certaines serres de production). Une extension qui porte le total au-delà de 150 m² rend l'architecte obligatoire. Personne morale : architecte obligatoire (sauf exceptions agricoles).
+- **Recours obligatoire à l'architecte** (R431-2) : une personne physique (ou une exploitation agricole) qui construit pour elle-même n'en est dispensée que si la surface de plancher n'excède pas **150 m²** (construction agricole : surface de plancher et emprise au sol ≤ 800 m² ; serres de production : ≤ 2 000 m²). Une extension soumise à PC qui porte la surface de plancher totale au-delà de 150 m² rend l'architecte obligatoire. Personne morale : architecte obligatoire (sauf exceptions agricoles).
 - **Délai d'instruction de droit commun** (R423-23) : **2 mois** (PCMI), **3 mois** (PC), à compter du dossier complet.
 - **Majorations** : notifiées par la mairie dans le mois qui suit le dépôt. En secteur protégé (site patrimonial remarquable, abords de monument historique — avis de l'ABF) : 3 mois (PCMI) et en principe 4 mois (PC) selon service-public.gouv.fr. ERP : délai porté à 5 mois (R423-28 — à vérifier). Monument historique, site classé, cœur de parc national, autorisation d'exploitation commerciale, etc. : délais spécifiques, à vérifier.
 - **Dossier incomplet** : la mairie a 1 mois pour réclamer les pièces ; le demandeur a 3 mois pour les fournir, sinon rejet tacite.
@@ -19,7 +19,7 @@
 - **Affichage et recours des tiers** : panneau de plus de 80 cm visible depuis la voie publique pendant toute la durée du chantier ; recours contentieux des tiers **2 mois** à compter du premier jour d'une période continue de 2 mois d'affichage sur le terrain (R600-2), recours notifié au bénéficiaire sous 15 jours francs (R600-1).
 - **Achèvement** : DAACT (Cerfa 13408) à déposer en mairie à la fin des travaux, avec l'attestation RE2020 d'achèvement lorsque le projet y est soumis.
 
-## Aiguillage — PC, DP, PA ou PD ? (identique dans les 4 skills urbanisme)
+## Aiguillage — PC, DP, PA ou PD ?
 
 Vérifier d'abord que le PC est bien la bonne procédure. Seuils de droit commun (hors secteur protégé, où les règles sont plus strictes) :
 
@@ -35,7 +35,7 @@ Vérifier d'abord que le PC est bien la bonne procédure. Seuils de droit commun
 | Changement de destination ou de sous-destination sans modification des structures porteuses ni de la façade | DP (R421-17 b) — aucune autorisation si changement de sous-destination au sein d'une même destination sans ces travaux |
 | Changement de destination avec modification des structures porteuses ou de la façade | PC (R421-14 c) |
 | Piscine : bassin ≤ 10 m² / 10 à 100 m² non couverte ou couverture < 1,80 m / > 100 m² ou couverture > 1,80 m | Aucune / DP / PC |
-| Lotissement avec voies, espaces ou équipements communs, ou situé en site classé, SPR ou abords MH | PA (R421-19 a) → `/permis-amenager` |
+| Lotissement prévoyant la création ou l'aménagement de voies, d'espaces ou d'équipements communs à plusieurs lots | PA (R421-19 a) → `/permis-amenager` ; sans équipements communs, DP même en SPR, abords MH ou site classé (décret n° 2026-674, demandes déposées depuis le 28 septembre 2026) |
 | Démolition dans une commune ayant institué le PD ou en secteur protégé (R421-27, R421-28) | PD → `/permis-demolir`, ou intégrée au PC (pièces PCMI19 / PC27) |
 
 Définitions : **surface de plancher** (R111-22) = somme des surfaces closes et couvertes sous une hauteur de plafond > 1,80 m, mesurées au nu intérieur des façades, après déductions (embrasures, trémies, stationnement, combles non aménageables, locaux techniques, caves…). **Emprise au sol** (R420-1) = projection verticale du volume de la construction, tous débords et surplombs inclus (hors éléments de modénature et débords de toiture sans encorbellement ni poteaux). Le PLU peut définir sa propre emprise au sol pour ses règles internes.
@@ -64,13 +64,14 @@ Intitulés selon la notice Cerfa 51434. Les mêmes pièces existent pour le PC (
 | PCMI14-1 ou PCMI14-2 / PC16-1 ou PC16-1-1 | Projet soumis à la réglementation thermique ou environnementale (RE2020 pour la plupart des constructions neuves ; certaines extensions — vérifier l'applicabilité) | Formulaire attestant la prise en compte de la réglementation (RT : PCMI14-1 / PC16-1 ; exigences de performance énergétique et environnementale, RE2020 : PCMI14-2 / PC16-1-1), généré sur rt-re-batiment.developpement-durable.gouv.fr |
 | PCMI14 / PC13 | Terrain dans une zone où un plan de prévention des risques impose une étude | Attestation de l'architecte ou de l'expert certifiant que l'étude a été réalisée et que le projet la prend en compte (R431-16 f) |
 | PCMI13 / PC12 | Zone où les règles parasismiques ou paracycloniques imposent un contrôle technique | Attestation d'un contrôleur technique (R431-16 e) |
-| PCMI21 / PC10-1 | Immeuble inscrit MH, site patrimonial remarquable, abords MH, opération de restauration immobilière, cœur de parc national | Notice complémentaire indiquant les matériaux utilisés et les modalités d'exécution des travaux (R431-14) |
+| PCMI21 / PC10-1 | Immeuble inscrit MH, site patrimonial remarquable, abords MH, site classé ou en instance de classement (depuis le 1er juillet 2026, décret n° 2026-291 — à vérifier sur le texte en vigueur ; le bordereau du Cerfa peut ne pas encore mentionner ce cas), opération de restauration immobilière, cœur de parc national | Notice complémentaire indiquant les matériaux utilisés et les modalités d'exécution des travaux (R431-14) |
 | PCMI19 / PC27 | La demande de PC vaut aussi permis de démolir | Pièces du permis de démolir (R431-21) — voir `/permis-demolir` |
 | PCMI20 / PC10 | Projet sur ou en surplomb du domaine public | Accord du gestionnaire du domaine (R431-13) |
 | PC9 | Travaux intérieurs soumis à permis (secteurs particuliers) | Document graphique état initial / état futur (R431-11) |
 | PC11 (code PCMI : voir bordereau) | Projet soumis à étude d'impact ou à examen au cas par cas | Étude d'impact ou décision de dispense (R431-16 a) |
 | PC39 / PC40 | Établissement recevant du public | Dossiers spécifiques accessibilité et sécurité incendie |
-| PCMI9 à PCMI12 / PC28 à PC31 | Terrain issu d'un lotissement, d'une ZAC ou d'un PUP | Certificat de surface constructible, achèvement des équipements, cahier des charges de cession, convention de participation |
+| PCMI9 à PCMI12 / PC28 à PC31 | Terrain issu d'un lotissement (PCMI9-10 / PC28-29) ou d'une ZAC (PCMI11-12 / PC30-31) | Certificat de surface constructible, achèvement des équipements, cahier des charges de cession, convention de participation |
+| PCMI26 / PC31-2 | Projet urbain partenarial (PUP) | Extrait de la convention (R431-23-2) |
 
 **Ne sont pas des pièces du dossier PC** (ne pas les porter comme exigées dans la checklist, mais les signaler si utile) : l'étude géotechnique « loi ELAN » en zone d'exposition moyenne ou forte au retrait-gonflement des argiles (obligation liée à la vente du terrain et au contrat de construction, pas au dépôt) ; le titre de propriété (le demandeur atteste sa qualité dans le Cerfa, R423-1) ; le certificat d'urbanisme (démarche facultative distincte).
 
@@ -89,7 +90,7 @@ Situation (commune, rue, références cadastrales `[à préciser]`), superficie 
 - **a) Aménagement du terrain** : ce qui est modifié ou supprimé (végétation, murs, terrassements).
 - **b) Implantation, organisation, composition et volume** des constructions nouvelles, notamment par rapport aux constructions ou paysages avoisinants (programme, destination, nombre de logements/locaux, surface de plancher créée, emprise au sol, hauteur — valeurs fournies par l'utilisateur ou `[à préciser]`).
 - **c) Traitement des constructions, clôtures, végétation ou aménagements situés en limite de terrain.**
-- **d) Matériaux et couleurs des constructions** (tableau ci-dessous). En secteur protégé, préciser aussi la mise en œuvre (ou produire la notice complémentaire PCMI21 / PC10-1).
+- **d) Matériaux et couleurs des constructions** (tableau ci-dessous). En secteur protégé (SPR, abords MH, site classé ou en instance de classement), préciser aussi la mise en œuvre (ou produire la notice complémentaire PCMI21 / PC10-1).
 - **e) Traitement des espaces libres, notamment les plantations** (y compris perméabilité des sols et gestion des eaux pluviales si le PLU l'exige).
 - **f) Organisation et aménagement des accès** au terrain, aux constructions et aux aires de stationnement.
 

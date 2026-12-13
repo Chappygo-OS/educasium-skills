@@ -6,7 +6,7 @@ Used by `/fact-checker`. Tailored verification guidance by content domain.
 
 ## AI & Technology
 
-**Why extra care is needed**: AI/tech evolves rapidly; AI training data is 6–18 months behind; model specs change frequently.
+**Why extra care is needed**: AI/tech evolves rapidly; AI training data is 6–24 months behind; model specs change frequently.
 
 **Always verify**:
 - Model names, context windows, parameter counts → official Anthropic/OpenAI/Google docs

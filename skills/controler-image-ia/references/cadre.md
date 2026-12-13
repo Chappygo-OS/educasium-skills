@@ -12,7 +12,7 @@
 | Limite | Source (date) |
 |---|---|
 | Placement précis difficile dans les compositions sensibles à la mise en page ; cohérence « variable » | developers.openai.com, guide image-generation (consulté le 29/11/2026) |
-| L'outil Sélection de ChatGPT « n'est pas toujours précis » ; la retouche peut déborder de la zone | help.openai.com/en/articles/11084440 (consulté le 29/11/2026) |
+| Avec l'outil Sélection de ChatGPT, les modifications « peuvent dépasser la zone sélectionnée » | help.openai.com/en/articles/11084440 (consulté le 29/11/2026) |
 | Les modifications répétées changent des détails qu'on voulait garder : reprendre les contraintes à chaque tour, réintégrer dans l'original | OpenAI, guide image-prompting (consulté le 29/11/2026) |
 | Nano Banana 2.1 : cohérence entrée/sortie « pas toujours parfaite », confusion gauche/droite, édition par masque suivie partiellement, raisonnement 3D limité (fiche modèle citée par un éditeur concurrent) | archivinci.com (mis à jour le 30/10/2026) |
 | Erreurs de comptage d'éléments répétés sur les deux familles de modèles | fal.ai (06/05/2026) |
@@ -22,7 +22,7 @@
 | Étages en trop et fenêtres dupliquées : les erreurs que les clients repèrent le plus vite « parce qu'ils savent compter » | Maverickframe, « AI Rendering Reality Check 2026 » (21/09/2026, lu via résumé secondaire) |
 | Éléments qui se déplacent d'un angle de vue à l'autre | architizer.com (~12/2025) |
 
-Aucun test indépendant d'architecture ne compare encore Nano Banana 2.1 et GPT-Image-2.6 (bench du 29/11/2026). Les constats ci-dessus portent souvent sur des versions antérieures : ils justifient le contrôle, pas un classement des outils.
+Aucun test indépendant d'architecture ne compare encore Nano Banana 2.1 et GPT-Image-2.6 (recherche du 29/11/2026). Les constats ci-dessus portent souvent sur des versions antérieures : ils justifient le contrôle, pas un classement des outils.
 
 ### Marquage par les outils
 - OpenAI : chaque image ChatGPT ou API porte C2PA et SynthID, sans filigrane visible (help.openai.com/en/articles/8912793, mis à jour ~mi-novembre 2026).
@@ -63,7 +63,7 @@ Points ouverts : aucune jurisprudence sur une insertion produite par IA ; applic
 | Finalité | Mention | Emplacement |
 |---|---|---|
 | Client | « Image d'intention, non contractuelle. Réalisée avec l'aide d'un outil d'intelligence artificielle à partir de [l'esquisse / la maquette / la photo] de l'agence. » | Sous l'image, dans le support remis |
-| PC6 / DP6 | « Insertion réalisée par photomontage assisté par IA à partir des photos PC7/PC8 ; géométrie conforme aux plans PC2 à PC5. » (recommandation de prudence, pas une obligation écrite) | Cartouche ou légende de la pièce |
+| PC6 / DP6 | « Photomontage réalisé à partir de la photographie PC7 (prise le [date], point de vue reporté au plan de masse). Zones modifiées : [liste]. Retouche de ces zones assistée par IA ([outil]), recomposée sur la photographie d'origine. Matériaux et teintes conformes à la notice PC4. » (pour une DP : DP7 et notice DP) (recommandation de prudence, pas une obligation écrite) | Cartouche ou légende de la pièce |
 | PC7 / PC8 | Aucune : photographies réelles uniquement | — |
 | Concours | Selon le règlement ; à défaut, aucune mention qui romprait l'anonymat ; déclarer l'usage de l'IA si le règlement le demande | Selon règlement |
 | Réseaux, site, plaquette | « Image générée par IA — projet non réalisé » ou « Photo retouchée par IA — projet de rénovation, non réalisé » | Sur l'image ou en première ligne de la légende |

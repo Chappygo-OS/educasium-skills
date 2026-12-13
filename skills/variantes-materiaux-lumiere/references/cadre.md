@@ -1,6 +1,6 @@
 # Cadre — variantes de matériaux et de lumière
 
-État au 29/11/2026. Sources indiquées pour chaque fait ; « à vérifier » quand le benchmark ne l'a pas confirmé.
+État au 29/11/2026. Sources indiquées pour chaque fait ; « à vérifier » quand la recherche ne l'a pas confirmé.
 
 ## 1. Principe de l'image mère
 
@@ -21,8 +21,8 @@ V00 mère ───┼── V02 (changement 2) ── contrôle ── …
 |---|---|---|
 | Un changement de saison repeint la façade (beige → vert sauge) | meltflexai.com, 40 prompts Nano Banana 2.1 (21/10/2026) | Nommer la couleur de chaque façade à conserver dans le prompt |
 | Matériaux sombres lus comme brûlés ou dégradés | meltflexai.com (21/10/2026) | Ajouter « intact et neuf » |
-| Recoloration de façade et reflets de vitrages modifiés dans les séries de conditions | Bench marché, cas d'usage 7 | Décrire les reflets attendus (ciel, pas d'objet inventé) ; recomposer les vitrages si nécessaire |
-| Changements collatéraux de couleur et de lumière dans les variantes de matériaux ; matériaux d'apparence plausible mais non constructibles | Bench marché, cas d'usage 6 | Liste de conservation complète ; vocabulaire précis ; signaler les matériaux douteux |
+| Recoloration de façade et reflets de vitrages modifiés dans les séries de conditions | constat de terrain, sans source publiée | Décrire les reflets attendus (ciel, pas d'objet inventé) ; recomposer les vitrages si nécessaire |
+| Changements collatéraux de couleur et de lumière dans les variantes de matériaux ; matériaux d'apparence plausible mais non constructibles | constat de terrain, sans source publiée | Liste de conservation complète ; vocabulaire précis ; signaler les matériaux douteux |
 | Légendes non demandées, logos repris des références | meltflexai.com | « Aucun texte, aucun logo » ; légendes en mise en page ; références recadrées |
 | Erreurs de comptage d'éléments répétés (baies, lames, montants) | fal.ai (06/05/2026) | Compter les baies dans chaque case |
 | Changement de ratio : GPT Image 2 a comprimé un format large vers le carré ; Nano Banana garde par défaut le ratio de l'entrée | archigenai.com (06/05/2026) ; docs AI Studio | Vérifier taille et ratio de chaque variante ; imposer le format dans le prompt ChatGPT |
@@ -35,9 +35,9 @@ Un essai de « un bâtiment en six conditions » a bien tenu avec Nano Banana 2.
 
 | Situation | Outil conseillé | Confiance | Source |
 |---|---|---|---|
-| Variante de matériau sur une façade entière | Égalité ; Nano Banana 2.1 pour le volume | Moyenne | desktoparchitect.com (13/06/2026) ; bench modèles |
-| Variante de matériau sur une zone précise (menuiseries, soubassement) | ChatGPT Images 2.6 (Sélection, annotations) | Moyenne | Bench modèles |
-| Saison, heure, météo, nuit | Nano Banana 2.1 | Moyenne-faible (pas de test direct) | Bench modèles ; la mise en relation avec la recherche Google (météo, lieux réels) est documentée pour l'API |
+| Variante de matériau sur une façade entière | Égalité ; Nano Banana 2.1 pour le volume | Moyenne | desktoparchitect.com (13/06/2026) ; synthèse des docs et tests cités |
+| Variante de matériau sur une zone précise (menuiseries, soubassement) | ChatGPT Images 2.6 (Sélection, annotations) | Moyenne | synthèse des docs et tests cités |
+| Saison, heure, météo, nuit | Nano Banana 2.1 | Moyenne-faible (pas de test direct) | synthèse des docs et tests cités ; la mise en relation avec la recherche Google (météo, lieux réels) est documentée pour l'API |
 | Grille longue en API | Nano Banana 2.1 : environ 0,034 / 0,050 / 0,113 $ par image 1K / 2K / 4K, lot à −50 %, sans niveau gratuit (oct. 2026) | — | aistudio.google.com ; techrepublic.com (oct. 2026). Prix à revérifier avant devis |
 
 Les quotas des formules gratuites de ChatGPT et de Gemini ne sont pas publiés (**à vérifier** au moment de l'usage).

@@ -16,7 +16,7 @@ Principes de composition éprouvés (pas un barème chiffré) :
 
 | Tâche | Fiabilité | Source |
 |---|---|---|
-| Image principale d'ambiance | Bonne, à contrôler (géométrie) | Benchmark marché, cas 8 (29/11/2026) |
+| Image principale d'ambiance | Bonne, à contrôler (géométrie) | constat de terrain, sans source publiée |
 | Maquette de planche avec texte | ChatGPT jugé meilleur sur les planches | desktoparchitect.com (13/06/2026) |
 | Mise en page, logique, suivi d'instructions | GPT gagnant dans un comparatif Images 2.5 vs Nano Banana 2 ; NB2 gagnant en réalisme et lettrage dense | decrypt.co (12/09/2026) |
 | Texte exact | « Peut rester imprécis » ; vérifier chaque libellé et chiffre | developers.openai.com, guide images (consulté le 29/11/2026) |
@@ -38,8 +38,8 @@ Google : générer d'abord le texte, puis demander l'image qui le contient ; Nan
 
 Pixels nécessaires = dimension en mm ÷ 25,4 × résolution d'impression (ppp). Exemple : zone hero de 500 mm de large imprimée à 150 ppp → 500 ÷ 25,4 × 150 ≈ 2 953 px.
 
-Limites des outils (benchmark modèles, 29/11/2026) :
-- **ChatGPT / GPT-Image-2.6** (API) : côté le plus long ≤ 3 840 px, ratios de 1:3 à 3:1 ; au-delà d'environ 2 560 × 1 440 px, la sortie est dite « expérimentale ». Dans l'application ChatGPT, la résolution obtenue est **à vérifier** sur le fichier téléchargé.
+Limites des outils (docs des outils, 29/11/2026) :
+- **ChatGPT / GPT-Image-2.6** (API) : côté le plus long ≤ 3 840 px, largeur et hauteur multiples de 16, ratios de 1:3 à 3:1, 8 294 400 px au total au plus ; la mention « expérimental » au-delà de 2 560 × 1 440 px ne vise que GPT-Image-2.5. Dans l'application ChatGPT, la résolution obtenue est **à vérifier** sur le fichier téléchargé.
 - **Nano Banana 2.1** : sorties 1K, 2K ou 4K ; plus grand format 4K en 16:9 = 5 504 × 3 072 px ; ratios dont 2:3, 3:4, 4:5, 16:9, 21:9.
 - Le règlement fixe le format et parfois la résolution des fichiers : il prime. Si la sortie est insuffisante, réduire la zone ou utiliser un agrandissement, puis recontrôler les détails (baies, garde-corps) qui peuvent être réinventés.
 
@@ -47,8 +47,8 @@ Limites des outils (benchmark modèles, 29/11/2026) :
 
 - **Anonymat** : en concours de maîtrise d'œuvre public, « le jury examine les plans et projets présentés de manière anonyme » ; l'anonymat peut être levé après le procès-verbal du jury (Code de la commande publique, art. R2162-18 ; texte lu sur code-commande-publique.com le 29/11/2026, **à confirmer sur Légifrance**). Concours privés : le règlement fixe les règles.
 - **Ce qui rompt l'anonymat** (règle pratique) : nom, logo, signature graphique, cartouche, adresse, image déjà publiée sous le nom de l'agence, métadonnées d'auteur du fichier.
-- **IA** : aucun règlement français qui interdit ou autorise explicitement l'IA n'a été trouvé (benchmark marché, 29/11/2026) ; un concours canadien (CAPA, 10/12/2025) exclut les images retouchées par IA générative. Lire chaque règlement ; poser la question pendant la période de questions s'il est muet.
-- Les fichiers générés portent des marques de provenance : C2PA + SynthID (OpenAI) ; SynthID + C2PA (Google) (benchmark modèles). Un jury ou un organisateur peut donc détecter l'origine IA.
+- **IA** : aucun règlement français qui interdit ou autorise explicitement l'IA n'a été trouvé (recherche du 29/11/2026) ; un concours canadien (CAPA, 10/12/2025) exclut les images retouchées par IA générative. Lire chaque règlement ; poser la question pendant la période de questions s'il est muet.
+- Les fichiers générés portent des marques de provenance : C2PA + SynthID (OpenAI) ; SynthID + C2PA (Google) (docs des outils). Un jury ou un organisateur peut donc détecter l'origine IA.
 
 ## 6. Pastiche et droit d'auteur
 

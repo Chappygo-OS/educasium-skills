@@ -19,7 +19,7 @@
 
 Formats hors de la plage acceptée : la plateforme recadre (guides tiers). Garder une **zone de sécurité** : rien d'important (statut, mention IA, bâtiment) près des bords.
 
-## Capacités des outils (benchmark modèles, 29/11/2026)
+## Capacités des outils (docs des outils, 29/11/2026)
 
 | Outil | Ratios disponibles | Conséquence |
 |---|---|---|

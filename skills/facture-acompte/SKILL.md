@@ -30,6 +30,7 @@ Examples (values supplied by the user):
 - Référence du devis/contrat accepté (numéro et date) and total mission amount HT.
 - Pourcentage d'acompte **or** montant fixe, as agreed with the client.
 - Événement déclencheur (ex. « à la signature du contrat », « au démarrage de la phase ESQ »).
+- Client particulier: ask where the devis/contract was signed. If it was signed off-premises (at the client's home, on site), no payment may be collected within 7 days of signature (art. L221-10 C. conso) — set the acompte's due date accordingly.
 - Numéro de facture: the next number in the agency's existing series (ask if unknown — never guess).
 - Délai / date d'échéance de paiement (ask; for B2B, within the limits of `references/mentions-legales.md` § 3).
 - RIB / IBAN.
@@ -44,7 +45,7 @@ Read `references/structure-facture-acompte.md` for the header, billing table, an
 ### Step 3 — Apply numbering, TVA and legal mentions
 
 - Number: continuous, chronological, no gaps, within the agency's series (`references/mentions-legales.md` § 5).
-- TVA: same rate as the main service (20 % by default for architect fees) — or no TVA + art. 293 B mention if the architect is under franchise en base. For services, the TVA on the acompte becomes exigible when the acompte is **encaissé** (unless option for débits).
+- TVA: same rate as the main service (the rate of the devis/contract: 20 % by default for architect fees, 10 % possible for maîtrise d'œuvre of eligible housing-renovation works — see `references/mentions-legales.md` § 4) — or no TVA + art. 293 B mention if the architect is under franchise en base. For services, the TVA on the acompte becomes exigible when the acompte is **encaissé** (unless option for débits).
 - Include every invoice mention from `references/mentions-legales.md` §§ 1, 3 that applies (B2B penalty + 40 € clause only for professional clients).
 
 ### Step 4 — Generate the file

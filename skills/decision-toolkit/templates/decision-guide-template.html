@@ -354,7 +354,7 @@
   <!-- Screen 1: Frame -->
   <div class="screen" data-step="1">
     <div class="card">
-      <div class="screen-label">Step 1 of 9 — Framing</div>
+      <div class="screen-label">Framing</div>
       <div class="screen-title">Frame the Decision</div>
       <div class="screen-desc">Surface hidden sub-decisions. Confirm you're solving the right problem before applying any lens.</div>
     </div>
@@ -371,7 +371,7 @@
   <!-- Screen 2: Context -->
   <div class="screen" data-step="2">
     <div class="card">
-      <div class="screen-label">Step 2 of 9 — Context</div>
+      <div class="screen-label">Context</div>
       <div class="screen-title">Gather Context</div>
       <div class="screen-desc">Establish the conditions that will shape every lens that follows.</div>
     </div>
@@ -390,7 +390,7 @@
   <!-- Screen 3: First Principles (A) -->
   <div class="screen" data-step="3">
     <div class="card">
-      <div class="screen-label">Lens A · Step 3 of 9</div>
+      <div class="screen-label">Lens A</div>
       <div class="screen-title">Start-Fresh Test</div>
       <div class="screen-desc">If you were starting from zero today with current knowledge, would you choose this path? This strips sunk costs and legacy assumptions.</div>
     </div>
@@ -405,7 +405,7 @@
   <!-- Screen 4: Stakeholders (B) -->
   <div class="screen" data-step="4">
     <div class="card">
-      <div class="screen-label">Lens B · Step 4 of 9</div>
+      <div class="screen-label">Lens B</div>
       <div class="screen-title">Stakeholder Mapping</div>
       <div class="screen-desc">Every decision affects people beyond the decision-maker. Map them before committing.</div>
     </div>
@@ -422,7 +422,7 @@
   <!-- Screen 5: Bias Audit (C) -->
   <div class="screen" data-step="5">
     <div class="card">
-      <div class="screen-label">Lens C · Step 5 of 9</div>
+      <div class="screen-label">Lens C</div>
       <div class="screen-title">Bias Audit</div>
       <div class="screen-desc">Check which cognitive biases may be distorting your judgment. Check all that apply.</div>
     </div>
@@ -445,7 +445,7 @@
   <!-- Screen 6: Timing (D) -->
   <div class="screen" data-step="6">
     <div class="card">
-      <div class="screen-label">Lens D · Step 6 of 9</div>
+      <div class="screen-label">Lens D</div>
       <div class="screen-title">Timing Test</div>
       <div class="screen-desc">The right decision at the wrong time is still wrong. Is this a two-way door (reversible) or a one-way door (irreversible)?</div>
     </div>
@@ -471,7 +471,7 @@
   <!-- Screen 7: Opportunity Cost (E) -->
   <div class="screen" data-step="7">
     <div class="card">
-      <div class="screen-label">Lens E · Step 7 of 9</div>
+      <div class="screen-label">Lens E</div>
       <div class="screen-title">Opportunity Cost</div>
       <div class="screen-desc">Every choice forecloses other choices. Make the true cost visible.</div>
     </div>
@@ -490,7 +490,7 @@
   <!-- Screen 8: Pre-mortem (F) -->
   <div class="screen" data-step="8">
     <div class="card">
-      <div class="screen-label">Lens F · Step 8 of 9</div>
+      <div class="screen-label">Lens F</div>
       <div class="screen-title">Pre-mortem</div>
       <div class="screen-desc">Travel 12 months into the future. The decision was made — and it failed spectacularly. What happened?</div>
     </div>
@@ -505,7 +505,7 @@
   <!-- Screen 9: Scenarios + Regret (G + H) -->
   <div class="screen" data-step="9">
     <div class="card">
-      <div class="screen-label">Lens G + H · Step 9 of 9</div>
+      <div class="screen-label">Lens G + H</div>
       <div class="screen-title">Scenarios + Regret Test</div>
       <div class="screen-desc">Map the probability-weighted range of outcomes, then apply the Bezos regret minimization test.</div>
     </div>
@@ -531,7 +531,7 @@
   <!-- Screen 10: Second-order Effects (I) -->
   <div class="screen" data-step="10">
     <div class="card">
-      <div class="screen-label">Lens I · Final Lens</div>
+      <div class="screen-label">Lens I</div>
       <div class="screen-title">Second-order Effects</div>
       <div class="screen-desc">If this decision succeeds exactly as planned — what new problems does it create? What signals does it send?</div>
     </div>
@@ -592,7 +592,8 @@
 
 <script>
   const TOTAL = 13;
-  const KEY = 'dtk-v1';
+  // One saved state per generated guide, so a new guide never loads a previous decision's answers
+  const KEY = 'dtk-v1-' + location.pathname;
   let step = 0;
   let state = {};
 
@@ -655,24 +656,38 @@
     if (d) document.getElementById('header-title').textContent = d.slice(0, 80) + (d.length > 80 ? '…' : '');
   }
 
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
   function buildSummary() {
     const fields = [
       ['decision', 'Decision'],
       ['restate', 'Framed as'],
+      ['subDecisions', 'Sub-decisions'],
       ['defaultPath', 'Default path'],
       ['trigger', 'What forced this now'],
       ['success6m', 'Success in 6 months'],
       ['biggestRisk', 'Biggest risk to avoid'],
+      ['deadline', 'Deadline'],
+      ['stakeholders', 'Stakeholders'],
       ['freshStart', 'Start-fresh test (Lens A)'],
       ['staleAssumptions', 'Stale assumptions found'],
       ['directlyAffected', 'Directly affected (Lens B)'],
       ['buyinNeeded', 'Buy-in needed from'],
+      ['blockers', 'Who could block it'],
       ['biasCounter', 'Bias counters (Lens C)'],
       ['whyNow', 'Why decide now (Lens D)'],
+      ['info30', 'What you would know in 30 days'],
+      ['timeCost', 'Time cost (Lens E)'],
+      ['whatElse', 'What else that time could produce'],
+      ['relationships', 'Relationships or opportunities at stake'],
       ['trueCost', 'True opportunity cost (Lens E)'],
       ['failureScenario', 'Pre-mortem scenario (Lens F)'],
+      ['failureProbability', 'Failure probability'],
       ['newProblems', 'Second-order effects (Lens I)'],
       ['signals', 'What this signals'],
+      ['precedent', 'Precedent it sets'],
     ];
 
     const biasLabels = { biasFOMO:'FOMO', biasSunk:'Sunk cost', biasStatusQuo:'Status quo', biasConfirmation:'Confirmation', biasOptimism:'Optimism bias', biasAuthority:'Authority bias', biasPlanning:'Planning fallacy', biasLoss:'Loss aversion' };
@@ -683,18 +698,23 @@
     let html = '';
     fields.forEach(([k, label]) => {
       const v = (state[k] || '').trim();
-      if (v) html += `<div class="summary-section"><h3>${label}</h3><p>${v}</p></div>`;
+      if (v) html += `<div class="summary-section"><h3>${label}</h3><p>${esc(v)}</p></div>`;
     });
 
     if (activeBiases.length) html += `<div class="summary-section"><h3>Biases flagged (Lens C)</h3><p>${activeBiases.join(', ')}</p></div>`;
     if (doorLabel) html += `<div class="summary-section"><h3>Door type (Lens D)</h3><p>${doorLabel}</p></div>`;
 
+    const scenarios = [['Worst', 'sWorst'], ['Bad', 'sBad'], ['Neutral', 'sNeutral'], ['Good', 'sGood'], ['Best', 'sBest']]
+      .map(([name, k]) => [name, (state[k + 'P'] || '').trim(), (state[k + 'O'] || '').trim()])
+      .filter(([, p, o]) => p || o);
+    if (scenarios.length) html += `<div class="summary-section"><h3>Scenarios (Lens G)</h3><p>${scenarios.map(([name, p, o]) => `${name}${p ? ' (' + esc(p) + ')' : ''}: ${esc(o) || '—'}`).join('<br>')}</p></div>`;
+
     const rd = (state.regretDoing || '').trim();
     const rn = (state.regretNotDoing || '').trim();
-    if (rd || rn) html += `<div class="summary-section"><h3>Regret test (Lens H)</h3><p>Doing it: ${rd || '—'}<br>Not doing it: ${rn || '—'}</p></div>`;
+    if (rd || rn) html += `<div class="summary-section"><h3>Regret test (Lens H)</h3><p>Doing it: ${esc(rd) || '—'}<br>Not doing it: ${esc(rn) || '—'}</p></div>`;
 
     const qs = ['q1','q2','q3'].map(k => (state[k]||'').trim()).filter(Boolean);
-    if (qs.length) html += `<div class="open-questions-box"><h3>Open questions to sit with before deciding</h3><ol>${qs.map(q=>`<li>${q}</li>`).join('')}</ol></div>`;
+    if (qs.length) html += `<div class="open-questions-box"><h3>Open questions to sit with before deciding</h3><ol>${qs.map(q=>`<li>${esc(q)}</li>`).join('')}</ol></div>`;
 
     document.getElementById('summary-content').innerHTML = html || '<p style="color:#94a3b8;font-size:.88rem">Complete the framework screens to see your summary.</p>';
     const d = (state.decision || '').trim();

@@ -2,7 +2,7 @@
 name: decision-toolkit
 description: >-
   Generate structured decision-making tools — step-by-step guides, bias checkers, scenario
-  explorers, and interactive dashboards. Use when facing significant choices requiring systematic
+  tables, and an interactive HTML wizard. Use when facing significant choices requiring systematic
   analysis: pricing, hiring, product bets, partnerships, pivots. Supports multiple cognitive
   styles and output formats. Guides — doesn't decide.
 ---
@@ -85,7 +85,7 @@ Tool selection, hire decisions, strategic choices
 
 ## STEP 3 — APPLY THE FULL FRAMEWORK (9 LENSES)
 
-See `references/framework-deep-dives.md` for extended explanations of each method.
+See `references/framework-deep-dives.md` (lenses A, E, F, G, H) and `references/frameworks.md` (lenses D, I) for extended explanations.
 
 **A. Start-fresh test (First Principles)**
 - If you were starting from zero today with current knowledge, would you choose this path?
@@ -168,7 +168,7 @@ Use template: `templates/decision-framework.md`
 Use template: `templates/decision-voice-summary.md`
 
 **4. PDF Report** (sharing with others)
-Professional formatting, all frameworks applied, appendix with raw analysis.
+Professional formatting, all frameworks applied, appendix with raw analysis. No separate template: print the HTML guide to PDF from the browser.
 
 ---
 
@@ -183,7 +183,7 @@ Different people process decisions differently. Adapt the output format accordin
 | **Visual** | Diagrams, progress bars, color coding |
 | **Verbal** | Written summaries, question prompts |
 | **Sequential** | Step-by-step wizard flow |
-| **Global** | Dashboard overview option |
+| **Global** | Summary-first overview (the wizard's final summary screen) |
 
 ---
 
@@ -212,7 +212,6 @@ See `references/scenarios.md` for pre-built analysis templates for common decisi
 - Build vs. buy vs. partner
 - Product feature prioritization
 - Go / no-go on a new market or product line
-- Partnership or acquisition evaluation
 - Fire vs. coach an underperformer
 - Accept vs. decline a client or project
 
@@ -233,3 +232,4 @@ See `references/scenarios.md` for pre-built analysis templates for common decisi
 - `references/biases.md` — original 11 cognitive biases reference
 - `templates/decision-framework.md` — fillable markdown template
 - `templates/decision-guide-template.html` — interactive HTML wizard template
+- `templates/decision-voice-summary.md` — voice summary template

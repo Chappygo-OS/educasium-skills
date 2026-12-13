@@ -10,15 +10,15 @@ Used by `/decision-toolkit`. Pre-built analysis templates for common decision ty
 - What is the current average revenue per customer?
 - What is the churn rate at the current price point?
 - What do competitors charge for comparable value?
-- What would a 20% price increase do to churn — what's the breakeven customer loss?
+- What would a 25% price increase do to churn — what's the breakeven customer loss?
 - Are you price-constrained or value-constrained? (Do customers leave because of price, or because they don't see enough value?)
 
 **Scenario analysis**:
 | Scenario | Price change | Churn change | Net revenue impact |
 |----------|-------------|--------------|-------------------|
-| Best case | +25% | -5% churn | +18% |
-| Realistic | +25% | -15% churn | +5% |
-| Worst case | +25% | -30% churn | -8% |
+| Best case | +25% | -5% churn | +19% |
+| Realistic | +25% | -15% churn | +6% |
+| Worst case | +25% | -30% churn | -12% |
 
 **Key bias to watch**: Status quo bias — "our customers will leave" is usually an overestimate. Most businesses under-price.
 

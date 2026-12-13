@@ -17,7 +17,7 @@ Les générateurs ne simulent ni géométrie ni échelle : les termes de caméra
 | Modèle | Point utile ici | Source |
 |---|---|---|
 | Nano Banana 2.1 (Google) | Modèle principal de Google depuis le 06/10/2026 ; garde par défaut la taille et le ratio de l'image d'entrée ; jusqu'à 14 images de référence | aistudio.google.com/docs (oct. 2026, consulté le 29/11/2026) |
-| ChatGPT Images 2.6 / GPT-Image-2.6 | Sorti le 04/11/2026 ; images de référence enregistrables ; outil de sélection dans ChatGPT (sélection « pas toujours précise ») | openai.com/index/introducing-images-2-6 (04/11/2026) ; help.openai.com/en/articles/11084440 (consulté le 29/11/2026) |
+| ChatGPT Images 2.6 / GPT-Image-2.6 | Sorti le 04/11/2026 ; images de référence enregistrables ; outil de sélection dans ChatGPT (les modifications « peuvent dépasser la zone sélectionnée ») | openai.com/index/introducing-images-2-6 (04/11/2026) ; help.openai.com/en/articles/11084440 (consulté le 29/11/2026) |
 
 ## 3. Le seul test publié « plan → rendu »
 
@@ -56,7 +56,7 @@ Autres observations :
 
 Écart mineur → accepter et le noter si la finalité est « client » ou « interne ». Écart bloquant → corriger ce seul point. Trois échecs → arrêter.
 
-## 6. Conformité (synthèse, voir bench juridique)
+## 6. Conformité (synthèse)
 
 - **AI Act, art. 50(4)** (applicable depuis le 02/08/2026) : le déployeur (l'agence) doit signaler un « hypertrucage ». Les lignes directrices de la Commission (C(2026) 5054, 20/07/2026, §113) rangent les bâtiments parmi les « objets » et visent ce qui existe « ou peut plausiblement exister ». Une axonométrie clairement stylisée relève probablement moins de ce régime qu'une perspective photoréaliste ; **interprétation à confirmer**, d'où la mention prudente dès que l'image est réaliste et diffusée.
 - **Code de déontologie** (version consolidée CNOA 21/07/2026) : art. 12 intégrité et transparence ; art. 14 secret professionnel ; art. 36 expliquer au client la nature des prestations.

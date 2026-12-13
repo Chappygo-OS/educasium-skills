@@ -26,7 +26,7 @@ Examples:
 ### Step 1 — Collect the information up front
 
 Ask in one grouped message:
-- **Type de client** : particulier (consommateur) / professionnel ou personne morale privée / acheteur public — this decides which penalties can be claimed.
+- **Type de client** : particulier (consommateur) / professionnel agissant pour son activité / personne morale non professionnelle (syndicat de copropriétaires, association, SCI familiale…) / acheteur public — this decides which penalties can be claimed. A non-professional legal person is treated like a consumer for penalties (no 40 € indemnity, no L441-10 penalties unless the contract provides for them); if in doubt, ask and flag it.
 - Facture(s) : numéro, date, montant TTC, échéance ; montant déjà réglé éventuel.
 - Contrat : date, clause de paiement, taux de pénalité ou d'intérêt prévu.
 - Historique des relances (dates, modes) et éventuelle contestation du client (désaccord sur la prestation ≠ simple retard).
@@ -50,7 +50,7 @@ Do not jump levels unless the user explains why (e.g. client openly refuses to p
 Read `references/cadre-juridique.md`, section by client type:
 
 - **Professional client**: late-payment penalties due automatically from the due date at the contractual rate (min. 3 × the legal interest rate; if no rate in the contract: ECB rate + 10 points), plus a fixed 40 € recovery indemnity per invoice (art. L441-10, D441-5 C. com.).
-- **Consumer client**: no 40 € indemnity, no L441-10 penalties; interest at the legal rate (rate for individuals, published every six months — check the current one) from the date of receipt of the mise en demeure, or a contractual rate if one was agreed. Amicable collection costs cannot be charged to the client.
+- **Consumer client**: no 40 € indemnity, no L441-10 penalties; interest at the legal rate — the rate for professional creditors ("autres cas"), not the higher "particuliers" rate, which only applies when the creditor is a private individual; published every six months, check the current one — from the date of receipt of the mise en demeure, or a contractual rate if one was agreed. Amicable collection costs cannot be charged to the client.
 - **Public buyer**: moratorium interest and the 40 € indemnity are due automatically under the Code de la commande publique; chase the ordonnateur service and, if needed, the comptable public.
 
 ```

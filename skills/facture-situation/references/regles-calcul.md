@@ -7,7 +7,7 @@
 2. **Montant cumulé acquis total** = somme des lignes.
 3. **Total déjà facturé HT** = somme HT de toutes les factures précédentes de la mission (acompte + situations) − avoirs éventuels.
 4. **Net HT de la situation** = Montant cumulé acquis total − Total déjà facturé HT.
-5. **TVA** = arrondi(Net HT × taux, 2) — taux normal 20 % pour des honoraires d'architecte ; aucune TVA si l'architecte est en franchise en base.
+5. **TVA** = arrondi(Net HT × taux, 2) — taux de la mission (20 % par défaut ; 10 % possible pour la maîtrise d'œuvre de travaux de rénovation de logement éligibles, voir `mentions-legales.md` § 4) ; aucune TVA si l'architecte est en franchise en base.
 6. **TTC** = Net HT + TVA (exactement, sans écart d'arrondi).
 7. **Reste à facturer HT** = Montant total de la mission HT − Montant cumulé acquis total.
 

@@ -61,7 +61,7 @@ Les grilles de notation sont des outils de ce skill ; elles ne sont attribuées 
 - Décision par défaut : *compléments avant décision* tant que la procédure n'est pas connue.
 
 ### Étape 3 — Vérifier le cadre réglementaire
-- **Objectif** : savoir si l'architecte est obligatoire et quelle autorisation est probable — sans l'affirmer au client à ce stade.
+- **Objectif** : savoir si l'architecte est obligatoire et quelle autorisation est probable — sans l'affirmer au client tant que les surfaces et le statut du demandeur ne sont pas vérifiés (formulation conditionnelle seulement).
 - **Actions** : appliquer l'arbre de `references/cadre.md` § 4 (loi n° 77-2, art. 3 et 4 ; art. R431-2 C. urb. : dispense pour une personne physique qui construit pour elle-même ≤ 150 m² de surface de plancher, appréciée après travaux pour une extension ; aucune dispense pour une personne morale ; pas d'obligation pour une déclaration préalable).
 - **Règles** : ne jamais présenter le recours obligatoire comme un argument de pression ; l'indiquer exactement. Si la surface est proche du seuil ou incertaine → « à vérifier sur plans ». Ne jamais suggérer d'ajuster une surface pour passer sous le seuil.
 - **Terminé quand** : la ligne « Cadre réglementaire » indique : autorisation probable, architecte obligatoire / non obligatoire / à vérifier, et la raison.

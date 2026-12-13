@@ -2,13 +2,15 @@
 
 Used by `/frontend-slides`. Detailed specifications per slide type.
 
+Pixel sizes below are the desktop target only: express them as the `max` of the base `clamp()` variables, and do not override `--slide-padding` with a fixed value.
+
 ---
 
 ## Universal Rules (apply to every slide)
 
 1. **One idea per slide** — if you're writing two sentences that make different points, split the slide.
 2. **Title: 5–7 words** — specific claim, not a category label. "Revenue grew 3x YoY" not "Revenue Results".
-3. **No more than 3 bullets** — if you need 4+, the slide needs restructuring.
+3. **No more than 6 bullets** (3 is better) — beyond that, split the slide.
 4. **Visuals beat text** — a diagram communicates faster than bullets. Prefer diagrams when explaining a process, relationship, or comparison.
 5. **Whitespace is not waste** — a slide with too much content is a slide that communicates nothing.
 6. **Progress indicator** — show slide number (X/N) or a thin top bar on every slide except the title.
@@ -141,11 +143,13 @@ Required on every HTML deck:
 
 ```javascript
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowRight' || e.key === ' ') nextSlide();
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); nextSlide(); }
   if (e.key === 'ArrowLeft') prevSlide();
   if (e.key === 'f' || e.key === 'F') toggleFullscreen();
   if (e.key === 'n' || e.key === 'N') toggleSpeakerNotes();
 });
 
-document.addEventListener('click', nextSlide);
+// Click-to-advance: bind ONE click listener only. If the deck uses the bullet-reveal snippet
+// from animation-library.md, that listener already advances the slide; otherwise add:
+// document.addEventListener('click', nextSlide);
 ```

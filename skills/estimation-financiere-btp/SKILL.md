@@ -55,7 +55,7 @@ Si une information manque, le dire et l'inscrire comme hypothèse visible (ex. �
 
 **Onglet 1 : ESTIMATION DÉTAILLÉE**
 
-| POSTE | DÉSIGNATION | U | QTÉ | STATUT QTÉ | PU min (€ HT) | PU moy (€ HT) | PU max (€ HT) | TOTAL moy HT | TVA % | SOURCE PRIX |
+| POSTE | DÉSIGNATION | U | QTÉ | STATUT QTÉ | PU min (€ HT) | PU moy (€ HT) | PU max (€ HT) | TOTAL min HT | TOTAL moy HT | TOTAL max HT | TVA % | SOURCE PRIX |
 |---|---|---|---|---|---|---|---|---|---|---|
 
 Règles de structure :
@@ -90,7 +90,7 @@ Sous le tableau : liste des hypothèses (coefficient régional, gamme, TVA, alé
 
 **Ajustement géographique et gamme**
 - Coefficient régional : valeur fixée par l'utilisateur ; à défaut 1,00 affiché comme hypothèse. Les écarts entre régions existent (prix généralement plus élevés en Île-de-France et dans certaines métropoles) mais aucun pourcentage générique fiable ne peut être appliqué d'office.
-- Gamme : économique → bas de fourchette, standard → milieu, haut de gamme → haut de fourchette ou au-delà (le signaler).
+- Gamme : économique → bas de fourchette, standard → milieu, haut de gamme → haut de fourchette ou au-delà (le signaler). La gamme déplace le PU moy retenu à l'intérieur de la fourchette ; le PU moy affiché est celui qui sert au total.
 
 **TVA applicable (France métropolitaine)** — à confirmer par l'entreprise et, en cas de doute, par un conseil fiscal ; détail des conditions dans `references/tva-travaux.md`.
 - **20 %** : taux normal. S'applique par défaut, notamment aux travaux sur locaux non affectés à l'habitation (bureaux, commerces, ERP non résidentiels), à la construction neuve, et aux travaux en logement exclus des taux réduits.

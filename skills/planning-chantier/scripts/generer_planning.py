@@ -11,6 +11,7 @@ schéma complet dans references/schema-config.md. Aucune formule n'est utilisée
 nécessaire : le fichier est directement valide.
 """
 import json
+import re
 import sys
 from datetime import date, timedelta
 
@@ -72,9 +73,13 @@ def lot_color(lot):
                 break
     if num:
         return LOT_PALETTE[(int(num) - 1) % len(LOT_PALETTE)]
-    if any(k in s for k in ("moe", "récept", "recept", "aor", "opr")):
+    # Mots entiers (ou début de mot), pas des sous-chaînes : « Agencement »
+    # contient "gen" et « propreté » contient "opr" sans être des lots spéciaux.
+    mots = re.findall(r"[a-zàâäçéèêëîïôöùûü]+", s)
+    if any(m in ("moe", "aor", "opr") or m.startswith(("récept", "recept")) for m in mots):
         return GREEN
-    if any(k in s for k in ("gen", "gén", "tous", "install", "nettoy", "repli")):
+    if any(m in ("gen", "gén", "tous") or m.startswith(("génér", "gener", "install", "nettoy", "repli"))
+           for m in mots):
         return GREY
     # repli : couleur stable à partir du libellé
     return LOT_PALETTE[sum(ord(c) for c in s) % len(LOT_PALETTE)]
@@ -89,32 +94,68 @@ def validate(cfg):
     if errs:
         return errs
     try:
-        parse_d(cfg["demarrage"])
+        if parse_d(cfg["demarrage"]).weekday() > 4:
+            errs.append("'demarrage' tombe un week-end : indiquer le premier jour ouvré")
     except ValueError:
         errs.append(f"'demarrage' n'est pas une date ISO AAAA-MM-JJ : {cfg['demarrage']!r}")
-    n = int(cfg["n_semaines"])
+    n = as_int(cfg["n_semaines"])
+    if n is None:
+        errs.append(f"'n_semaines' doit être un nombre entier : {cfg['n_semaines']!r}")
+        return errs
     if n < 1:
         errs.append("'n_semaines' doit être ≥ 1")
     for w in cfg.get("conges", []):
-        if not 1 <= int(w) <= n:
+        wi = as_int(w)
+        if wi is None or not 1 <= wi <= n:
             errs.append(f"semaine de congés S{w} hors de S1…S{n}")
+    fins = {}  # n° de tâche → sem_fin, pour contrôler les antériorités
     for i, tk in enumerate(cfg["taches"], start=1):
         ref = f"tâche n°{tk.get('n', i)}"
         if "sem_debut" not in tk or "sem_fin" not in tk:
             errs.append(f"{ref} : 'sem_debut' et 'sem_fin' sont obligatoires")
             continue
-        sd, sf = int(tk["sem_debut"]), int(tk["sem_fin"])
+        sd, sf = as_int(tk["sem_debut"]), as_int(tk["sem_fin"])
+        if sd is None or sf is None:
+            errs.append(f"{ref} : 'sem_debut' et 'sem_fin' doivent être des nombres entiers")
+            continue
         if not (1 <= sd <= sf <= n):
             errs.append(f"{ref} : S{sd}→S{sf} invalide (attendu 1 ≤ début ≤ fin ≤ {n}) "
                         "— augmenter 'n_semaines' ou corriger les semaines")
         av = tk.get("avancement", 0)
         if not isinstance(av, (int, float)) or not 0 <= av <= 1:
             errs.append(f"{ref} : 'avancement' doit être un nombre entre 0 et 1")
+        for champ in ("date_debut", "date_fin"):
+            if tk.get(champ):
+                try:
+                    parse_d(tk[champ])
+                except ValueError:
+                    errs.append(f"{ref} : '{champ}' n'est pas une date ISO AAAA-MM-JJ : {tk[champ]!r}")
+        fins[str(tk.get("n", i)).strip().upper().lstrip("T")] = sf
+    # Antériorités : une référence « T<n> » doit désigner une tâche existante.
+    # Le chevauchement avec la tâche antérieure reste permis (il peut être
+    # voulu), le contrôle ne porte que sur les références introuvables.
+    for i, tk in enumerate(cfg["taches"], start=1):
+        for num in re.findall(r"\bT(\d+)\b", str(tk.get("anteriorite", "")).upper()):
+            if num not in fins:
+                errs.append(f"tâche n°{tk.get('n', i)} : antériorité T{num} introuvable")
     for j in cfg.get("jalons", []):
-        w = int(j.get("semaine", 0))
-        if not 1 <= w <= n:
-            errs.append(f"jalon {j.get('libelle', '?')!r} : semaine S{w} hors de S1…S{n}")
+        w = as_int(j.get("semaine", 0))
+        if w is None or not 1 <= w <= n:
+            errs.append(f"jalon {j.get('libelle', '?')!r} : semaine S{j.get('semaine')} hors de S1…S{n}")
+        if j.get("date"):
+            try:
+                parse_d(j["date"])
+            except ValueError:
+                errs.append(f"jalon {j.get('libelle', '?')!r} : 'date' n'est pas une date ISO AAAA-MM-JJ")
     return errs
+
+
+def as_int(v):
+    """Entier ou None (jamais d'exception) pour les contrôles de validate()."""
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
 
 
 def parse_d(v):
@@ -282,6 +323,7 @@ def build(cfg, out):
 
     ws.freeze_panes = ws.cell(H2 + 1, G0)
     ws.page_setup.orientation = "landscape"
+    ws.page_setup.paperSize = ws.PAPERSIZE_A4
     ws.page_setup.fitToWidth = 1
     ws.page_setup.fitToHeight = 0
     ws.sheet_properties.pageSetUpPr.fitToPage = True
@@ -309,7 +351,7 @@ def build(cfg, out):
         wj.cell(rr, 5, "○ à venir").alignment = Alignment(horizontal="center")
         for i in range(1, 6):
             wj.cell(rr, i).border = BORD
-            if wj.cell(rr, i).font.size is None:
+            if i > 1:
                 wj.cell(rr, i).font = Font(name="Arial", size=10)
         rr += 1
     for col, w in zip("ABCDE", [32, 10, 14, 14, 14]):

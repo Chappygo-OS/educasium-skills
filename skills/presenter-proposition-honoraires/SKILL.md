@@ -72,7 +72,7 @@ Le vocabulaire des phases (ESQ, APS, APD, PRO, DCE, ACT, VISA, DET, AOR) vient d
 ### Étape 5 — Écrire le script en 7 temps
 - **Objectif** : un déroulé qui fait confirmer la valeur avant d'annoncer le prix.
 - **Actions** : suivre la trame de `references/cadre.md` § 3 : (1) ouverture et ordre du jour, (2) rappel des objectifs et vérification, (3) ce qui se passe si rien ne change ou si le projet est mal piloté, (4) options présentées par contenu et résultats, (5) prix en dernier, avec son mode de calcul, (6) questions et silence, (7) demande et prochaine étape.
-- **Règles** : présenter d'abord l'option la plus complète que l'agence recommande, puis les autres comme des retraits explicites. Annoncer le prix une seule fois, clairement ; à un particulier, donner le montant TTC. Aucune remise préparée à l'avance. Prévoir une question de vérification à la fin des temps 2, 4 et 5.
+- **Règles** : présenter d'abord l'option la plus complète que l'agence recommande, puis les autres comme des retraits explicites. Annoncer le prix une seule fois, clairement ; à un particulier, donner le montant TTC. Aucune remise préparée à l'avance. Prévoir une question de vérification à chaque temps (trame de `references/cadre.md` § 3 ; au temps 5, se taire après l'annonce).
 - **Terminé quand** : chaque temps a son texte, sa durée et sa question de vérification.
 
 ### Étape 6 — Préparer la clôture

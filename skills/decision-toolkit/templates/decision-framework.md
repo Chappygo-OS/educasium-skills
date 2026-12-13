@@ -16,12 +16,14 @@
 
 ## 2. First Principles Test
 
-**Core Question**: Does this solve a problem you cannot solve yourself?
+**Core Question**: If you were starting from zero today with current knowledge, would you choose this path?
 
-**Your Current Capabilities**:
+**Your current situation and capabilities**:
 {{CURRENT_CAPABILITIES}}
 
-**Assessment**: [ ] No — I can do this myself | [ ] Partial — some unique value | [ ] Yes — solves what I can't
+**Assumptions carried from the past that may no longer hold**:
+
+**Assessment**: [ ] No — I would not choose this today | [ ] Partly | [ ] Yes — I would choose it again
 
 **Notes**:
 
@@ -32,9 +34,9 @@
 
 | Factor | Value | Notes |
 |--------|-------|-------|
-| Weeks until key milestone | | |
-| Hours/week available | | |
-| Total hours before milestone | | |
+| Why decide now rather than in 30 or 90 days? | | |
+| What you would know in 30 days that you don't know today | | |
+| Deadline or key milestone | | |
 
 **Is this a two-way door (reversible) or one-way door (irreversible)?**
 
@@ -68,26 +70,20 @@ Check any biases you recognize in yourself:
 - [ ] **Sunk Cost** — Factoring in past investment of time/money
   - Counter: Past investment is gone. This decision is forward-looking.
 
-- [ ] **Authority Bias** — Influenced by credentials or status
-  - Counter: Authority ≠ correctness or fit for you.
-
-- [ ] **Social Proof** — Following because others are
-  - Counter: Others' choices may not match your context.
-
-- [ ] **Commitment Consistency** — Feeling obligated by past statements
-  - Counter: New information justifies reassessment.
-
-- [ ] **Optimism Bias** — Assuming problems will resolve
-  - Counter: Look at patterns, not hopes.
-
-- [ ] **Recency Bias** — Overweighting recent events
-  - Counter: Consider the full timeline.
+- [ ] **Status Quo Bias** — Defaulting to "keep doing this" because it's comfortable
+  - Counter: Would you pick the current path if you had to choose it fresh?
 
 - [ ] **Confirmation Bias** — Seeking only validating information
   - Counter: What would disprove this?
 
-- [ ] **Shiny Object** — Attracted by novelty
-  - Counter: Is this genuinely better, or just new?
+- [ ] **Optimism Bias** — Assuming problems will resolve
+  - Counter: Look at patterns, not hopes.
+
+- [ ] **Authority Bias** — Influenced by credentials or status
+  - Counter: Authority ≠ correctness or fit for you.
+
+- [ ] **Planning Fallacy** — Underestimating time, cost and complications
+  - Counter: How long did comparable efforts actually take?
 
 - [ ] **Loss Aversion** — Overweighting potential losses
   - Counter: Compare actual probabilities.
@@ -146,7 +142,7 @@ Check any biases you recognize in yourself:
 
 ---
 
-## 9. 10-10-10 Framework
+## 9. 10-10-10 Check (optional)
 
 **How will I feel about this decision in...**
 
@@ -165,13 +161,21 @@ Check any biases you recognize in yourself:
 
 ---
 
-## 11. Questions to Resolve Before Deciding
+## 11. Second-Order Effects
+
+- If this decision succeeds exactly as planned, what new problems does it create?
+- What does this decision signal to your team, customers, or competitors?
+- What precedent does it set for future decisions?
+
+---
+
+## 12. Questions to Resolve Before Deciding
 
 {{QUESTIONS_LIST}}
 
 ---
 
-## 12. Decision
+## 13. Decision
 
 **Options considered**:
 {{DECISION_OPTIONS}}
@@ -192,10 +196,11 @@ Check any biases you recognize in yourself:
 
 | Factor | Assessment |
 |--------|------------|
-| Solves unique problem | |
+| Start-fresh test | |
 | Timing | |
 | Stakeholder stability | |
 | Biases identified | |
 | Opportunity cost | |
 | Probability of success | |
 | Regret profile | |
+| Second-order effects | |

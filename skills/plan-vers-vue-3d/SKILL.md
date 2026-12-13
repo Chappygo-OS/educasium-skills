@@ -62,6 +62,8 @@ Le skill combine (détail et sources : `references/cadre.md`) :
 
 Prompts complets : `references/prompts.md`.
 
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
+
 ## Instructions pour Claude
 
 ### Étape 1 — Cadrer
@@ -123,7 +125,7 @@ Prompts complets : `references/prompts.md`.
 
 ## Conformité
 
-- **Image d'intention, non contractuelle** ; une mention ne rend pas acceptable une image trompeuse (bench juridique, §2).
+- **Image d'intention, non contractuelle** ; une mention ne rend pas acceptable une image trompeuse (C. consom. art. L121-2).
 - **IA** : informer le client que la vue est produite avec un outil d'IA (rapport CNOA mai 2026, via presse) ; mention « générée par IA » pour une vue réaliste diffusée (art. 50, interprétation prudente).
 - **Confidentialité** : pas de nom de client, d'adresse ni de plan confidentiel dans un outil grand public sans vérifier ses conditions (CNIL, Q/R 18/07/2024 ; secret professionnel, art. 14 du Code de déontologie).
 - **Archivage** : plan source, prompts, versions retenues et rejetées.

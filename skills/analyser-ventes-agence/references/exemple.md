@@ -71,7 +71,7 @@ Lecture : le site apporte 27 demandes sur 61, dont 12 des 16 hors cible. Différ
 ### 6. Honoraires et mission
 | Type de mission | Nature (Maister) | Propositions | Signées | Ratio honoraires/travaux | Remises sans réduction de mission |
 |---|---|---|---|---|---|
-| Mission complète (ESQ → AOR) | 4 Procedure, 7 Grey Hair, 2 Brains | 13 | 5/11 décidées | médiane 10,8 % (9,5–12,6 %) | 4 (dont 3 signées) |
+| Mission complète (ESQ → AOR) | 4 Procedure, 7 Grey Hair, 2 Brains | 13 | 5/11 décidées (45 %) | médiane 10,8 % (9,5–12,6 %) | 4 (dont 3 signées) |
 | Permis seul (ESQ → PC) | Procedure | 8 | 2/7 — effectif faible | forfaits, ratio non pertinent | 0 |
 
 Lecture : l'agence ne propose qu'une formule par demande ; les pertes P2 concernent toutes des propositions de mission complète pour des extensions « Procedure ».

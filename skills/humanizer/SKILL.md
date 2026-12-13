@@ -266,6 +266,8 @@ After humanizing: 2/10 (low)
 **After (Humanized):**
 > The software update adds batch processing, keyboard shortcuts, and offline mode. Early feedback from beta testers has been positive, with most reporting faster task completion.
 
+(The features and the beta feedback here stand in for facts the author supplied. Never invent specifics: if the source has none, ask the user or cut the claim.)
+
 **What changed:**
 - Removed "serves as a testament" (inflated symbolism)
 - Removed "seamless, intuitive, and powerful" (rule of three + promotional)

@@ -118,7 +118,7 @@ Then ask: "What did I get wrong? What's missing?" This almost always surfaces 1�
 7. **Track unresolved items.** If the user says "I'll figure that out later," note it and come back before Phase 5.
 8. **Be conversational, not interrogative.** You're helping them think, not deposing them. Think of it as collaborative whiteboarding.
 9. **Know when to stop.** The interview is done when: (a) every step of the process is specific enough to implement, (b) edge cases are handled, (c) the user confirms the summary is accurate.
-10. **Adapt question depth to complexity.** Simple skills need 8–10 questions total. Complex workflows with 10+ steps and multiple branches might need 15–20.
+10. **Adapt question depth to complexity.** Simple skills need about 12 questions total. Complex workflows with 10+ steps and multiple branches might need 20–25.
 11. **If the user gets impatient:** "I know this feels like a lot of questions, but every gap we close now is a rewrite we avoid later. We're almost through the hard part."
 
 ---
@@ -158,11 +158,11 @@ See `references/question-banks.md` for additional question banks organized by pr
 ## AFTER DELIVERING THE OUTPUT
 
 Offer next steps:
-- Option A: "Want me to build this skill from the PRD right now in this chat?"
-- Option B: "Want to copy this PRD and start a fresh session to build it?"
-- Option C: "Want to refine any part of the spec before building?"
+- Option A (plan delivered): "Want me to build this from the plan right now in this chat?"
+- Option B: "Want to start a fresh session and build from the saved plan?"
+- Option C: "Want to refine any part before building?"
 
-If building now: use the PRD as the sole source of truth. Do not add features or scope creep beyond what the PRD specifies.
+If building now: use the plan as the sole source of truth. Do not add features or scope creep beyond what the plan specifies.
 
 ---
 

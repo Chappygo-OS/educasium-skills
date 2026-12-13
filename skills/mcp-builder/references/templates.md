@@ -101,16 +101,25 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
 server.setRequestHandler(CallToolRequestSchema, async (request) => {
   const { name, arguments: args } = request.params;
 
-  if (!args) throw new Error("No arguments provided");
+  try {
+    if (!args) throw new Error("No arguments provided");
 
-  if (name === "[tool_name]") {
-    const data = await apiRequest("GET", `/[endpoint]/${args[param_name]}`);
+    if (name === "[tool_name]") {
+      const data = await apiRequest("GET", `/[endpoint]/${args[param_name]}`);
+      return {
+        content: [{ type: "text", text: JSON.stringify(data, null, 2) }],
+      } as CallToolResult;
+    }
+
+    throw new Error(`Unknown tool: ${name}`);
+  } catch (error) {
+    // Tool errors are reported inside the result, not as protocol-level errors
+    const msg = error instanceof Error ? error.message : String(error);
     return {
-      content: [{ type: "text", text: JSON.stringify(data, null, 2) }],
+      isError: true,
+      content: [{ type: "text", text: `Error: ${msg}` }],
     } as CallToolResult;
   }
-
-  throw new Error(`Unknown tool: ${name}`);
 });
 
 // ─── Start ───────────────────────────────────────────────────────────────────
@@ -249,5 +258,5 @@ server.setRequestHandler(CallToolRequestSchema, async ({ params }) => {
   return { content: [{ type: "text", text: "result" }] };
 });
 
-new StdioServerTransport().then(t => server.connect(t));
+await server.connect(new StdioServerTransport());
 ```

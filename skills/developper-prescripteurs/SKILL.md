@@ -155,4 +155,4 @@ Passer `references/checklist.md`. Contrôles bloquants :
 - Ne fabrique pas les preuves à montrer aux prescripteurs : `valoriser-references`.
 - Ne traite pas la commande publique : `repondre-marche-public`.
 - Ne mesure pas la performance des sources dans le détail : `analyser-ventes-agence`.
-- Pour une séquence de courriels à grande échelle et ses règles CNIL : `creer-sequences-email-marketing` (série marketing).
+- Pour une séquence de courriels à grande échelle : skill `market-emails` ; règles CNIL : `references/deontologie-rgpd.md`.

@@ -12,7 +12,7 @@ Educasium Skills (formerly `claude-meta-skills`): the free skills published on e
 bash install.sh
 ```
 
-This copies all 8 skill folders to `~/.claude/skills/`. Restart Claude Code, then invoke with `/skill-name`. On Windows, copy manually to `%USERPROFILE%\.claude\skills\`.
+This copies every skill folder to `~/.claude/skills/`. Restart Claude Code, then invoke with `/skill-name`. On Windows, copy manually to `%USERPROFILE%\.claude\skills\`.
 
 To install a single skill:
 ```bash
@@ -59,7 +59,7 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `suivi-reserves` | `/suivi-reserves` | French living defect/reserve tracker (.xlsx) |
 | `planning-chantier` | `/planning-chantier` | French construction-site execution Gantt (.xlsx, script-generated) |
 | `metre-btp` | `/metre-btp` | Extract a structured quantity takeoff (métré) from French construction drawings (.xlsx) |
-| `estimation-financiere-btp` | `/estimation-financiere-btp` | Price a métré against French market unit rates (.xlsx) |
+| `estimation-financiere-btp` | `/estimation-financiere-btp` | Price a métré as a range, from the user's unit rates or indicative ballpark figures (.xlsx) |
 | `devis-architecte` | `/devis-architecte` | French architect fee proposal (.docx) |
 | `facture-acompte` | `/facture-acompte` | French architect deposit invoice (.docx) |
 | `facture-situation` | `/facture-situation` | French architect progress invoice (.docx/.xlsx) |

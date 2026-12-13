@@ -78,7 +78,7 @@ Trois apports (détails : `references/cadre.md`) :
 
 ### Étape 7 — Décider (3 à 5 décisions)
 - **Objectif** : transformer l'analyse en actions.
-- **Actions** : pour chaque décision : constat chiffré (avec n), cause probable (déclarée / vérifiée / hypothèse), action, responsable, échéance, indicateur de suivi. Utiliser l'arbre de décision de `references/cadre.md` (section 5).
+- **Actions** : pour chaque décision : constat chiffré (avec n), cause probable (déclarée / vérifiée / hypothèse), action, responsable, échéance, indicateur de suivi. Utiliser l'arbre de décision de `references/cadre.md` (section 6).
 - **Règles** : une décision par goulet d'étranglement ; pas plus de 5 ; une décision fondée sur un effectif faible est formulée comme un test, pas comme une conclusion.
 - **Terminé quand** : chaque décision renvoie à une ligne du tableau de bord.
 
@@ -150,4 +150,3 @@ Passer `references/checklist.md`. Contrôles bloquants :
 - Pas de prévision de chiffre d'affaires ni de comptabilité ; pas de calcul de rentabilité par projet sans les temps passés.
 - Pas de benchmark externe : si l'utilisateur en veut un, demander une source publiée et datée, et l'indiquer avec son périmètre.
 - Les décisions renvoient aux skills de la série : `qualifier-demande-projet`, `repondre-demande-entrante`, `preparer-premier-rendez-vous`, `presenter-proposition-honoraires`, `traiter-objections-honoraires`, `relancer-devis`, `developper-prescripteurs`, `repondre-marche-public`, `valoriser-references`.
-- Pour le parcours client hors vente (avant la demande, après la livraison) : `analyser-parcours-client` (série marketing).

@@ -17,7 +17,7 @@
 ## Formulations à éviter
 
 - Chiffres de gain non mesurés (« l'architecte vous fait économiser 10 % »).
-- Dénigrement d'un autre professionnel ou d'un confrère (interdit par le Code de déontologie ; voir `cadre.md` § 4).
+- Dénigrement d'un confrère (interdit par le Code de déontologie) ou d'un autre professionnel (règle de ce skill).
 - Promesse de résultat sur une décision administrative (« le permis passera »).
 - Argument d'obligation légale quand le recours n'est pas obligatoire.
 

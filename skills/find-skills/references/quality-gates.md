@@ -10,8 +10,8 @@ Score each dimension 1–3. Total score ≥ 12 = recommend. 8–11 = recommend w
 
 | Dimension | 1 (weak) | 2 (ok) | 3 (strong) |
 |-----------|----------|--------|------------|
-| Install count | < 50 | 50–500 | 500+ |
-| Last updated | 2+ years ago | 6–24 months | < 6 months |
+| Install count | < 100 | 100–1K | 1K+ |
+| Last updated | 2+ years ago | 12–24 months | < 12 months |
 | Description clarity | Vague | Partially clear | Specific and concrete |
 | Scope fit | Loose match | Partial match | Direct match |
 | Author reputation | Unknown | Some history | Established author |
@@ -118,7 +118,7 @@ How well does the skill match what the user is trying to do?
 ## When to Recommend Building Instead
 
 Recommend `/process-interviewer` and a custom build when:
-- No existing skill scores ≥ 10 on the rubric above
+- No existing skill scores ≥ 8 on the rubric above
 - The task is highly specific to the user's business or workflow
 - The closest skill requires significant modification
 - The user has already tried existing skills and found them inadequate

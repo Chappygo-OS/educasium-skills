@@ -42,7 +42,7 @@ In SPR / abords MH / site classé: délai porté en principe à 2 mois, avis de 
 
 ### Step 4 — Build the requested documents
 
-Read `references/structure-dp.md` for the Cerfa (16702 for constructions/travaux, 16703 for aménagements — they replaced 13703/13404), the DP1–DP11 pieces with the condition triggering each one, the notice structure, and the common-case patterns. Tick only the pieces the inputs trigger. Any value not supplied by the user stays as a visible `[à préciser]` placeholder — never invent surfaces, colours or PLU rules.
+Read `references/structure-dp.md` for the Cerfa (16702 for constructions/travaux, 16703 for aménagements — they replaced 13703/13404), the DP1–DP11 pieces with the condition triggering each one (the form's own bordereau codes them DPC1… on Cerfa 16702 and DPA1… on Cerfa 16703 — give both codes in the checklist), the notice structure, and the common-case patterns. Tick only the pieces the inputs trigger. Any value not supplied by the user stays as a visible `[à préciser]` placeholder — never invent surfaces, colours or PLU rules.
 
 ### Step 5 — Generate the files
 
@@ -64,7 +64,7 @@ List which documents were generated, flag missing pieces (plans, photos) this sk
 ## Skill integrations
 
 - **`/permis-construire`** — when the Aiguillage table shows the project needs a PC.
-- **`/permis-amenager`** — lotissement with voies/espaces communs or in a protected sector.
+- **`/permis-amenager`** — lotissement with voies/espaces/équipements communs.
 - **`/permis-demolir`** — demolition subject to permit.
 
 ## Reference files

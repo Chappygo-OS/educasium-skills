@@ -9,7 +9,7 @@
   - Constructions et travaux non soumis à permis de construire (y compris maison individuelle) : **Cerfa 16702** (16702*03).
   - Installations et aménagements non soumis à permis d'aménager (dont lotissements et divisions sans voies ni espaces communs) : **Cerfa 16703** (16703*03).
   - Vérifier le numéro imprimé sur le formulaire : de nombreuses mairies diffusent encore d'anciennes versions.
-- **Architecte** : non obligatoire pour une DP. Mais si une extension en zone U porte la surface de plancher ou l'emprise au sol totale au-delà de 150 m², le projet bascule en PC avec architecte obligatoire (R421-14, R431-2).
+- **Architecte** : non obligatoire pour une DP. Mais si une extension en zone U porte la surface de plancher totale au-delà de 150 m², le projet bascule en PC avec architecte obligatoire (R421-14, R431-2).
 - **Délai d'instruction** (R423-23) : **1 mois** à compter du dossier complet ; en principe **2 mois** en secteur protégé (SPR, abords de monument historique, site classé ou inscrit — avis de l'ABF). La mairie notifie toute majoration dans le mois qui suit le dépôt.
 - **Dossier incomplet** : la mairie a 1 mois pour réclamer les pièces ; le déclarant a 3 mois pour les fournir.
 - **Nombre d'exemplaires (dépôt papier)** : 2 ; 3 en secteur protégé (SPR, abords MH, site classé ou inscrit, réserve naturelle), 4 en cœur de parc national ; exemplaires supplémentaires de certains plans possibles. Un seul en dépôt dématérialisé.
@@ -18,7 +18,7 @@
 - **Affichage et recours des tiers** : panneau de plus de 80 cm sur le terrain pendant toute la durée des travaux ; recours des tiers **2 mois** à compter du premier jour d'une période continue de 2 mois d'affichage (R600-2).
 - **Achèvement** : DAACT (Cerfa 13408) à la fin des travaux.
 
-## Aiguillage — DP, PC, PA ou PD ? (identique dans les 4 skills urbanisme)
+## Aiguillage — DP, PC, PA ou PD ?
 
 Seuils de droit commun (hors secteur protégé, où les règles sont plus strictes). Si le projet dépasse un seuil DP, rediriger vers `/permis-construire` (ou `/permis-amenager`).
 
@@ -36,11 +36,11 @@ Seuils de droit commun (hors secteur protégé, où les règles sont plus strict
 | Transformation de plus de 5 m² de surface close et couverte non comptée en surface de plancher (garage…) en surface de plancher | DP (R421-17 g) |
 | Piscine : bassin ≤ 10 m² / 10 à 100 m² non couverte ou couverture < 1,80 m / > 100 m² ou couverture > 1,80 m | Aucune / DP / PC |
 | Mur d'une hauteur ≥ 2 m (hors soutènement et hors clôtures) | DP (R421-9 e) |
-| Clôture | DP **seulement** en SPR, abords MH, site classé, secteur délimité par le PLU ou commune ayant institué la DP par délibération (R421-12) ; sinon aucune formalité |
+| Clôture | DP **seulement** en SPR, abords MH, site inscrit ou classé (ou en instance de classement — à vérifier sur le texte en vigueur), secteur délimité par le PLU ou commune ayant institué la DP par délibération (R421-12) ; sinon aucune formalité |
 | Ravalement | DP **seulement** en SPR, abords MH, site inscrit/classé, réserve naturelle, immeuble protégé par le PLU ou commune l'ayant décidé par délibération (R421-17-1) ; sinon aucune formalité |
-| Panneaux solaires au sol : < 3 kWc et ≤ 1,80 m / < 3 kWc et > 1,80 m / 3 kWc à < 1 MWc / ≥ 1 MWc | Aucune / DP / DP / PC (règles spécifiques en secteur protégé) |
-| Lotissement ou division sans voies, espaces ou équipements communs, hors secteur protégé | DP (R421-23 a) — Cerfa 16703 |
-| Lotissement avec voies, espaces ou équipements communs, ou situé en site classé, SPR ou abords MH | PA (R421-19 a) → `/permis-amenager` |
+| Panneaux solaires au sol : < 3 kWc et ≤ 1,80 m / < 3 kWc et > 1,80 m / 3 kWc à < 3 MWc / ≥ 3 MWc | Aucune / DP / DP / PC (seuil relevé de 1 à 3 MWc pour les demandes déposées depuis le 1er décembre 2024, décret du 13 novembre 2024 ; règles spécifiques en secteur protégé) |
+| Lotissement ou division sans voies, espaces ou équipements communs, y compris en SPR, abords MH ou site classé (décret n° 2026-674, demandes déposées depuis le 28 septembre 2026) | DP (R421-23 a) — Cerfa 16703 |
+| Lotissement prévoyant la création ou l'aménagement de voies, d'espaces ou d'équipements communs à plusieurs lots | PA (R421-19 a) → `/permis-amenager` |
 | Affouillement / exhaussement > 2 m sur ≥ 100 m² (et < 2 ha, hors secteur protégé) | DP (R421-23 f) |
 | Démolition dans une commune ayant institué le PD ou en secteur protégé (R421-27, R421-28) | PD → `/permis-demolir` (la DP peut porter sur des démolitions : vérifier le formulaire) |
 
@@ -50,6 +50,8 @@ Définitions : **surface de plancher** (R111-22) = surfaces closes et couvertes 
 
 Intitulés selon la notice Cerfa 51434. Seul DP1 est exigé dans tous les cas ; les autres dépendent de la nature des travaux.
 
+**Attention aux codes** : le bordereau du Cerfa 16702*03 code ces pièces **DPC1 à DPC37** (DPC1 = DP1, DPC11 = DP11…) et celui du Cerfa 16703*03 **DPA1, DPA9, DPA10, DPA10-1…** ; la notice 51434 conserve DP1…DP11. Indiquer les deux codes dans la checklist (ex. « DP4 / DPC4 ») et contrôler la correspondance sur le bordereau du formulaire en vigueur.
+
 | Code | Intitulé officiel | Quand ? |
 |------|-------------------|---------|
 | DP1 | Un plan de situation du terrain (R431-36 a) | Toujours |
@@ -57,12 +59,12 @@ Intitulés selon la notice Cerfa 51434. Seul DP1 est exigé dans tous les cas ; 
 | DP3 | Un plan en coupe du terrain et de la construction (R431-10 b) | Si le profil du terrain est modifié (piscine creusée, terrassement…) |
 | DP4 | Un plan des façades et des toitures (R431-10 a) | Si le projet modifie une façade ou une toiture ; états initial et futur |
 | DP5 | Une représentation de l'aspect extérieur de la construction (R431-36 c) | Si le projet modifie l'aspect extérieur et que DP4 ne suffit pas à le montrer |
-| DP6 | Un document graphique permettant d'apprécier l'insertion du projet dans son environnement (R431-10 c) | Si le projet crée ou modifie une construction visible depuis l'espace public, ou en SPR / abords MH |
+| DP6 | Un document graphique permettant d'apprécier l'insertion du projet dans son environnement (R431-10 c) | Si le projet crée ou modifie une construction visible depuis l'espace public, ou en SPR / abords MH / site classé ou en instance de classement (depuis le 1er juillet 2026, décret n° 2026-291 — à vérifier sur le texte en vigueur ; le bordereau du Cerfa peut ne pas encore mentionner ce cas) |
 | DP7 | Une photographie permettant de situer le terrain dans l'environnement proche (R431-10 d) | Mêmes cas que DP6 |
 | DP8 | Une photographie permettant de situer le terrain dans le paysage lointain (R431-10 d) | Mêmes cas que DP6 |
-| DP11 | Une notice faisant apparaître les matériaux utilisés et les modalités d'exécution des travaux (R431-14, R431-14-1) | Immeuble inscrit MH, SPR, abords MH, opération de restauration immobilière, cœur de parc national |
+| DP11 | Une notice faisant apparaître les matériaux utilisés et les modalités d'exécution des travaux (R431-14, R431-14-1) | Immeuble inscrit MH, SPR, abords MH, site classé ou en instance de classement (depuis le 1er juillet 2026, décret n° 2026-291 — à vérifier sur le texte en vigueur ; le bordereau du Cerfa peut ne pas encore mentionner ce cas), opération de restauration immobilière, cœur de parc national |
 
-Pièces pour les aménagements (Cerfa 16703) : DP9 « plan sommaire des lieux » et DP10 « croquis et plan coté dans les trois dimensions » (R441-10), DP10-1 accord du lotisseur en cas de subdivision de lot. Autres pièces conditionnelles (DP11-1 et suivantes : parc national, Natura 2000, dérogations…) : voir le bordereau du Cerfa.
+Pièces pour les aménagements (Cerfa 16703, codes du bordereau) : DPA1 plan de situation, DPA9 « plan sommaire des lieux » et DPA10 « croquis et plan coté dans les trois dimensions » (R441-10), DPA10-1 accord du lotisseur en cas de subdivision de lot (DP9, DP10 et DP10-1 dans la notice 51434). Autres pièces conditionnelles (DP11-1 / DPC11-1 et suivantes : parc national, Natura 2000, dérogations…) : voir le bordereau du Cerfa.
 
 **Aucune attestation RE2020 n'est à joindre à une DP** (l'attestation PCMI14-2 / PC16-1-1 relève du permis de construire). Le titre de propriété n'est pas demandé (le déclarant atteste sa qualité dans le Cerfa).
 

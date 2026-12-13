@@ -46,9 +46,11 @@ Poser au maximum 3 à 5 questions bloquantes, en une seule fois. Questions types
 
 Résumé dans `references/cadre.md` :
 - **Guides officiels** : Google fournit un gabarit « croquis → photo » (garder les éléments du croquis, ajouter matériaux et détails) et recommande des descriptions narratives, précises sur les matériaux, avec le vocabulaire de prise de vue ; OpenAI recommande de commencer par le livrable, de séparer scène / sujet / détails / contraintes, de dire ce qui change et ce qui reste et de reprendre ces contraintes à chaque tour (guides consultés le 29/11/2026).
-- **Choix d'outil** (bench du 29/11/2026, confiance moyenne) : Nano Banana 2.1 en premier pour l'esquisse → rendu (gabarit officiel, conserve le ratio d'entrée, rapide), ChatGPT en alternative, notamment pour les perspectives fuyantes. Aucun test indépendant ne compare encore NB 2.1 et GPT-Image-2.6 en architecture.
+- **Choix d'outil** (recherche du 29/11/2026, confiance moyenne) : Nano Banana 2.1 en premier pour l'esquisse → rendu (gabarit officiel, conserve le ratio d'entrée, rapide), ChatGPT en alternative, notamment pour les perspectives fuyantes. Aucun test indépendant ne compare encore NB 2.1 et GPT-Image-2.6 en architecture.
 - **Règles héritées de « rendu-architectural-fidele »** : figer volumes, niveaux, ouvertures, toiture et cadrage ; n'ajouter ni étage ni ouverture ; si une information manque, la signaler sans inventer de géométrie ; si aucun outil d'image n'est disponible, le dire et fournir un prompt utilisable.
 - **Contrôle** : grille commune `../controler-image-ia/references/controle.md`.
+
+**Prérequis** : ce skill utilise la grille commune du skill `controler-image-ia`. Installez-le aussi (`~/.claude/skills/controler-image-ia/`). S'il est absent, dites-le à l'utilisateur et appliquez au minimum la checklist `references/checklist.md` de ce skill.
 
 ## Instructions
 

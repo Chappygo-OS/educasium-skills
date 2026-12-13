@@ -37,7 +37,7 @@ Porte d'entrée vitrée : 2,20 m (plan, PC5 élévations) — Observé. Vue à h
 | P4 | Banc OK | OK | OK | **8 baies** au lieu de 7 | — | — | Repartir de P3-b, recopier le bloc de conservation → P4-b : 7 baies OK |
 
 ## 5. Mentions
-Image réaliste, susceptible d'être publiée par la commune : « Image d'intention, non contractuelle. Image générée / modifiée par IA. Végétation représentée à la plantation. »
+Image réaliste, susceptible d'être publiée par la commune : « Image d'intention, non contractuelle. Image générée par IA — projet non réalisé. Végétation représentée à la plantation. »
 Message à l'agence : prévenir la commune que toute reprise doit garder ces mentions (préparer ≠ publier).
 
 ## 6. Archivage

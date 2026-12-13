@@ -153,5 +153,5 @@ Passer `references/checklist.md`. Contrôles bloquants :
 - Préparation du rendez-vous et guide de questions : `preparer-premier-rendez-vous`.
 - Proposition d'honoraires : `devis-architecte`, présentation : `presenter-proposition-honoraires`, objections : `traiter-objections-honoraires`, relances : `relancer-devis`.
 - Consultations publiques : `repondre-marche-public`. Prescripteurs : `developper-prescripteurs`. Mise en avant des réalisations : `valoriser-references`.
-- Séquences de courriels marketing : skill marketing `creer-sequences-email-marketing`.
+- Séquences de courriels marketing : hors périmètre (skill `market-emails`).
 - Ne constitue pas un avis juridique ; les règles CNIL et consommation sont à revérifier à la date d'usage.

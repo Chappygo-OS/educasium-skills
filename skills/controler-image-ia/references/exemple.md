@@ -23,7 +23,7 @@ Questions bloquantes posées (en une fois) :
 
 **Finalité** : client (publication réseaux envisagée : contrôle C-RES à refaire avant publication).
 **Base de référence** : capture SketchUp vue blanche `grillons-sud-est.png`. **Image contrôlée** : `grillons-rendu-p1.png`.
-**Outil et modèle** : ChatGPT, « Images 2.6 » (déclaré). **Mode** : déclaratif (images décrites par l'utilisateur).
+**Outil et modèle** : ChatGPT, « Images 2.6 » (déclaré). **Mode** : visuel (images jointes ; décrites ici en texte pour l'exemple).
 
 ### 1. Verdict
 - **Verdict** : À corriger avec consigne ciblée.
@@ -41,18 +41,18 @@ Questions bloquantes posées (en une fois) :
 ### 3. Fidélité (extrait)
 | ID | Point | Attendu (base) | Constaté (image) | Statut | Sév. |
 |---|---|---|---|---|---|
-| F1 | Niveaux | RDC + R+1 | RDC + R+1 | OK (déclaré) | B |
+| F1 | Niveaux | RDC + R+1 | RDC + R+1 | OK | B |
 | F2 | Baies R+1 sud | 3 fenêtres | 4 fenêtres | Écart (confirmé par l'utilisateur) | B |
 | F3 | Alignements | Fenêtres R+1 au-dessus de 3 baies du RDC | 4e fenêtre entre la porte d'entrée et la fenêtre droite, hors travée | Écart | B |
-| F5 | Toiture | 2 pans, faîtage // façade sud | Conforme | OK (déclaré) | B |
+| F5 | Toiture | 2 pans, faîtage // façade sud | Conforme | OK | B |
 | F7 | Échelle | Porte d'entrée comme repère | Hauteur à l'égout **à relever** sur les plans pour comparer | Non vérifiable | B |
-| F11 | Texte, logo | Aucun | Aucun signalé | OK (déclaré) | B |
+| F11 | Texte, logo | Aucun | Aucun | OK | B |
 | F13 | Végétation | Libre | 2 oliviers | OK pour un client ; *hypothèse* : à retirer ou à confirmer avant publication | M |
 
 ### 4. Conformité (client)
 | ID | Point | Statut | Action |
 |---|---|---|---|
-| C-CLI-1 | Mention non contractuelle | À faire | Voir § 5 |
+| C-CLI-1 | Mention non contractuelle | À faire | Voir « Mentions à apposer » (passe 3) |
 | C-CLI-2 | Client informé de l'usage de l'IA | À faire | Une phrase lors du rendez-vous et dans le support |
 | C-CLI-3 | Pas de résultat embelli | OK | Oliviers à signaler comme « non décidés » |
 | C-TR-1 | Données et compte | À vérifier | Compte professionnel ? entraînement désactivé ? |
@@ -85,7 +85,7 @@ Réintégration dans l'original : non nécessaire (pas de photo d'origine).
 
 ## Livrable — passe 2 (résumé)
 
-Image `grillons-rendu-p2.png`, décrite par l'utilisateur : trois fenêtres au R+1, alignées ; **la porte d'entrée est devenue vitrée**.
+Image `grillons-rendu-p2.png` (décrite ici en texte) : trois fenêtres au R+1, alignées ; **la porte d'entrée est devenue vitrée**.
 
 | ID | Statut |
 |---|---|
@@ -96,7 +96,7 @@ Image `grillons-rendu-p2.png`, décrite par l'utilisateur : trois fenêtres au R
 
 ## Livrable — passe 3 (résumé)
 
-Tous les points B sont OK ; F7 reste « non vérifiable » faute de hauteur à l'égout, accepté pour une image d'intention client (réserve écrite). **Verdict** : Utilisable avec réserves (client). Avant Instagram : refaire le bloc C-RES et décider des oliviers.
+Tous les points B sont OK sauf F7, « non vérifiable » faute de hauteur à l'égout. **Verdict** : À corriger — relever la hauteur à l'égout puis recontrôler F7 ; l'image peut être montrée au client jeudi avec la réserve écrite « échelle non vérifiée ». Avant Instagram : refaire le bloc C-RES et décider des oliviers.
 
 ### Mentions à apposer
 | Mention | Emplacement |
@@ -107,7 +107,7 @@ Tous les points B sont OK ; F7 reste « non vérifiable » faute de hauteur à l
 ### Entrée d'archive
 | ID | Date | Projet / finalité | Outil et modèle | Compte | Images d'entrée | Liste de conservation | Prompt (passe) | Fichier | Contrôle | Décision | Mentions | Validé par |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| GRI-20261129-1 | 29/11/2026 | Les Grillons / client | ChatGPT Images 2.6 (déclaré) | À vérifier | Image 1 : capture SketchUp (agence) | § 2 | Passes 1 à 3, textes joints | grillons-rendu-p3.png | F7 non vérifiable ; reste OK | Utilisable avec réserves | Mention client | Architecte responsable (fictif) |
+| GRI-20261129-1 | 29/11/2026 | Les Grillons / client | ChatGPT Images 2.6 (déclaré) | À vérifier | Image 1 : capture SketchUp (agence) | § 2 | Passes 1 à 3, textes joints | grillons-rendu-p3.png | F7 non vérifiable ; reste OK | À corriger (F7 à recontrôler) | Mention client | Architecte responsable (fictif) |
 
 ### À relever
 - Hauteur à l'égout et au faîtage (plans) pour contrôler F7.

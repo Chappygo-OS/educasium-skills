@@ -6,7 +6,7 @@ Used by `/prompt-master`. Guidance on which model, approach, and tools to route 
 
 ## Model Selection
 
-### Claude Haiku 4.5
+### Claude Haiku (fast tier)
 **Best for**: Speed and cost efficiency on well-defined, low-stakes tasks.
 
 Use when:
@@ -21,7 +21,7 @@ Do not use when:
 - Multi-step reasoning is required
 - The output will go directly to a client or executive
 
-### Claude Sonnet 4.6
+### Claude Sonnet (default tier)
 **Best for**: The default choice — excellent capability with good speed.
 
 Use when:
@@ -31,7 +31,7 @@ Use when:
 - Research and synthesis from multiple sources
 - Multi-step prompts with dependencies between steps
 
-### Claude Opus 4.7
+### Claude Opus (top tier)
 **Best for**: Maximum reasoning quality on complex, high-stakes tasks.
 
 Use when:

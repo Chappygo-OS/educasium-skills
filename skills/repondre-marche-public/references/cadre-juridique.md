@@ -72,7 +72,7 @@ Publicité des MAPA : à partir de 90 000 € HT, avis au BOAMP ou dans un journ
 ## 8. Information des évincés et recours
 
 - Notification du rejet à chaque candidat ou soumissionnaire (R2181-1) ; en procédure formalisée, elle mentionne les motifs et, après attribution, le nom de l'attributaire, les motifs du choix et la date de signature possible (R2181-3 ; délai de suspension R2182-1).
-- **Sur demande** (R2181-2) : motifs du rejet communiqués **dans les 15 jours** suivant la réception de la demande ; si l'offre n'était ni inappropriée, ni irrégulière, ni inacceptable, l'acheteur communique aussi les caractéristiques et avantages de l'offre retenue et le nom de l'attributaire.
+- **Sur demande** : en **procédure adaptée** (R2181-2), motifs du rejet communiqués **dans les 15 jours** suivant la réception de la demande ; si l'offre n'était ni inappropriée, ni irrégulière, ni inacceptable, l'acheteur communique aussi les caractéristiques et avantages de l'offre retenue et le nom de l'attributaire. En **procédure formalisée**, les motifs figurent déjà dans la notification (R2181-3) ; le soumissionnaire dont l'offre n'a pas été rejetée comme inappropriée, irrégulière ou inacceptable peut demander les caractéristiques et avantages de l'offre retenue, communiqués au plus tard 15 jours après la demande (R2181-4).
 - Recours : référé précontractuel avant signature (CJA, L551-1) ; après signature, recours en contestation de validité du contrat (CE, Ass., 4 avril 2014, *Département de Tarn-et-Garonne*, n° 358994), délai de deux mois à compter de la publicité. **Orienter vers un avocat.**
 
 ## Sources consultées (29 novembre 2026)

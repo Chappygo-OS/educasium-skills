@@ -1,6 +1,6 @@
 # Facture de situation (avancement) — structure complète
 
-> Les chiffres ci-dessous forment un **exemple fictif** (le même que dans `/facture-acompte` et `/facture-solde`) destiné à montrer la mécanique de calcul. La répartition par phase de l'exemple n'est pas une référence : utiliser celle du contrat de l'utilisateur.
+> Les chiffres ci-dessous forment un **exemple fictif** (prolongé dans `/facture-solde`) destiné à montrer la mécanique de calcul. La répartition par phase de l'exemple n'est pas une référence : utiliser celle du contrat de l'utilisateur.
 
 Exemple fictif utilisé : honoraires 15 000,00 € HT ; acompte F-2026-001 de 4 500,00 € HT déjà facturé ; répartition du contrat : ESQ 1 500 · APS 2 250 · APD 2 250 · PRO 3 000 · DCE 750 · ACT 750 · VISA 750 · DET 3 000 · AOR 750 (€ HT).
 

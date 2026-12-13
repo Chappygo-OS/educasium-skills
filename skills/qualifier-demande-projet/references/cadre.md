@@ -30,7 +30,7 @@ Les trois premiers points résument Enns ; le dernier s'appuie sur l'idée de Ba
 - Le prestataire expert ne court pas après toutes les demandes : il **qualifie l'acheteur** avant d'engager du temps de conception. Qualifier n'est pas juger le client, c'est vérifier qu'il y a un problème que l'agence sait résoudre, pour quelqu'un qui peut décider et payer.
 - **Diagnostic avant prescription** : aucune solution dessinée, aucun chiffre d'honoraires avant d'avoir compris le problème (règle reprise par `repondre-demande-entrante` et `preparer-premier-rendez-vous`).
 - **Dire non tôt** coûte moins cher que dire non après une esquisse gratuite.
-- Plus le positionnement de l'agence est précis (types de projets, zone, clientèle), plus le critère « adéquation » est facile à noter. Sans positionnement écrit, noter l'adéquation sur la déclaration de l'utilisateur et le signaler (voir le skill marketing `etablir-positionnement`).
+- Plus le positionnement de l'agence est précis (types de projets, zone, clientèle), plus le critère « adéquation » est facile à noter. Sans positionnement écrit, noter l'adéquation sur la déclaration de l'utilisateur et le signaler.
 
 ## 3. Grille de notation (outil du skill)
 
@@ -56,9 +56,9 @@ Textes : loi n° 77-2, art. 3 (projet architectural pour une demande de permis d
    - Incertain → « à vérifier » (dépend de la surface créée, de la zone du PLU, de l'aspect extérieur).
    - Oui → 2.
 2. Le demandeur est-il une **personne morale** (SCI, société, association, collectivité…) ?
-   - Oui → architecte **obligatoire**, quelle que soit la surface.
+   - Oui → architecte **obligatoire**, quelle que soit la surface (hors exploitation agricole : voir 3).
    - Non → 3.
-3. Personne physique (ou EARL à associé unique) qui construit **pour elle-même** : la **surface de plancher totale après travaux** dépasse-t-elle 150 m² ?
+3. Personne physique (ou une exploitation agricole) qui construit **pour elle-même** : la **surface de plancher totale après travaux** dépasse-t-elle 150 m² ?
    - Oui → architecte **obligatoire**.
    - Non → architecte **non obligatoire** (dispense).
    - Inconnue → « à vérifier sur plans ».

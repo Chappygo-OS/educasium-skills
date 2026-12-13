@@ -42,7 +42,7 @@ Poser au maximum 3 à 5 questions bloquantes, en une seule fois. Typiquement : 1
 ### Étape 1 — Inventorier les projets et fixer le rôle exact
 - **Objectif** : savoir ce que l'agence peut revendiquer, et à quel titre.
 - **Actions** : lister chaque projet avec programme, lieu (commune), maître d'ouvrage, dates (études, livraison), mission réalisée (éléments de mission), forme d'intervention (seul, mandataire, cotraitant, sous-traitant), autres membres de l'équipe.
-- **Règles** : un projet réalisé comme salarié d'une autre agence se présente comme **expérience personnelle**, l'agence auteur nommée, jamais comme référence de la nouvelle structure. Mission partielle (ex. jusqu'au permis) → la fiche le dit en clair. Un confrère coauteur est cité.
+- **Règles** : un projet réalisé comme salarié d'une autre agence se présente comme **expérience personnelle**, l'agence auteur nommée, jamais comme référence de la nouvelle structure. Pour un architecte salarié, faire état de ces références suppose un certificat de l'ancien employeur précisant sa contribution (Code de déontologie, art. 45) : sans certificat, le noter « à obtenir ». Mission partielle (ex. jusqu'au permis) → la fiche le dit en clair. Un confrère coauteur est cité.
 - **Terminé quand** : chaque projet a un rôle formulé en une phrase vérifiable par le maître d'ouvrage.
 
 ### Étape 2 — Choisir les références à développer

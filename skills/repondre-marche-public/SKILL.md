@@ -86,7 +86,7 @@ Le skill ne donne aucune « astuce de notation » : l'acheteur note selon ses cr
 
 ### Étape 8 — Après le résultat : débriefing
 - **Objectif** : comprendre la note et améliorer la réponse suivante.
-- **Actions** : si rejet, lire la notification (motifs ; dans les procédures formalisées, nom de l'attributaire et motifs du choix — R2181-3) ; si les motifs manquent ou sont insuffisants, rédiger la **demande de motifs** (R2181-2 : réponse de l'acheteur dans les 15 jours de la demande ; caractéristiques et avantages de l'offre retenue et nom de l'attributaire si l'offre n'était ni inappropriée, ni irrégulière, ni inacceptable) ; remplir la fiche de retour d'expérience. Si gagné : relire le CCAP avant signature et renvoyer à `contrat-moe` pour le volet contractuel.
+- **Actions** : si rejet, lire la notification (motifs ; dans les procédures formalisées, nom de l'attributaire et motifs du choix — R2181-3) ; si les motifs manquent ou sont insuffisants, rédiger la **demande de motifs** (procédure adaptée : R2181-2 ; procédure formalisée : R2181-4 — réponse de l'acheteur dans les 15 jours de la demande ; caractéristiques et avantages de l'offre retenue et nom de l'attributaire si l'offre n'était ni inappropriée, ni irrégulière, ni inacceptable) ; remplir la fiche de retour d'expérience. Si gagné : relire le CCAP avant signature et renvoyer à `contrat-moe` pour le volet contractuel.
 - **Règles** : une contestation (référé précontractuel avant signature, recours en contestation de validité après) a des délais courts → orienter immédiatement vers un avocat en commande publique, sans rédiger de recours.
 - **Terminé quand** : la fiche de retour d'expérience est remplie et la grille go/no-go ajustée si besoin.
 

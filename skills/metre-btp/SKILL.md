@@ -140,7 +140,7 @@ ORIGINE : coupe, CCTP, utilisateur, proposition de Claude. Une hypothèse non va
 
 Couleurs : NAVY `#1F3864` (titres de lots, en-têtes) · BLEU CLAIR `#BDD7EE` (sous-totaux) · GRIS CLAIR `#F5F5F5` (alternance lignes paires) · JAUNE `#FFF2CC` (statut À CONFIRMER, quantité = 0) · ORANGE `#F4B942` (statuts HYPOTHÈSE et MESURÉ À L'ÉCHELLE) · BLANC (lignes impaires standard).
 
-Lignes À CONFIRMER : fond jaune, quantité = 0, observation obligatoire. Sous-totaux par lot **et par unité** (ne jamais additionner des m² et des ml) : gras, fond bleu clair. En-têtes de lots : gras, fond NAVY, texte blanc. Les quantités finales sont des formules Excel (quantité brute × hauteur ou coefficient), pas des valeurs figées, pour qu'une hypothèse corrigée se répercute.
+Lignes À CONFIRMER : fond jaune, quantité = 0, observation obligatoire. Sous-totaux par lot **et par unité** (ne jamais additionner des m² et des ml) : gras, fond bleu clair. En-têtes de lots : gras, fond NAVY, texte blanc. Les quantités finales sont des formules Excel (quantité brute × hauteur ou coefficient ; = quantité brute lorsque la colonne HAUTEUR / COEFF est vide), pas des valeurs figées, pour qu'une hypothèse corrigée se répercute.
 
 ### Step 6 — Résumé en fin de conversation
 

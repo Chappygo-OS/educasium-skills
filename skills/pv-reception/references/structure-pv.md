@@ -130,7 +130,7 @@ Dressé sur place par le **maître d'œuvre**, signé par **le maître d'œuvre 
 
 Prise par le **maître d'ouvrage** au vu du PV des OPR et des propositions du maître d'œuvre ; **notifiée au titulaire dans les trente jours suivant la date du PV des OPR**. Reprendre les clauses de la section 5 (« Le maître d'ouvrage décide de prononcer la réception… ») et le tableau des réserves avec, pour chacune, le délai de levée. À défaut de délai fixé dans la décision, les réserves doivent être levées au plus tard trois mois avant l'expiration du délai de garantie (art. 41.6). Délai de garantie contractuel : 1 an à compter de la date d'effet de la réception, même prononcée avec réserves, sauf stipulation différente du marché ou prolongation décidée en application de l'art. 44.2 (art. 44.1).
 
-Retenue de garantie en marché public (si prévue au marché) : au plus 5 % du montant initial du marché augmenté des modifications (art. R2191-32 CCP) ; remboursée dans les trente jours suivant l'expiration du délai de garantie, ou, si des réserves notifiées pendant ce délai ne sont pas levées, dans les trente jours suivant leur levée (art. R2191-35 CCP).
+Retenue de garantie en marché public (si prévue au marché) : au plus 5 % du montant initial du marché augmenté des modifications — 3 % lorsque le titulaire est une PME et que l'acheteur est l'État ou l'un des grands acheteurs publics visés par le texte (art. R2191-33 CCP) ; le taux se lit dans le marché ; remboursée dans les trente jours suivant l'expiration du délai de garantie, ou, si des réserves notifiées pendant ce délai ne sont pas levées, dans les trente jours suivant leur levée (art. R2191-35 CCP).
 
 Signature : le maître d'ouvrage (ou l'autorité habilitée) seul ; le maître d'œuvre n'est pas signataire de la décision.
 
@@ -141,5 +141,5 @@ Signature : le maître d'ouvrage (ou l'autorité habilitée) seul ; le maître d
 - Le PV de réception (ou la décision) est un document juridiquement engageant : formulation précise, aucune donnée inventée.
 - La date de réception est le point de départ des garanties — elle doit être explicite et non ambiguë.
 - Chaque réserve doit être décrite avec assez de précision pour être vérifiable lors de la levée (localisation, ouvrage, nature du défaut).
-- La levée des réserves se constate par écrit (PV ou constat de levée), d'un commun accord ou, à défaut, judiciairement (art. 1792-6 al. 4).
+- La levée des réserves se constate par écrit (PV ou constat de levée), d'un commun accord ou, à défaut, judiciairement (art. 1792-6 al. 5).
 - Cas particuliers non traités par ce modèle (renvoyer vers un conseil) : réception tacite ou judiciaire, contrat de construction de maison individuelle (CCMI, art. L231-8 CCH : délai spécifique de 8 jours pour dénoncer les vices apparents lorsque le maître d'ouvrage n'est pas assisté d'un professionnel), VEFA.

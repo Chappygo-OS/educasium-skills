@@ -100,7 +100,7 @@ True Cost = Direct Cost + Best Alternative Value + Relationship/Growth Costs
 | Product ready | 30% | +$200K | +$200K |
 | Product buggy | 35% | -$80K (reputation) | +$180K (polished) |
 
-**January EV**: (0.20×-50K) + (0.15×100K) + (0.30×200K) + (0.35×-80K) = **+$27K**
+**January EV**: (0.20×-50K) + (0.15×100K) + (0.30×200K) + (0.35×-80K) = **+$37K**
 **April EV**: (0.20×-20K) + (0.15×-30K) + (0.30×200K) + (0.35×180K) = **+$114.5K**
 
 **Insight**: April launch has higher expected value despite missing first-mover scenario.
@@ -110,7 +110,7 @@ True Cost = Direct Cost + Best Alternative Value + Relationship/Growth Costs
 ## Pre-Mortem Analysis
 
 ### Origin
-Gary Klein developed the pre-mortem in 1989. Unlike post-mortems, pre-mortems imagine failure *before* it happens.
+Gary Klein popularized the pre-mortem, building on earlier research on prospective hindsight. Unlike post-mortems, pre-mortems imagine failure *before* it happens.
 
 ### The Process
 
@@ -217,7 +217,7 @@ Research shows people regret things they *didn't* do more than things they did:
 | Work-life balance | 7 | 4 | 7 | 8 |
 | Team quality | 8 | 8 | 7 | 6 |
 | Mission alignment | 6 | 3 | 8 | 5 |
-| **Weighted Total** | | 225 | 281 | 262 |
+| **Weighted Total** | | 227 | 282 | 261 |
 
 **Winner**: Company B (despite lower compensation)
 

@@ -17,13 +17,13 @@ Pourquoi : face à un particulier, une présentation de nature à induire en err
 | Point | ChatGPT Images 2.5/2.6 | Nano Banana 2.1 (Gemini) | Source |
 |---|---|---|---|
 | Édition limitée à l'élément demandé | « Precision editing » annoncé en 2.5 ; cohérence d'édition renforcée avec 2.6 Sunburst | Éditions « plus proches de l'image d'origine » annoncées en 2.1 | openai.com, 08/09/2026 et 04/11/2026 ; workspaceupdates.googleblog.com, 11/2026 |
-| Désigner la zone | Outil de sélection de l'éditeur (« pas toujours précis », peut déborder) ; commentaires sur l'image ; markup annoncé avec 2.6 (API ; interface *à vérifier*) | Zone décrite en texte ; édition par masque améliorée en 2.1 selon Google ; masque et dessin suivis seulement en partie selon la fiche modèle citée | help.openai.com/en/articles/11084440 ; techrepublic.com (10/2026) ; archivinci.com (30/10/2026) |
+| Désigner la zone | Outil de sélection de l'éditeur (les modifications « peuvent dépasser la zone sélectionnée », aide OpenAI) ; commentaires sur l'image ; markup annoncé avec 2.6 (API ; interface *à vérifier*) | Zone décrite en texte ; édition par masque améliorée en 2.1 selon Google ; masque et dessin suivis seulement en partie selon la fiche modèle citée | help.openai.com/en/articles/11084440 ; techrepublic.com (10/2026) ; archivinci.com (30/10/2026) |
 | Taille et ratio | Un test a vu un format large comprimé vers le carré ; dans l'API, tailles en multiples de 16, ratios 1:3 à 3:1 | Taille et ratio de l'image d'entrée conservés par défaut | archigenai.com (06/05/2026) ; developers.openai.com ; aistudio docs |
 | Références jointes (échantillon de matériau, nuancier) | Plusieurs ; maximum non publié (*à vérifier*) | Jusqu'à 14 | developers.openai.com ; aistudio docs |
-| Recommandation du bench pour la rénovation | Viable (« change only X », sélection) | Viable (masque, références, identité du bâtiment conservée) | bench 2, cas n° 2 |
-| Risques typiques | Proportions ou ouvertures modifiées ; surfaces non concernées repeintes ; client induit en erreur sur le résultat | Idem | bench 2, cas n° 2 ; meltflexai.com (21/10/2026) |
+| Recommandation pour la rénovation | Viable (« change only X », sélection) | Viable (masque, références, identité du bâtiment conservée) | synthèse des tests cités ci-dessus |
+| Risques typiques | Proportions ou ouvertures modifiées ; surfaces non concernées repeintes ; client induit en erreur sur le résultat | Idem | synthèse des tests cités ci-dessus ; meltflexai.com (21/10/2026) |
 
-Aucun test indépendant ne compare GPT-Image-2.6 et Nano Banana 2.1 sur des façades (bench du 29/11/2026).
+Aucun test indépendant ne compare GPT-Image-2.6 et Nano Banana 2.1 sur des façades (recherche du 29/11/2026).
 
 ## 3. Prendre la photo de base
 
@@ -35,7 +35,7 @@ Aucun test indépendant ne compare GPT-Image-2.6 et Nano Banana 2.1 sur des faç
 
 ## 4. Droits et accords
 
-- Photo prise par l'agence ou par le client avec son accord : utilisable. Photo d'un photographe, d'une annonce ou d'un site : autorisation nécessaire (reproduction et adaptation, CPI L122-4, *règle générale non vérifiée dans le bench*). L'exception de panorama ne couvre pas un usage commercial (CPI L122-5 11°).
+- Photo prise par l'agence ou par le client avec son accord : utilisable. Photo d'un photographe, d'une annonce ou d'un site : autorisation nécessaire (reproduction et adaptation, CPI L122-4, *règle générale non vérifiée sur texte*). L'exception de panorama ne couvre pas un usage commercial (CPI L122-5 11°).
 - Image des biens : le propriétaire n'a pas de droit exclusif sur l'image de son bien mais peut s'opposer en cas de « trouble anormal » (Cass. ass. plén., 07/05/2004, n° 02-10.450, via source secondaire). Éviter de montrer une maison voisine altérée ou dégradée.
 - Maison d'un client publiée : accord écrit du client ; ne pas rendre l'adresse identifiable.
 

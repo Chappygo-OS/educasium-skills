@@ -94,4 +94,4 @@ Le script s'arrête (code 2) avec un message explicite si : un champ obligatoire
 
 - Poser les durées (semaines de travail) à partir des pièces du projet ; à défaut, des repères de `references/sequencement-chantier.md`, en les consignant dans `hypotheses`.
 - Reporter ces durées sur le calendrier **en sautant les semaines de `conges`** : une tâche qui traverse une semaine fermée voit sa `sem_fin` décalée d'autant.
-- Vérifier les antériorités : `sem_debut` d'une tâche ≥ `sem_fin` de sa tâche antérieure (sauf chevauchements voulus, ex. réseaux pendant cloisons).
+- Vérifier les antériorités : `sem_debut` d'une tâche > `sem_fin` de sa tâche antérieure — début au plus tôt la semaine suivante, `sem_fin` étant la dernière semaine travaillée (sauf chevauchements voulus, ex. réseaux pendant cloisons).
